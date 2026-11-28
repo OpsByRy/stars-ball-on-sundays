@@ -6308,6 +6308,15 @@
       "count": 0,
       "researchCount": 5444,
       "updatedAt": "2026-11-28T22:34:38.212Z"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-11-28",
+      "version": "6970e2459640c100",
+      "path": "daily/2026-11-28/6970e2459640c100.json",
+      "count": 0,
+      "researchCount": 5444,
+      "updatedAt": "2026-11-28T22:49:03.474Z"
     }
   ],
   "schemaVersion": "public-1"

@@ -6353,6 +6353,15 @@
       "count": 0,
       "researchCount": 5444,
       "updatedAt": "2026-11-28T23:29:29.588637+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-11-28",
+      "version": "67b5437c022b2b79",
+      "path": "daily/2026-11-28/67b5437c022b2b79.json",
+      "count": 0,
+      "researchCount": 5444,
+      "updatedAt": "2026-11-28T23:47:45.276Z"
     }
   ],
   "schemaVersion": "public-1"

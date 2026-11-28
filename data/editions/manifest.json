@@ -6290,6 +6290,15 @@
       "count": 0,
       "researchCount": 5444,
       "updatedAt": "2026-11-28T21:54:43.199774+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-11-28",
+      "version": "8d3926cd523833c2",
+      "path": "daily/2026-11-28/8d3926cd523833c2.json",
+      "count": 0,
+      "researchCount": 5444,
+      "updatedAt": "2026-11-28T22:19:17.299Z"
     }
   ],
   "schemaVersion": "public-1"

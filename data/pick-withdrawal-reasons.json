@@ -3162,6 +3162,36 @@
       "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1628398\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_out",
       "notice": "Withdrawn after the official availability review listed Kyle Kuzma Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "5d726c0a2ba24c5e",
+      "recordedAt": "2026-11-28T23:29:29.588637+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-11-28\",\"nba:0022600299\",\"nba:1630581\",\"AST\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Josh Giddey Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "5d726c0a2ba24c5e",
+      "recordedAt": "2026-11-28T23:29:29.588637+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-11-28\",\"nba:0022600299\",\"nba:1630581\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Josh Giddey Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "5d726c0a2ba24c5e",
+      "recordedAt": "2026-11-28T23:29:29.588637+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-11-28\",\"nba:0022600299\",\"nba:1630581\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Josh Giddey Out. The original selection, price and result remain in the record."
     }
   ]
 }

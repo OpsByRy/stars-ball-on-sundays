@@ -3142,6 +3142,26 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -158 → -162. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "bdf2ca96b96f68d6",
+      "recordedAt": "2026-11-28T20:50:27.288310+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1629639\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Tyler Herro Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "bdf2ca96b96f68d6",
+      "recordedAt": "2026-11-28T20:50:27.288310+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1628398\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Kyle Kuzma Out. The original selection, price and result remain in the record."
     }
   ]
 }

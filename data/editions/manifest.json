@@ -6447,6 +6447,15 @@
     {
       "channel": "daily",
       "date": "2026-11-28",
+      "version": "f8241ff7045643c8",
+      "path": "daily/2026-11-28/f8241ff7045643c8.json",
+      "count": 0,
+      "researchCount": 5444,
+      "updatedAt": "2026-11-29T01:07:52.126647+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-11-28",
       "version": "e26666a2b6698fa4",
       "path": "daily/2026-11-28/e26666a2b6698fa4.json",
       "count": 0,

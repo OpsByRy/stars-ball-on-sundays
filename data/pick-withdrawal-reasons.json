@@ -3293,6 +3293,107 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -166 → -180. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1627936\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Alex Caruso < 6.5 PTS replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1626167\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Myles Turner < 10.5 PTS replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1626167\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1631157\",\"AST\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Ryan Rollins < 5.5 AST replaced the previously returned line of 4.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1631157\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Ryan Rollins < 15.5 PTS replaced the previously returned line of 10.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600300\",\"nba:1631157\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600299\",\"nba:1630174\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Aaron Nesmith < 11.5 PTS replaced the previously returned line of 13.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600299\",\"nba:1630171\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -162 → -310. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600299\",\"nba:1627741\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Buddy Hield < 15.5 PTS at -130 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-11-28\",\"nba:0022600299\",\"nba:1627741\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-11-28",
+      "channel": "daily",
+      "sourceVersion": "f11c062510fb75c8",
+      "recordedAt": "2026-11-29T00:47:04.574826+00:00",
+      "key": "[\"2026-11-28\",\"nba:0022600301\",\"nba:203935\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -166 → -178. The original selection, price and result remain in the record."
     }
   ]
 }

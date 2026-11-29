@@ -6470,6 +6470,15 @@
       "count": 0,
       "researchCount": 5444,
       "updatedAt": "2026-11-29T01:29:18.430Z"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-11-28",
+      "version": "83461e98bae1a41b",
+      "path": "daily/2026-11-28/83461e98bae1a41b.json",
+      "count": 0,
+      "researchCount": 5444,
+      "updatedAt": "2026-11-29T01:49:33.983Z"
     }
   ],
   "schemaVersion": "public-1"

@@ -23232,6 +23232,46 @@
       "espnEventId": "401910056",
       "espnAthleteId": "3914044",
       "expectedTeam": "NYK"
+    },
+    {
+      "date": "2026-11-29",
+      "eventId": "nba:0022600306",
+      "playerId": "nba:1641783",
+      "espnEventId": "401910055",
+      "espnAthleteId": "4702382",
+      "expectedTeam": "ORL"
+    },
+    {
+      "date": "2026-11-29",
+      "eventId": "nba:0022600307",
+      "playerId": "nba:1630540",
+      "espnEventId": "401910056",
+      "espnAthleteId": "4431823",
+      "expectedTeam": "NYK"
+    },
+    {
+      "date": "2026-11-29",
+      "eventId": "nba:0022600308",
+      "playerId": "nba:1642867",
+      "espnEventId": "401910057",
+      "espnAthleteId": "5093267",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2026-11-29",
+      "eventId": "nba:0022600308",
+      "playerId": "nba:1642347",
+      "espnEventId": "401910057",
+      "espnAthleteId": "4432241",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2026-11-29",
+      "eventId": "nba:0022600309",
+      "playerId": "nba:1630703",
+      "espnEventId": "401910058",
+      "espnAthleteId": "4683678",
+      "expectedTeam": "POR"
     }
   ]
 }

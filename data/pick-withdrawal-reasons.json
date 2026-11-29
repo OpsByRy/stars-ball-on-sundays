@@ -3536,6 +3536,16 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -154 → -170. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "daily",
+      "sourceVersion": "786a69e9a86ea6fe",
+      "recordedAt": "2026-11-29T23:12:47.904895+00:00",
+      "key": "[\"2026-11-29\",\"nba:0022600311\",\"nba:1628370\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Malik Monk < 7.5 PTS replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

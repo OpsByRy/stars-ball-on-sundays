@@ -3394,6 +3394,57 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -166 → -178. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "daily",
+      "sourceVersion": "53cafcbb28c94e0a",
+      "recordedAt": "2026-11-29T21:22:29.205272+00:00",
+      "key": "[\"2026-11-29\",\"nba:0022600306\",\"nba:1630198\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Isaiah Joe < 15.5 PTS replaced the previously returned line of 16.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "daily",
+      "sourceVersion": "53cafcbb28c94e0a",
+      "recordedAt": "2026-11-29T21:22:29.205272+00:00",
+      "key": "[\"2026-11-29\",\"nba:0022600310\",\"nba:1629001\",\"REB\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: De'Anthony Melton < 3.5 REB replaced the previously returned line of 4.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "daily",
+      "sourceVersion": "53cafcbb28c94e0a",
+      "recordedAt": "2026-11-29T21:22:29.205272+00:00",
+      "key": "[\"2026-11-29\",\"nba:0022600311\",\"nba:1628370\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -440 → -460. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "daily",
+      "sourceVersion": "3058db762a5e76cb",
+      "recordedAt": "2026-11-29T21:22:29.205272+00:00",
+      "key": "[\"2026-11-29\",\"nba:0022600309\",\"nba:1630166\",\"PTS\",\">=\",25,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Deni Avdija >= 22 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-11-29\",\"nba:0022600309\",\"nba:1630166\",\"PTS\",\">=\",22,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "daily",
+      "sourceVersion": "3058db762a5e76cb",
+      "recordedAt": "2026-11-29T21:22:29.205272+00:00",
+      "key": "[\"2026-11-29\",\"nba:0022600307\",\"nba:1630552\",\"PTS\",\"<=\",20,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Jalen Johnson < 19.5 PTS replaced the previously returned line of 20.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

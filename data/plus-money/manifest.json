@@ -1735,6 +1735,20 @@
       "path": "2026-11-28/79fb4d12d1510a79.json",
       "updatedAt": "2026-11-29T03:29:36.547Z",
       "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "version": "cf084b73d4b79f41",
+      "path": "2026-11-29/cf084b73d4b79f41.json",
+      "updatedAt": "2026-11-29T20:25:57.470565+00:00",
+      "count": 7
+    },
+    {
+      "date": "2026-11-29",
+      "version": "5d70757a5f4177a6",
+      "path": "2026-11-29/5d70757a5f4177a6.json",
+      "updatedAt": "2026-11-29T20:28:58.751153+00:00",
+      "count": 7
     }
   ],
   "schemaVersion": "public-plus-money-manifest-1"

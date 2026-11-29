@@ -386,21 +386,21 @@
     "[\"2026-11-28\",\"nba:0022600301\",\"nba:203935\",\"PTS\",\">=\",4,\"full_game\",\"sportsbook\",null]": {
       "actual": 6,
       "minutesPlayed": 21,
-      "checkedAt": "2026-11-29T03:29:36.547Z",
-      "eventStatus": "live",
-      "statisticalOutcome": "reached",
+      "checkedAt": "2026-11-29T03:44:34.260Z",
+      "eventStatus": "final",
+      "statisticalOutcome": "win",
       "sportsbookSettlement": "unverified",
       "source": "https://www.espn.com/nba/boxscore/_/gameId/401910050"
     },
     "[\"2026-11-28\",\"nba:0022600301\",\"nba:1642263\",\"PTS\",\">=\",4,\"full_game\",\"sportsbook\",null]": {
-      "actual": 3,
-      "minutesPlayed": 13,
-      "checkedAt": "2026-11-29T03:29:36.547Z",
-      "eventStatus": "live",
-      "statisticalOutcome": "pending",
+      "actual": 9,
+      "minutesPlayed": 19,
+      "checkedAt": "2026-11-29T03:44:34.260Z",
+      "eventStatus": "final",
+      "statisticalOutcome": "win",
       "sportsbookSettlement": "unverified",
       "source": "https://www.espn.com/nba/boxscore/_/gameId/401910050"
     }
   },
-  "updatedAt": "2026-11-29T03:29:36.547Z"
+  "updatedAt": "2026-11-29T03:44:34.260Z"
 }

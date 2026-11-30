@@ -3649,6 +3649,26 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Alex Caruso < 7.5 PTS replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "3f0de88a5db9c21c",
+      "recordedAt": "2026-11-30T19:29:09.264085+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-11-30\",\"nba:0022600317\",\"nba:1642844\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Dylan Harper Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "3f0de88a5db9c21c",
+      "recordedAt": "2026-11-30T19:29:09.264085+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-11-30\",\"nba:0022600317\",\"nba:1642844\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Dylan Harper Out. The original selection, price and result remain in the record."
     }
   ]
 }

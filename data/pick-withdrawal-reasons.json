@@ -3669,6 +3669,26 @@
       "key": "[\"2026-11-30\",\"nba:0022600317\",\"nba:1642844\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_out",
       "notice": "Withdrawn after the official availability review listed Dylan Harper Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "055c7a3d184a3c09",
+      "recordedAt": "2026-11-30T20:29:47.426597+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-11-30\",\"nba:0022600318\",\"nba:1630529\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Herbert Jones Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "055c7a3d184a3c09",
+      "recordedAt": "2026-11-30T20:29:47.426597+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-11-30\",\"nba:0022600318\",\"nba:1630529\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Herbert Jones Out. The original selection, price and result remain in the record."
     }
   ]
 }

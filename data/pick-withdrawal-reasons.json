@@ -3546,6 +3546,17 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: Malik Monk < 7.5 PTS replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "daily",
+      "sourceVersion": "2027a06d6f8aef93",
+      "recordedAt": "2026-11-30T01:01:19.463741+00:00",
+      "key": "[\"2026-11-29\",\"nba:0022600311\",\"nba:1630183\",\"PTS\",\">=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Jaden McDaniels >= 17 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-11-29\",\"nba:0022600311\",\"nba:1630183\",\"PTS\",\">=\",17,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

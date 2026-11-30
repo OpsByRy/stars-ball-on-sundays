@@ -6848,6 +6848,15 @@
       "count": 0,
       "researchCount": 12972,
       "updatedAt": "2026-11-30T20:45:24.719724+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-11-30",
+      "version": "7b020c3db8379442",
+      "path": "daily/2026-11-30/7b020c3db8379442.json",
+      "count": 0,
+      "researchCount": 12972,
+      "updatedAt": "2026-11-30T22:34:52.548735+00:00"
     }
   ],
   "schemaVersion": "public-1"

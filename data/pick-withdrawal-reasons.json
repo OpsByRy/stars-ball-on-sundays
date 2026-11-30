@@ -3557,6 +3557,16 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Jaden McDaniels >= 17 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-11-29\",\"nba:0022600311\",\"nba:1630183\",\"PTS\",\">=\",17,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-11-29",
+      "channel": "daily",
+      "sourceVersion": "167cace419147973",
+      "recordedAt": "2026-11-30T01:28:41.734000+00:00",
+      "key": "[\"2026-11-29\",\"nba:0022600311\",\"nba:1630183\",\"PTS\",\">=\",17,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
     }
   ]
 }

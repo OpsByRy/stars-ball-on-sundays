@@ -3567,6 +3567,88 @@
       "recordKind": "pick",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "8bc7c388c0502792",
+      "recordedAt": "2026-11-30T17:13:39.570765+00:00",
+      "key": "[\"2026-11-30\",\"nba:0022600312\",\"nba:1628960\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -232 → -259. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "8bc7c388c0502792",
+      "recordedAt": "2026-11-30T17:13:39.570765+00:00",
+      "key": "[\"2026-11-30\",\"nba:0022600316\",\"nba:1642843\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -259 → -419. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "8bc7c388c0502792",
+      "recordedAt": "2026-11-30T17:13:39.570765+00:00",
+      "key": "[\"2026-11-30\",\"nba:0022600313\",\"nba:1641709\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Ausar Thompson < 12.5 PTS at -118 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-11-30\",\"nba:0022600313\",\"nba:1641709\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "8bc7c388c0502792",
+      "recordedAt": "2026-11-30T17:13:39.570765+00:00",
+      "key": "[\"2026-11-30\",\"nba:0022600312\",\"nba:1628960\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -215 → -239. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "8bc7c388c0502792",
+      "recordedAt": "2026-11-30T17:13:39.570765+00:00",
+      "key": "[\"2026-11-30\",\"nba:0022600315\",\"nba:1641708\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -187 → -204. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "8bc7c388c0502792",
+      "recordedAt": "2026-11-30T17:13:39.570765+00:00",
+      "key": "[\"2026-11-30\",\"nba:0022600314\",\"nba:1629008\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Michael Porter Jr. < 1.5 AST replaced the previously returned line of 2.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "8bc7c388c0502792",
+      "recordedAt": "2026-11-30T17:13:39.570765+00:00",
+      "key": "[\"2026-11-30\",\"nba:0022600314\",\"nba:1628392\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Isaiah Hartenstein < 9.5 PTS at +102 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-11-30\",\"nba:0022600314\",\"nba:1628392\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "8bc7c388c0502792",
+      "recordedAt": "2026-11-30T17:13:39.570765+00:00",
+      "key": "[\"2026-11-30\",\"nba:0022600314\",\"nba:1627936\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Alex Caruso < 7.5 PTS replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

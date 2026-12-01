@@ -3689,6 +3689,46 @@
       "key": "[\"2026-11-30\",\"nba:0022600318\",\"nba:1630529\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_out",
       "notice": "Withdrawn after the official availability review listed Herbert Jones Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "b0a24e99e04895bc",
+      "recordedAt": "2026-12-01T00:05:48.455059+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-11-30\",\"nba:0022600313\",\"nba:1627750\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Jamal Murray Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "b0a24e99e04895bc",
+      "recordedAt": "2026-12-01T00:05:48.455059+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-11-30\",\"nba:0022600313\",\"nba:1631128\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Christian Braun Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "b0a24e99e04895bc",
+      "recordedAt": "2026-12-01T00:05:48.455059+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-11-30\",\"nba:0022600313\",\"nba:203932\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Aaron Gordon Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "b0a24e99e04895bc",
+      "recordedAt": "2026-12-01T00:05:48.455059+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-11-30\",\"nba:0022600313\",\"nba:201942\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed DeMar DeRozan Out. The original selection, price and result remain in the record."
     }
   ]
 }

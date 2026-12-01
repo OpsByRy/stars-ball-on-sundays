@@ -3769,6 +3769,147 @@
       "recordKind": "bench",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600320\",\"nba:203954\",\"PTS\",\"<=\",24,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Joel Embiid < 22.5 PTS replaced the previously returned line of 24.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600319\",\"nba:1642281\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -215 → -230. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600322\",\"nba:1626157\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum; the saved price moved outside our allowed range (−500 or better). DraftKings saved price: -401 → -542. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600322\",\"nba:1630200\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -253 → -311. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600323\",\"nba:1642263\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Reed Sheppard < 10.5 PTS replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600320\",\"nba:1642285\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Cam Spencer >= 11 PTS at -172 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-01\",\"nba:0022600320\",\"nba:1642285\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600320\",\"nba:1641707\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -174 → -195. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600319\",\"nba:1630241\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Sam Merrill < 7.5 PTS replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600319\",\"nba:1626162\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -180 → -192. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600319\",\"nba:1631212\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -160 → -172. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600319\",\"nba:1627826\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Ivica Zubac < 13.5 PTS replaced the previously returned line of 14.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600323\",\"nba:1631095\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Jabari Smith Jr. < 13.5 PTS replaced the previously returned line of 14.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600323\",\"nba:1642263\",\"AST\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Reed Sheppard < 2.5 AST replaced the previously returned line of 3.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "23cc27c3bde3054f",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600323\",\"nba:1642263\",\"REB\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. FanDuel saved price: -128 → -186. The original selection, price and result remain in the record."
     }
   ]
 }

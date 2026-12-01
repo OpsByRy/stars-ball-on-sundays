@@ -80,6 +80,30 @@
       "recordedAt": "2026-11-25T20:14:11.654057+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Mikal Bridges. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-01",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-01\\\",\\\"nba:0022600319\\\",\\\"nba:1629614\\\",\\\"AST\\\",\\\">=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-01\\\",\\\"nba:0022600322\\\",\\\"nba:1626157\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "c67a9da232e06153",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Karl-Anthony Towns. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-01",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-01\\\",\\\"nba:0022600319\\\",\\\"nba:1630174\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-01\\\",\\\"nba:0022600320\\\",\\\"nba:203954\\\",\\\"PTS\\\",\\\"<=\\\",24,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-01\\\",\\\"nba:0022600321\\\",\\\"nba:202691\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "c67a9da232e06153",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Joel Embiid. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-01",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-01\\\",\\\"nba:0022600320\\\",\\\"nba:1642285\\\",\\\"AST\\\",\\\">=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-01\\\",\\\"nba:0022600321\\\",\\\"nba:202691\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-01\\\",\\\"nba:0022600322\\\",\\\"nba:1626157\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-01\\\",\\\"nba:0022600325\\\",\\\"nba:1630183\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "c67a9da232e06153",
+      "recordedAt": "2026-12-01T21:03:20.082555+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Karl-Anthony Towns. The original picks and result remain tracked."
     }
   ]
 }

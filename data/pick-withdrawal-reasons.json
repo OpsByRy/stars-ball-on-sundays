@@ -3729,6 +3729,16 @@
       "key": "[\"2026-11-30\",\"nba:0022600313\",\"nba:201942\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_out",
       "notice": "Withdrawn after the official availability review listed DeMar DeRozan Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "daily",
+      "sourceVersion": "613fe3f17124a956",
+      "recordedAt": "2026-12-01T01:33:15.325776+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-11-30\",\"nba:0022600317\",\"nba:1631170\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Jaime Jaquez Jr. Out. The original selection, price and result remain in the record."
     }
   ]
 }

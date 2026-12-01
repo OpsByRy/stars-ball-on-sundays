@@ -7127,6 +7127,15 @@
       "count": 0,
       "researchCount": 9371,
       "updatedAt": "2026-12-01T19:08:15.646687+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-01",
+      "version": "7c00485e375743ab",
+      "path": "daily/2026-12-01/7c00485e375743ab.json",
+      "count": 0,
+      "researchCount": 9371,
+      "updatedAt": "2026-12-01T19:39:58.619864+00:00"
     }
   ],
   "schemaVersion": "public-1"

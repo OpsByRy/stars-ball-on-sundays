@@ -4104,6 +4104,81 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -140 → -160. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "79f9938b65ba8288",
+      "recordedAt": "2026-12-01T23:52:40.397554+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600320\",\"nba:1642285\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Cam Spencer >= 10 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-01\",\"nba:0022600320\",\"nba:1642285\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "79f9938b65ba8288",
+      "recordedAt": "2026-12-01T23:52:40.397554+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600319\",\"nba:1628386\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Jarrett Allen < 13.5 PTS replaced the previously returned line of 14.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "79f9938b65ba8288",
+      "recordedAt": "2026-12-01T23:52:40.397554+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600319\",\"nba:1630241\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Sam Merrill < 9.5 PTS at -132 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-01\",\"nba:0022600319\",\"nba:1630241\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "79f9938b65ba8288",
+      "recordedAt": "2026-12-01T23:52:40.397554+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600322\",\"nba:1630581\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Josh Giddey < 11.5 PTS at -108 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-01\",\"nba:0022600322\",\"nba:1630581\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "79f9938b65ba8288",
+      "recordedAt": "2026-12-01T23:52:40.397554+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600323\",\"nba:1627751\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Jakob Poeltl < 9.5 PTS replaced the previously returned line of 10.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "79f9938b65ba8288",
+      "recordedAt": "2026-12-01T23:52:40.397554+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600324\",\"nba:1642345\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Oso Ighodaro >= 2 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-01\",\"nba:0022600324\",\"nba:1642345\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "79f9938b65ba8288",
+      "recordedAt": "2026-12-01T23:52:40.397554+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600324\",\"nba:1628970\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Miles Bridges < 14.5 PTS at -127 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-01\",\"nba:0022600324\",\"nba:1628970\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

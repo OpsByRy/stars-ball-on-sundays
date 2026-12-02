@@ -24912,6 +24912,22 @@
       "espnEventId": "401910074",
       "espnAthleteId": "5279133",
       "expectedTeam": "MIN"
+    },
+    {
+      "date": "2026-12-01",
+      "eventId": "nba:0022600319",
+      "playerId": "nba:1642878",
+      "espnEventId": "401910068",
+      "espnAthleteId": "5023693",
+      "expectedTeam": "CLE"
+    },
+    {
+      "date": "2026-12-01",
+      "eventId": "nba:0022600322",
+      "playerId": "nba:1630172",
+      "espnEventId": "401910071",
+      "espnAthleteId": "4431687",
+      "expectedTeam": "CHI"
     }
   ]
 }

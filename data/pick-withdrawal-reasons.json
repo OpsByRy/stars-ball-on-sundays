@@ -4179,6 +4179,36 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Miles Bridges < 14.5 PTS at -127 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-01\",\"nba:0022600324\",\"nba:1628970\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "dacb654d8496dc3e",
+      "recordedAt": "2026-12-02T01:27:45.204303+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600323\",\"nba:201142\",\"PTS\",\">=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "8f89ad527d86e5c5",
+      "recordedAt": "2026-12-02T01:27:45.204303+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600324\",\"nba:1642863\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Khaman Maluach > 7.5 PTS replaced the previously returned line of 6.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "8f89ad527d86e5c5",
+      "recordedAt": "2026-12-02T01:27:45.204303+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600325\",\"nba:1642270\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -176 → -178. The original selection, price and result remain in the record."
     }
   ]
 }

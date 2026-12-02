@@ -744,6 +744,14 @@
       "sha256": "cadcba16510bb211bcbda93d62c2198c9fe2bc68e73f4bc9b16ba602c34090eb",
       "count": 0,
       "updatedAt": "2026-12-01T23:33:50.236683+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "version": "bc85087b6a28a81d",
+      "path": "2026-12-01/bc85087b6a28a81d.json",
+      "sha256": "586894c605037bf8d5b42094827bdb4dd59f1d26a0d70fa2c99faed14ae00084",
+      "count": 0,
+      "updatedAt": "2026-12-02T01:24:36.586756+00:00"
     }
   ]
 }

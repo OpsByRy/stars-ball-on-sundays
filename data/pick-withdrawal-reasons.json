@@ -4209,6 +4209,68 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -176 → -178. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "e50d449dda74db23",
+      "recordedAt": "2026-12-02T02:54:51.225636+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600326\",\"nba:1630182\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -225 → -235. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "e50d449dda74db23",
+      "recordedAt": "2026-12-02T02:54:51.225636+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600326\",\"nba:1629646\",\"AST\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -203 → -239. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "441ebd30982e4515",
+      "recordedAt": "2026-12-02T02:54:51.225636+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600326\",\"nba:203110\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Draymond Green >= 4 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-01\",\"nba:0022600326\",\"nba:203110\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "441ebd30982e4515",
+      "recordedAt": "2026-12-02T02:54:51.225636+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600326\",\"nba:1641718\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Keyonte George >= 5 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-01\",\"nba:0022600326\",\"nba:1641718\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "441ebd30982e4515",
+      "recordedAt": "2026-12-02T02:54:51.225636+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600326\",\"nba:1630182\",\"PTS\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "probability_below_floor",
+      "notice": "Withdrawn after review: the saved win estimate fell below the Bench minimum; the more cautious win estimate fell below our minimum. FanDuel saved price: -130 → -128. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-01",
+      "channel": "daily",
+      "sourceVersion": "441ebd30982e4515",
+      "recordedAt": "2026-12-02T02:54:51.225636+00:00",
+      "key": "[\"2026-12-01\",\"nba:0022600325\",\"nba:1630703\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Scoot Henderson < 12.5 PTS replaced the previously returned line of 13.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

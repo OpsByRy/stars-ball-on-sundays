@@ -4281,6 +4281,16 @@
       "key": "[\"2026-12-02\",\"nba:0022600331\",\"nba:1626157\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_out",
       "notice": "Withdrawn after the official availability review listed Karl-Anthony Towns Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-03",
+      "channel": "daily",
+      "sourceVersion": "2d99f020695098cb",
+      "recordedAt": "2026-12-03T22:44:33.845375+00:00",
+      "key": "[\"2026-12-03\",\"nba:0022600338\",\"nba:1628386\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Jarrett Allen < 1.5 AST replaced the previously returned line of 2.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

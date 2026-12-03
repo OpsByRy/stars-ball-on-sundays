@@ -7523,6 +7523,15 @@
       "count": 0,
       "researchCount": 16514,
       "updatedAt": "2026-12-03T04:02:11.070117+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-02",
+      "version": "5f411b9c42d8901a",
+      "path": "daily/2026-12-02/5f411b9c42d8901a.json",
+      "count": 0,
+      "researchCount": 16514,
+      "updatedAt": "2026-12-03T04:20:05.344993+00:00"
     }
   ],
   "schemaVersion": "public-1"

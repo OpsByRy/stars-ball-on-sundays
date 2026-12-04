@@ -4321,6 +4321,66 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -143 → -149. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "daily",
+      "sourceVersion": "73feaf0d21a87134",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "key": "[\"2026-12-04\",\"nba:0022601202\",\"nba:1631230\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Dominick Barlow < 8.5 PTS replaced the previously returned line of 9.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "daily",
+      "sourceVersion": "73feaf0d21a87134",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "key": "[\"2026-12-04\",\"nba:0022601203\",\"nba:1628368\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: De'Aaron Fox < 0.5 3PM replaced the previously returned line of 1.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "daily",
+      "sourceVersion": "033027ec511697ad",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "key": "[\"2026-12-04\",\"nba:0022601202\",\"nba:2544\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: LeBron James < 17.5 PTS replaced the previously returned line of 18.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "daily",
+      "sourceVersion": "033027ec511697ad",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "key": "[\"2026-12-04\",\"nba:0022601202\",\"nba:1630178\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Tyrese Maxey < 24.5 PTS replaced the previously returned line of 25.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "daily",
+      "sourceVersion": "033027ec511697ad",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "key": "[\"2026-12-04\",\"nba:0022601202\",\"nba:1629638\",\"PTS\",\"<=\",21,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Nickeil Alexander-Walker < 20.5 PTS replaced the previously returned line of 21.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "daily",
+      "sourceVersion": "033027ec511697ad",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "key": "[\"2026-12-04\",\"nba:0022601203\",\"nba:1629023\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: P.J. Washington < 13.5 PTS replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

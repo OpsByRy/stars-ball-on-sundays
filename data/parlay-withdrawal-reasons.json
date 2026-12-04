@@ -104,6 +104,30 @@
       "recordedAt": "2026-12-01T21:03:20.082555+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Karl-Anthony Towns. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-04",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-04\\\",\\\"nba:0022601202\\\",\\\"nba:1629638\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-04\\\",\\\"nba:0022601203\\\",\\\"nba:1642264\\\",\\\"AST\\\",\\\">=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "7ec5821846632854",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Nickeil Alexander-Walker, Stephon Castle. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-04",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-04\\\",\\\"nba:0022601202\\\",\\\"nba:1630700\\\",\\\"PTS\\\",\\\"<=\\\",10,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-04\\\",\\\"nba:0022601203\\\",\\\"nba:1641705\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "7ec5821846632854",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Victor Wembanyama, Dyson Daniels. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-04",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-04\\\",\\\"nba:0022601202\\\",\\\"nba:203954\\\",\\\"PTS\\\",\\\"<=\\\",23,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-04\\\",\\\"nba:0022601203\\\",\\\"nba:1641705\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "7ec5821846632854",
+      "recordedAt": "2026-12-04T22:44:58.692113+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Victor Wembanyama, Joel Embiid. The original picks and result remain tracked."
     }
   ]
 }

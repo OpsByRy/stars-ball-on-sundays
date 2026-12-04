@@ -43,6 +43,7 @@ from edition_validation import read_edition
 from matchup_schema import validate_matchups
 from pending_additions import verify_pending_additions
 from pending_parlays import verify_pending_parlays
+from projection_schema import validate_projection_manifest, validate_projections
 from public_schema import validate_edition, validate_manifest, validate_targets
 
 SCHEMA = 'sbos-live-layer-1'
@@ -50,14 +51,15 @@ BASE_ORIGIN = 'https://sbos-public.pages.dev'
 DATE = r'\d{4}-\d{2}-\d{2}'
 # Immutable bodies: may only be added.
 ADD_ONLY = re.compile(rf'data/editions/(?:daily|sunday)/{DATE}/[0-9a-f]{{16}}\.json|data/plus-money/{DATE}/[0-9a-f]{{16}}\.json'
-                      rf'|data/sgp-research/{DATE}/[0-9a-f]{{16}}\.json|data/player-logs/\d{{4}}-\d{{2}}/\d{{1,12}}/[0-9a-f]{{16}}\.json')
+                      rf'|data/sgp-research/{DATE}/[0-9a-f]{{16}}\.json|data/player-logs/\d{{4}}-\d{{2}}/\d{{1,12}}/[0-9a-f]{{16}}\.json'
+                      rf'|data/projections/{DATE}/[0-9a-f]{{16}}\.json')
 # Indexes and logs the publisher and results jobs update in place.
 MUTABLE = {
     'data/editions/manifest.json', 'data/plus-money/manifest.json', 'data/sgp-research/manifest.json',
     'data/stat-targets.json', 'data/matchups.json', 'data/player-availability.json',
     'data/published-selection-results.json', 'data/pick-withdrawal-reasons.json',
     'data/parlay-withdrawal-reasons.json', 'assets/parlay-withdrawals.json',
-    'data/player-logs/catalog.json', 'data/player-logs/index.json',
+    'data/player-logs/catalog.json', 'data/player-logs/index.json', 'data/projections/manifest.json',
 }
 SEASON_INDEX = re.compile(r'data/player-logs/\d{4}-\d{2}/index\.json')
 # Root markers the publisher writes; never served, verified exactly as the full build does.
@@ -210,6 +212,22 @@ def build_layer(root, receipt, *, origin=BASE_ORIGIN, now=None, base_files=None)
         days.add(entry['date'])
     if {n for n in added if n.startswith('data/editions/') and n != 'data/editions/manifest.json'} != {'data/editions/' + e['path'] for e in new_entries}:
         raise Decline('Added edition files and new manifest entries differ')
+    if 'data/projections/manifest.json' in changed:
+        # Odds-free profile projections: append-only manifest, immutable bodies, display-only fields.
+        name = 'data/projections/manifest.json'
+        projections = new_json(name, None)
+        validate_projection_manifest(projections)
+        fresh = require_kept('projections manifest', old_json(name, {'editions': []}), projections, lambda b: b['editions'])
+        if {n for n in added if n.startswith('data/projections/') and n != name} != {'data/projections/' + e['path'] for e in fresh}:
+            raise Decline('Added projection files and new manifest entries differ')
+        for e in fresh:
+            body = new_json('data/projections/' + e['path'], None)
+            validate_projections(body)
+            if (body['date'], body['version'], body['forecastAt'], len(body['players'])) != (e['date'], e['version'], e['forecastAt'], e['players']):
+                raise ValueError('Projection body does not match its manifest entry')
+        checks.append(f'projections: {len(fresh)} new')
+    elif any(n.startswith('data/projections/') for n in added):
+        raise Decline('Projection files without a manifest entry')
     for folder in ('plus-money', 'sgp-research'):
         name = f'data/{folder}/manifest.json'
         if name in changed:

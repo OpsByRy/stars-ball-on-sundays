@@ -4412,6 +4412,57 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Kris Murray < 6.5 PTS replaced the previously returned line of 7.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "4a78e3914b9d64cf",
+      "recordedAt": "2026-12-05T22:30:22.553877+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601201\",\"nba:1628381\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -271 → -293. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "4a78e3914b9d64cf",
+      "recordedAt": "2026-12-05T22:30:22.553877+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601201\",\"nba:1628989\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Kevin Huerter > 2.5 AST at -138 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-05\",\"nba:0022601201\",\"nba:1628989\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "4a78e3914b9d64cf",
+      "recordedAt": "2026-12-05T22:30:22.553877+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601204\",\"nba:1629630\",\"REB\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "4a78e3914b9d64cf",
+      "recordedAt": "2026-12-05T22:30:22.553877+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601204\",\"nba:1629630\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "4a78e3914b9d64cf",
+      "recordedAt": "2026-12-05T22:30:22.553877+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601204\",\"nba:1630703\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Scoot Henderson < 3.5 AST replaced the previously returned line of 2.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

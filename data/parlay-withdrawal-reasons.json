@@ -128,6 +128,14 @@
       "recordedAt": "2026-12-04T22:44:58.692113+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Victor Wembanyama, Joel Embiid. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-05",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-05\\\",\\\"nba:0022601201\\\",\\\"nba:1628989\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-05\\\",\\\"nba:0022601204\\\",\\\"nba:1642285\\\",\\\"AST\\\",\\\">=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "811e2b295c5f05dc",
+      "recordedAt": "2026-12-05T22:30:22.553877+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Kevin Huerter. The original picks and result remain tracked."
     }
   ]
 }

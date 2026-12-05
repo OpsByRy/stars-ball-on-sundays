@@ -4402,6 +4402,16 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Stephon Castle >= 6 AST at -194 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-04\",\"nba:0022601203\",\"nba:1642264\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "d1904bed073ef935",
+      "recordedAt": "2026-12-05T20:14:43.742936+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601204\",\"nba:1631200\",\"PTS\",\"<=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Kris Murray < 6.5 PTS replaced the previously returned line of 7.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

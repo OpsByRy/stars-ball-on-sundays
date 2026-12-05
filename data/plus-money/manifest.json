@@ -1973,6 +1973,13 @@
       "path": "2026-12-05/8202d88e8d78b4af.json",
       "updatedAt": "2026-12-05T17:35:56.500463+00:00",
       "count": 2
+    },
+    {
+      "date": "2026-12-05",
+      "version": "fea6e5e6dda45cb7",
+      "path": "2026-12-05/fea6e5e6dda45cb7.json",
+      "updatedAt": "2026-12-05T20:14:43.742936+00:00",
+      "count": 2
     }
   ],
   "schemaVersion": "public-plus-money-manifest-1"

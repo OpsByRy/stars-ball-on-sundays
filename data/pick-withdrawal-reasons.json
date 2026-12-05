@@ -4463,6 +4463,27 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: Scoot Henderson < 3.5 AST replaced the previously returned line of 2.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "a0ea9b7ebbc3c3f9",
+      "recordedAt": "2026-12-05T23:04:52.161065+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601201\",\"nba:1629130\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Duncan Robinson >= 11 PTS at -192 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-05\",\"nba:0022601201\",\"nba:1629130\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "a0ea9b7ebbc3c3f9",
+      "recordedAt": "2026-12-05T23:04:52.161065+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601201\",\"nba:1630573\",\"PTS\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -280 → -300. The original selection, price and result remain in the record."
     }
   ]
 }

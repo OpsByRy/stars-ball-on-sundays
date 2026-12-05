@@ -4381,6 +4381,27 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: P.J. Washington < 13.5 PTS replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "daily",
+      "sourceVersion": "cd14cec2f4070682",
+      "recordedAt": "2026-12-05T01:54:24.142643+00:00",
+      "key": "[\"2026-12-04\",\"nba:0022601203\",\"nba:1641705\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum; the saved price moved outside our allowed range (−500 or better). FanDuel saved price: -460 → -530. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-04",
+      "channel": "daily",
+      "sourceVersion": "cd14cec2f4070682",
+      "recordedAt": "2026-12-05T01:54:24.142643+00:00",
+      "key": "[\"2026-12-04\",\"nba:0022601203\",\"nba:1642264\",\"AST\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Stephon Castle >= 6 AST at -194 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-04\",\"nba:0022601203\",\"nba:1642264\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

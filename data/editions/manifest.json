@@ -7815,11 +7815,29 @@
     {
       "channel": "daily",
       "date": "2026-12-04",
+      "version": "f279c280f36293a4",
+      "path": "daily/2026-12-04/f279c280f36293a4.json",
+      "count": 0,
+      "researchCount": 7712,
+      "updatedAt": "2026-12-05T01:47:44.553834+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-04",
       "version": "3e66e2096f13ea85",
       "path": "daily/2026-12-04/3e66e2096f13ea85.json",
       "count": 0,
       "researchCount": 8511,
       "updatedAt": "2026-12-05T01:54:04.126Z"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-04",
+      "version": "cd14cec2f4070682",
+      "path": "daily/2026-12-04/cd14cec2f4070682.json",
+      "count": 0,
+      "researchCount": 7712,
+      "updatedAt": "2026-12-05T01:54:24.142643+00:00"
     }
   ],
   "schemaVersion": "public-1"

@@ -4618,6 +4618,78 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Aaron Gordon < 12.5 PTS at -128 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-06\",\"nba:0022601211\",\"nba:203932\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "61a7c417c77184e2",
+      "recordedAt": "2026-12-06T21:22:48.717502+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1627936\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -325 → -480. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "61a7c417c77184e2",
+      "recordedAt": "2026-12-06T21:22:48.717502+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1629026\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -215 → -220. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "61a7c417c77184e2",
+      "recordedAt": "2026-12-06T21:22:48.717502+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1629680\",\"PTS\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -250 → -260. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "61a7c417c77184e2",
+      "recordedAt": "2026-12-06T21:22:48.717502+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1628392\",\"REB\",\">=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Isaiah Hartenstein >= 10 REB at -156 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1628392\",\"REB\",\">=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "61a7c417c77184e2",
+      "recordedAt": "2026-12-06T21:22:48.717502+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601209\",\"nba:1630183\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "61a7c417c77184e2",
+      "recordedAt": "2026-12-06T21:22:48.717502+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601211\",\"nba:1631128\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -290 → -310. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "d31bfde8a3b7bdb2",
+      "recordedAt": "2026-12-06T21:22:48.717502+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1642349\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Ajay Mitchell >= 3 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1642349\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

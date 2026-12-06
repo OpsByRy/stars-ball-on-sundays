@@ -144,6 +144,14 @@
       "recordedAt": "2026-12-06T19:45:48.075267+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Ajay Mitchell. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-06",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-06\\\",\\\"nba:0022601207\\\",\\\"nba:1630532\\\",\\\"AST\\\",\\\">=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-06\\\",\\\"nba:0022601210\\\",\\\"nba:1628392\\\",\\\"REB\\\",\\\">=\\\",9,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "9540a0fb3d399bf3",
+      "recordedAt": "2026-12-06T21:22:48.717502+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Isaiah Hartenstein. The original picks and result remain tracked."
     }
   ]
 }

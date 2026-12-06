@@ -8198,6 +8198,24 @@
       "count": 0,
       "researchCount": 19711,
       "updatedAt": "2026-12-06T18:04:47.558704+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-06",
+      "version": "83ae961787e5c33f",
+      "path": "daily/2026-12-06/83ae961787e5c33f.json",
+      "count": 0,
+      "researchCount": 20088,
+      "updatedAt": "2026-12-06T19:39:17.552701+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-06",
+      "version": "8a02cdfcd68f7bad",
+      "path": "daily/2026-12-06/8a02cdfcd68f7bad.json",
+      "count": 0,
+      "researchCount": 20088,
+      "updatedAt": "2026-12-06T19:45:48.075267+00:00"
     }
   ],
   "schemaVersion": "public-1"

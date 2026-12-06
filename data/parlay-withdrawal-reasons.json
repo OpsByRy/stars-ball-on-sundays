@@ -136,6 +136,14 @@
       "recordedAt": "2026-12-05T22:30:22.553877+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Kevin Huerter. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-06",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-06\\\",\\\"nba:0022601205\\\",\\\"nba:1642345\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-06\\\",\\\"nba:0022601207\\\",\\\"nba:1641710\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-06\\\",\\\"nba:0022601208\\\",\\\"nba:1628404\\\",\\\"PTS\\\",\\\"<=\\\",9,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-06\\\",\\\"nba:0022601210\\\",\\\"nba:1642349\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "18f26c9c2a3a6291",
+      "recordedAt": "2026-12-06T19:45:48.075267+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Ajay Mitchell. The original picks and result remain tracked."
     }
   ]
 }

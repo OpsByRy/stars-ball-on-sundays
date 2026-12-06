@@ -27616,6 +27616,14 @@
       "espnEventId": "401937102",
       "espnAthleteId": "3155942",
       "expectedTeam": "SAC"
+    },
+    {
+      "date": "2026-12-06",
+      "eventId": "nba:0022601210",
+      "playerId": "nba:1627936",
+      "espnEventId": "401937101",
+      "espnAthleteId": "2991350",
+      "expectedTeam": "OKC"
     }
   ]
 }

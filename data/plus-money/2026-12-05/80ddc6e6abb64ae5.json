@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-05",
+  "firstPublishedAt": "2026-12-05T17:35:56.500463Z",
+  "priceNote": "Indicative cross-game references from the adopted Daily Board and saved individual leg prices. Combined prices are estimates, not offered or accepted ticket quotes. Estimates are provisional and conditional on appearance; joint probability and sportsbook EV are unverified. Same-game research suggestions are tracked separately for statistical hit rate only. Assembly is separate from posting.",
+  "quoteObservedAt": "2026-12-05T23:40:28.000Z",
+  "schemaVersion": "public-plus-money-2",
+  "tickets": [
+    {
+      "book": "draftkings",
+      "fitReasons": [
+        "Algorithm-selected value legs.",
+        "Different games limit shared rotation exposure.",
+        "Recent role, minutes and opportunity reviewed.",
+        "All saved leg prices are from the same sportsbook."
+      ],
+      "id": "9c7ff62138975435",
+      "indicativeAmericanOdds": 106,
+      "legs": [
+        {
+          "americanOdds": -423,
+          "assessment": "F5 + Team Lobs selection. Calibration is not validated.",
+          "book": "draftkings",
+          "canonicalEventId": "nba:0022601201",
+          "capturedAt": "2026-12-05T23:40:28.000Z",
+          "category": "value_safe",
+          "date": "2026-12-05",
+          "estimate": {
+            "asOf": "2026-12-05T22:22:47.014458+00:00",
+            "lossProbability": 0.14986666666666668,
+            "projection": 4.729931972789116,
+            "pushProbability": 0,
+            "status": "provisional",
+            "winProbability": 0.8501333333333333
+          },
+          "eventId": "nba:0022601201",
+          "evidence": "Provisional statistical estimate, conditional on appearance. Saved individual price; sportsbook rules, settlement and acceptance unverified.",
+          "group": "research",
+          "id": "research-2026-12-05-dd0c2b3f36e2966a",
+          "line": 3,
+          "lineType": "milestone",
+          "market": "AST",
+          "matchup": "Boston Celtics @ Detroit Pistons",
+          "operator": ">=",
+          "opponent": "DET",
+          "overtime": null,
+          "period": "full_game",
+          "player": "Derrick White",
+          "playerId": "nba:1628401",
+          "postedAt": null,
+          "product": "sportsbook",
+          "result": {
+            "actual": 3,
+            "minutesPlayed": 5,
+            "checkedAt": "2026-12-06T00:49:26.604Z",
+            "eventStatus": "live",
+            "statisticalOutcome": "reached",
+            "sportsbookSettlement": "unverified",
+            "source": "https://www.espn.com/nba/boxscore/_/gameId/401909452"
+          },
+          "resultSource": {
+            "athleteId": "3078576",
+            "eventId": "401909452",
+            "expectedTeam": "BOS",
+            "provider": "espn"
+          },
+          "ryFavorite": false,
+          "selected": true,
+          "side": "over",
+          "sourceType": "saved_sportsbook_quote_statistical_comparison",
+          "startTime": "2026-12-06T00:30:00+00:00",
+          "team": "BOS"
+        },
+        {
+          "americanOdds": -151,
+          "assessment": "F5 + Team Lobs selection. Calibration is not validated.",
+          "book": "draftkings",
+          "canonicalEventId": "nba:0022601204",
+          "capturedAt": "2026-12-05T23:40:28.000Z",
+          "category": "high_probability_aggressive",
+          "date": "2026-12-05",
+          "estimate": {
+            "asOf": "2026-12-05T22:22:47.014458+00:00",
+            "lossProbability": 0.2426857142857143,
+            "projection": 6.5843434343434355,
+            "pushProbability": 0,
+            "status": "provisional",
+            "winProbability": 0.7573142857142857
+          },
+          "eventId": "nba:0022601204",
+          "evidence": "Provisional statistical estimate, conditional on appearance. Saved individual price; sportsbook rules, settlement and acceptance unverified.",
+          "group": "research",
+          "id": "research-2026-12-05-a95880ee8c3f2f13",
+          "line": 5,
+          "lineType": "milestone",
+          "market": "AST",
+          "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+          "operator": ">=",
+          "opponent": "POR",
+          "overtime": null,
+          "period": "full_game",
+          "player": "Cam Spencer",
+          "playerId": "nba:1642285",
+          "postedAt": null,
+          "product": "sportsbook",
+          "result": {
+            "eventStatus": "scheduled",
+            "sportsbookSettlement": "unverified",
+            "statisticalOutcome": "pending"
+          },
+          "resultSource": {
+            "athleteId": "4433083",
+            "eventId": "401909453",
+            "expectedTeam": "MEM",
+            "provider": "espn"
+          },
+          "ryFavorite": false,
+          "selected": true,
+          "side": "over",
+          "sourceType": "saved_sportsbook_quote_statistical_comparison",
+          "startTime": "2026-12-06T03:00:00+00:00",
+          "team": "MEM"
+        }
+      ],
+      "postedAt": "2026-12-05T23:54:20.422043Z",
+      "priceKind": "indicative",
+      "ryFavorite": false,
+      "section": "plus_money",
+      "selectedAt": "2026-12-05T23:47:45.049725+00:00",
+      "status": "provisional"
+    }
+  ],
+  "updatedAt": "2026-12-06T00:49:26.604Z",
+  "version": "80ddc6e6abb64ae5"
+}

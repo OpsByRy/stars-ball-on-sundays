@@ -8018,6 +8018,15 @@
       "count": 0,
       "researchCount": 6855,
       "updatedAt": "2026-12-05T23:54:20.422043+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-05",
+      "version": "a7ee41fa011254ea",
+      "path": "daily/2026-12-05/a7ee41fa011254ea.json",
+      "count": 0,
+      "researchCount": 6855,
+      "updatedAt": "2026-12-06T00:49:26.604Z"
     }
   ],
   "schemaVersion": "public-1"

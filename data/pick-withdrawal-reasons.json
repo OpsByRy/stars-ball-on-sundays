@@ -4484,6 +4484,17 @@
       "recordKind": "pick",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -280 → -300. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-05",
+      "channel": "daily",
+      "sourceVersion": "26282bb140f65b89",
+      "recordedAt": "2026-12-05T23:54:20.422043+00:00",
+      "key": "[\"2026-12-05\",\"nba:0022601201\",\"nba:1629130\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Duncan Robinson >= 10 PTS at -246 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-05\",\"nba:0022601201\",\"nba:1629130\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

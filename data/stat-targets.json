@@ -26896,6 +26896,14 @@
       "espnEventId": "401909453",
       "espnAthleteId": "5112087",
       "expectedTeam": "MEM"
+    },
+    {
+      "date": "2026-12-05",
+      "eventId": "nba:0022601201",
+      "playerId": "nba:1641775",
+      "espnEventId": "401909452",
+      "espnAthleteId": "4683689",
+      "expectedTeam": "BOS"
     }
   ]
 }

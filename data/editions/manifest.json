@@ -8063,6 +8063,24 @@
       "count": 0,
       "researchCount": 6855,
       "updatedAt": "2026-12-06T02:19:34.966Z"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-05",
+      "version": "1d392e9be8400738",
+      "path": "daily/2026-12-05/1d392e9be8400738.json",
+      "count": 0,
+      "researchCount": 7208,
+      "updatedAt": "2026-12-06T02:28:21.725334+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-05",
+      "version": "0d6ca420c4672c8b",
+      "path": "daily/2026-12-05/0d6ca420c4672c8b.json",
+      "count": 0,
+      "researchCount": 7208,
+      "updatedAt": "2026-12-06T02:35:16.166593+00:00"
     }
   ],
   "schemaVersion": "public-1"

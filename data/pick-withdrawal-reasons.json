@@ -4690,6 +4690,39 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Ajay Mitchell >= 3 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1642349\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "83c06765ae88b410",
+      "recordedAt": "2026-12-06T21:55:30.404010+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601208\",\"nba:1628404\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Josh Hart < 10.5 PTS at -129 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-06\",\"nba:0022601208\",\"nba:1628404\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "77f355275058f3a4",
+      "recordedAt": "2026-12-06T21:55:30.404010+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601206\",\"nba:1630560\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Cam Thomas < 12.5 PTS at -111 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-06\",\"nba:0022601206\",\"nba:1630560\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "77f355275058f3a4",
+      "recordedAt": "2026-12-06T21:55:30.404010+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1629026\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Kenrich Williams >= 7 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1629026\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

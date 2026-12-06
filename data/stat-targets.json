@@ -27632,6 +27632,22 @@
       "espnEventId": "401937102",
       "espnAthleteId": "5106058",
       "expectedTeam": "SAC"
+    },
+    {
+      "date": "2026-12-06",
+      "eventId": "nba:0022601208",
+      "playerId": "nba:1630540",
+      "espnEventId": "401937099",
+      "espnAthleteId": "4431823",
+      "expectedTeam": "NYK"
+    },
+    {
+      "date": "2026-12-06",
+      "eventId": "nba:0022601208",
+      "playerId": "nba:1629013",
+      "espnEventId": "401937099",
+      "espnAthleteId": "3914044",
+      "expectedTeam": "NYK"
     }
   ]
 }

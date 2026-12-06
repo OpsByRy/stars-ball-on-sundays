@@ -4723,6 +4723,67 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Kenrich Williams >= 7 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1629026\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "92a0733fb12b8261",
+      "recordedAt": "2026-12-06T22:35:22.185232+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601207\",\"nba:1641783\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -226 → -233. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "92a0733fb12b8261",
+      "recordedAt": "2026-12-06T22:35:22.185232+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601207\",\"nba:1642281\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jaylon Tyson < 10.5 PTS at -109 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-06\",\"nba:0022601207\",\"nba:1642281\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "92a0733fb12b8261",
+      "recordedAt": "2026-12-06T22:35:22.185232+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601207\",\"nba:201935\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -235 → -260. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "92a0733fb12b8261",
+      "recordedAt": "2026-12-06T22:35:22.185232+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1628392\",\"REB\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. DraftKings saved price: -156 → -160. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "92a0733fb12b8261",
+      "recordedAt": "2026-12-06T22:35:22.185232+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1627936\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -235 → -248. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-06",
+      "channel": "daily",
+      "sourceVersion": "92a0733fb12b8261",
+      "recordedAt": "2026-12-06T22:35:22.185232+00:00",
+      "key": "[\"2026-12-06\",\"nba:0022601210\",\"nba:1629026\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -215 → -225. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -27648,6 +27648,14 @@
       "espnEventId": "401937099",
       "espnAthleteId": "3914044",
       "expectedTeam": "NYK"
+    },
+    {
+      "date": "2026-12-06",
+      "eventId": "nba:0022601207",
+      "playerId": "nba:1642878",
+      "espnEventId": "401937098",
+      "espnAthleteId": "5023693",
+      "expectedTeam": "CLE"
     }
   ]
 }

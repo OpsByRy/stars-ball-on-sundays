@@ -2008,6 +2008,13 @@
       "path": "2026-12-05/80ddc6e6abb64ae5.json",
       "updatedAt": "2026-12-06T00:49:26.604Z",
       "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "version": "963cd81dfbb6dbe4",
+      "path": "2026-12-05/963cd81dfbb6dbe4.json",
+      "updatedAt": "2026-12-06T01:14:19.718Z",
+      "count": 1
     }
   ],
   "schemaVersion": "public-plus-money-manifest-1"

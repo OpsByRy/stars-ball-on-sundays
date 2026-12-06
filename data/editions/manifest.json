@@ -8099,6 +8099,15 @@
       "count": 0,
       "researchCount": 7208,
       "updatedAt": "2026-12-06T03:44:50.359Z"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-05",
+      "version": "7d2c696226959233",
+      "path": "daily/2026-12-05/7d2c696226959233.json",
+      "count": 0,
+      "researchCount": 7208,
+      "updatedAt": "2026-12-06T04:05:00.776Z"
     }
   ],
   "schemaVersion": "public-1"

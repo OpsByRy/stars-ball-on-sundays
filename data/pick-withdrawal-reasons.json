@@ -4856,6 +4856,68 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -147 → -151. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "8d1a05dfc7ac9450",
+      "recordedAt": "2026-12-07T20:16:43.797959+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630200\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -267 → -331. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "8d1a05dfc7ac9450",
+      "recordedAt": "2026-12-07T20:16:43.797959+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601212\",\"nba:1626162\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -134 → -148. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "8d1a05dfc7ac9450",
+      "recordedAt": "2026-12-07T20:16:43.797959+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601213\",\"nba:1630567\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -184 → -200. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "8d1a05dfc7ac9450",
+      "recordedAt": "2026-12-07T20:16:43.797959+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601215\",\"nba:1642852\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Derik Queen >= 7 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-07\",\"nba:0022601215\",\"nba:1642852\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "8d1a05dfc7ac9450",
+      "recordedAt": "2026-12-07T20:16:43.797959+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630171\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Isaac Okoro < 8.5 PTS replaced the previously returned line of 9.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "8d1a05dfc7ac9450",
+      "recordedAt": "2026-12-07T20:16:43.797959+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1629651\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Nic Claxton >= 5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1629651\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

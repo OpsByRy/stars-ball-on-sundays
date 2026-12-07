@@ -4826,6 +4826,36 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Jonathan Kuminga < 17.5 PTS at -122 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-06\",\"nba:0022601209\",\"nba:1630228\",\"PTS\",\"<=\",17,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "a0df651904240fac",
+      "recordedAt": "2026-12-07T17:17:19.270965+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1629651\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -320 → -340. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "a0df651904240fac",
+      "recordedAt": "2026-12-07T17:17:19.270965+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601215\",\"nba:1630180\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -164 → -170. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "a0df651904240fac",
+      "recordedAt": "2026-12-07T17:17:19.270965+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630581\",\"AST\",\">=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -147 → -151. The original selection, price and result remain in the record."
     }
   ]
 }

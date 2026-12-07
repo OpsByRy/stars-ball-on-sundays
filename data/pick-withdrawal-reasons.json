@@ -4918,6 +4918,49 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Nic Claxton >= 5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1629651\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "af14c5cc74a34d8e",
+      "recordedAt": "2026-12-07T21:12:05.841128+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601215\",\"nba:1642852\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Derik Queen >= 8 PTS at -207 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-07\",\"nba:0022601215\",\"nba:1642852\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "af14c5cc74a34d8e",
+      "recordedAt": "2026-12-07T21:12:05.841128+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601213\",\"nba:1642867\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Collin Murray-Boyles >= 5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-07\",\"nba:0022601213\",\"nba:1642867\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "af14c5cc74a34d8e",
+      "recordedAt": "2026-12-07T21:12:05.841128+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601213\",\"nba:1641706\",\"PTS\",\"<=\",20,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Brandon Miller < 19.5 PTS at -106 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-07\",\"nba:0022601213\",\"nba:1641706\",\"PTS\",\"<=\",19,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "af14c5cc74a34d8e",
+      "recordedAt": "2026-12-07T21:12:05.841128+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601215\",\"nba:203110\",\"PTS\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Draymond Green < 4.5 PTS replaced the previously returned line of 5.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

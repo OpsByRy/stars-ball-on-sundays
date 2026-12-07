@@ -4961,6 +4961,28 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: Draymond Green < 4.5 PTS replaced the previously returned line of 5.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "fc124f486a87a241",
+      "recordedAt": "2026-12-07T22:46:27.284051+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601212\",\"nba:1630174\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Aaron Nesmith < 12.5 PTS at -113 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-07\",\"nba:0022601212\",\"nba:1630174\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "fc124f486a87a241",
+      "recordedAt": "2026-12-07T22:46:27.284051+00:00",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630200\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Tre Jones >= 4 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630200\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

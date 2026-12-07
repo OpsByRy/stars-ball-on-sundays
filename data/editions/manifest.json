@@ -8558,6 +8558,24 @@
       "count": 0,
       "researchCount": 12364,
       "updatedAt": "2026-12-07T21:12:05.841128+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-07",
+      "version": "375680fec19e71f1",
+      "path": "daily/2026-12-07/375680fec19e71f1.json",
+      "count": 0,
+      "researchCount": 12630,
+      "updatedAt": "2026-12-07T22:39:28.696943+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-07",
+      "version": "fc124f486a87a241",
+      "path": "daily/2026-12-07/fc124f486a87a241.json",
+      "count": 0,
+      "researchCount": 12630,
+      "updatedAt": "2026-12-07T22:46:27.284051+00:00"
     }
   ],
   "schemaVersion": "public-1"

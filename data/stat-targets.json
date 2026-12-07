@@ -28112,6 +28112,22 @@
       "espnEventId": "401937106",
       "espnAthleteId": "4997536",
       "expectedTeam": "GSW"
+    },
+    {
+      "date": "2026-12-07",
+      "eventId": "nba:0022601212",
+      "playerId": "nba:204456",
+      "espnEventId": "401937103",
+      "espnAthleteId": "2530530",
+      "expectedTeam": "IND"
+    },
+    {
+      "date": "2026-12-07",
+      "eventId": "nba:0022601214",
+      "playerId": "nba:1631165",
+      "espnEventId": "401937105",
+      "espnAthleteId": "4702177",
+      "expectedTeam": "BKN"
     }
   ]
 }

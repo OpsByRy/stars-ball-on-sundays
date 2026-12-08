@@ -5013,6 +5013,46 @@
       "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630581\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_doubtful",
       "notice": "Withdrawn after the official availability review listed Josh Giddey Doubtful. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "daec7eed4026c139",
+      "recordedAt": "2026-12-08T20:16:33.245886+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601229\",\"nba:1630573\",\"PTS\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -198 → -300. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "daec7eed4026c139",
+      "recordedAt": "2026-12-08T20:16:33.245886+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601230\",\"nba:1642285\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum; the saved price moved outside our allowed range (−500 or better). DraftKings saved price: -232 → -538. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "daec7eed4026c139",
+      "recordedAt": "2026-12-08T20:16:33.245886+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601230\",\"nba:1629640\",\"PTS\",\"<=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Keldon Johnson < 6.5 PTS replaced the previously returned line of 7.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "daec7eed4026c139",
+      "recordedAt": "2026-12-08T20:16:33.245886+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601230\",\"nba:1642844\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -200 → -210. The original selection, price and result remain in the record."
     }
   ]
 }

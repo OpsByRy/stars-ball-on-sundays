@@ -8774,6 +8774,24 @@
       "count": 0,
       "researchCount": 8530,
       "updatedAt": "2026-12-08T22:46:38.022698+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-08",
+      "version": "f690c0d5430e77d7",
+      "path": "daily/2026-12-08/f690c0d5430e77d7.json",
+      "count": 0,
+      "researchCount": 8742,
+      "updatedAt": "2026-12-08T23:19:21.797897+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-08",
+      "version": "fc164385235210e6",
+      "path": "daily/2026-12-08/fc164385235210e6.json",
+      "count": 0,
+      "researchCount": 8742,
+      "updatedAt": "2026-12-08T23:26:31.697347+00:00"
     }
   ],
   "schemaVersion": "public-1"

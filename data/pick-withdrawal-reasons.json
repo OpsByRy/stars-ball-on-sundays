@@ -5103,6 +5103,27 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -156 → -161. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "70d62b5a08d0dacc",
+      "recordedAt": "2026-12-08T22:46:38.022698+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601229\",\"nba:1630700\",\"REB\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Dyson Daniels >= 7 REB moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-08\",\"nba:0022601229\",\"nba:1630700\",\"REB\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "70d62b5a08d0dacc",
+      "recordedAt": "2026-12-08T22:46:38.022698+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601230\",\"nba:1629640\",\"REB\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. DraftKings saved price: -151 → -173. The original selection, price and result remain in the record."
     }
   ]
 }

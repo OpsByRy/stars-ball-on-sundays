@@ -152,6 +152,14 @@
       "recordedAt": "2026-12-06T21:22:48.717502+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Isaiah Hartenstein. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-08",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-08\\\",\\\"nba:0022601229\\\",\\\"nba:1629674\\\",\\\"PTS\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-08\\\",\\\"nba:0022601230\\\",\\\"nba:1642377\\\",\\\"AST\\\",\\\"<=\\\",1,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "4784304ae19eab27",
+      "recordedAt": "2026-12-08T21:11:57.820598+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Jaylen Wells. The original picks and result remain tracked."
     }
   ]
 }

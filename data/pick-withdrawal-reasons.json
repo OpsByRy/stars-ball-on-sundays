@@ -4983,6 +4983,36 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Tre Jones >= 4 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630200\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "282d547599d24797",
+      "recordedAt": "2026-12-08T00:32:47.124645+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630581\",\"AST\",\">=\",9,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_doubtful",
+      "notice": "Withdrawn after the official availability review listed Josh Giddey Doubtful. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "282d547599d24797",
+      "recordedAt": "2026-12-08T00:32:47.124645+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630581\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_doubtful",
+      "notice": "Withdrawn after the official availability review listed Josh Giddey Doubtful. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-07",
+      "channel": "daily",
+      "sourceVersion": "282d547599d24797",
+      "recordedAt": "2026-12-08T00:32:47.124645+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-12-07\",\"nba:0022601214\",\"nba:1630581\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_doubtful",
+      "notice": "Withdrawn after the official availability review listed Josh Giddey Doubtful. The original selection, price and result remain in the record."
     }
   ]
 }

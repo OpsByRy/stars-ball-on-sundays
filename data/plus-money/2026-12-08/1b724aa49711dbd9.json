@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-08",
+  "firstPublishedAt": "2026-12-08T15:51:37.510141Z",
+  "priceNote": "Indicative cross-game references from the adopted Daily Board and saved individual leg prices. Combined prices are estimates, not offered or accepted ticket quotes. Estimates are provisional and conditional on appearance; joint probability and sportsbook EV are unverified. Same-game research suggestions are tracked separately for statistical hit rate only. Assembly is separate from posting.",
+  "quoteObservedAt": "2026-12-08T23:10:31.000Z",
+  "schemaVersion": "public-plus-money-2",
+  "tickets": [
+    {
+      "book": "mixed",
+      "fitReasons": [
+        "Algorithm-selected value legs.",
+        "Different games limit shared rotation exposure.",
+        "Recent role, minutes and opportunity reviewed.",
+        "Saved leg prices come from different sportsbooks; confirm the full ticket at your book."
+      ],
+      "id": "4096bffc10df4653",
+      "indicativeAmericanOdds": -106,
+      "legs": [
+        {
+          "americanOdds": -420,
+          "assessment": "F5 + Team Lobs selection. Calibration is not validated.",
+          "book": "fanduel",
+          "canonicalEventId": "nba:0022601229",
+          "capturedAt": "2026-12-08T23:10:31.000Z",
+          "category": "value_safe",
+          "date": "2026-12-08",
+          "estimate": {
+            "asOf": "2026-12-08T21:04:18.656125+00:00",
+            "lossProbability": 0.17341062801932366,
+            "projection": 12.555497584541063,
+            "pushProbability": 0,
+            "status": "provisional",
+            "winProbability": 0.8265893719806763
+          },
+          "eventId": "nba:0022601229",
+          "evidence": "Provisional statistical estimate, conditional on appearance. Saved individual price; sportsbook rules, settlement and acceptance unverified.",
+          "group": "research",
+          "id": "research-2026-12-08-4ea482853119d452",
+          "line": 7,
+          "lineType": "milestone",
+          "market": "PTS",
+          "matchup": "Boston Celtics @ Atlanta Hawks",
+          "operator": ">=",
+          "opponent": "ATL",
+          "overtime": null,
+          "period": "full_game",
+          "player": "Neemias Queta",
+          "playerId": "nba:1629674",
+          "postedAt": null,
+          "product": "sportsbook",
+          "result": {
+            "actual": 8,
+            "minutesPlayed": 14,
+            "checkedAt": "2026-12-09T01:06:38.026Z",
+            "eventStatus": "live",
+            "statisticalOutcome": "reached",
+            "sportsbookSettlement": "unverified",
+            "source": "https://www.espn.com/nba/boxscore/_/gameId/401937079"
+          },
+          "resultSource": {
+            "athleteId": "4397424",
+            "eventId": "401937079",
+            "expectedTeam": "BOS",
+            "provider": "espn"
+          },
+          "ryFavorite": false,
+          "selected": true,
+          "side": "over",
+          "sourceType": "saved_sportsbook_quote_statistical_comparison",
+          "startTime": "2026-12-09T00:00:00+00:00",
+          "team": "BOS"
+        },
+        {
+          "americanOdds": -176,
+          "assessment": "F5 + Team Lobs selection. Calibration is not validated.",
+          "book": "draftkings",
+          "canonicalEventId": "nba:0022601230",
+          "capturedAt": "2026-12-08T23:10:31.000Z",
+          "category": "high_probability_aggressive",
+          "date": "2026-12-08",
+          "estimate": {
+            "asOf": "2026-12-08T21:04:18.656125+00:00",
+            "lossProbability": 0.19708333333333333,
+            "projection": 8.226414985839961,
+            "pushProbability": 0,
+            "status": "provisional",
+            "winProbability": 0.8029166666666667
+          },
+          "eventId": "nba:0022601230",
+          "evidence": "Provisional statistical estimate, conditional on appearance. Saved individual price; sportsbook rules, settlement and acceptance unverified.",
+          "group": "research",
+          "id": "research-2026-12-08-cc716fe4fe5d495d",
+          "line": 6,
+          "lineType": "milestone",
+          "market": "AST",
+          "matchup": "San Antonio Spurs @ Memphis Grizzlies",
+          "operator": ">=",
+          "opponent": "MEM",
+          "overtime": null,
+          "period": "full_game",
+          "player": "Stephon Castle",
+          "playerId": "nba:1642264",
+          "postedAt": null,
+          "product": "sportsbook",
+          "result": {
+            "eventStatus": "scheduled",
+            "sportsbookSettlement": "unverified",
+            "statisticalOutcome": "pending"
+          },
+          "resultSource": {
+            "athleteId": "4845367",
+            "eventId": "401937080",
+            "expectedTeam": "SAS",
+            "provider": "espn"
+          },
+          "ryFavorite": false,
+          "selected": true,
+          "side": "over",
+          "sourceType": "saved_sportsbook_quote_statistical_comparison",
+          "startTime": "2026-12-09T02:30:00+00:00",
+          "team": "SAS"
+        }
+      ],
+      "postedAt": "2026-12-08T23:26:31.697347Z",
+      "priceKind": "indicative",
+      "ryFavorite": false,
+      "section": "plus_money",
+      "selectedAt": "2026-12-08T23:19:24.177096+00:00",
+      "status": "provisional"
+    }
+  ],
+  "updatedAt": "2026-12-09T01:06:38.026Z",
+  "version": "1b724aa49711dbd9"
+}

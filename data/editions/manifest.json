@@ -8832,6 +8832,24 @@
     {
       "channel": "daily",
       "date": "2026-12-08",
+      "version": "8ef06306370f2a27",
+      "path": "daily/2026-12-08/8ef06306370f2a27.json",
+      "count": 0,
+      "researchCount": 8745,
+      "updatedAt": "2026-12-09T01:48:36.627964+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-08",
+      "version": "c9fca665a34fafd1",
+      "path": "daily/2026-12-08/c9fca665a34fafd1.json",
+      "count": 0,
+      "researchCount": 8745,
+      "updatedAt": "2026-12-09T01:55:07.674501+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-08",
       "version": "3f511f185389e856",
       "path": "daily/2026-12-08/3f511f185389e856.json",
       "count": 0,

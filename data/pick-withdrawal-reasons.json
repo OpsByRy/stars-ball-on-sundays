@@ -5134,6 +5134,37 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -164 → -172. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "c9fca665a34fafd1",
+      "recordedAt": "2026-12-09T01:55:07.674501+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601230\",\"nba:1642264\",\"AST\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Stephon Castle >= 6 AST at -205 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-08\",\"nba:0022601230\",\"nba:1642264\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "c9fca665a34fafd1",
+      "recordedAt": "2026-12-09T01:55:07.674501+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601230\",\"nba:1641707\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-08",
+      "channel": "daily",
+      "sourceVersion": "8ef06306370f2a27",
+      "recordedAt": "2026-12-09T01:55:07.674501+00:00",
+      "key": "[\"2026-12-08\",\"nba:0022601230\",\"nba:1642264\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -188 → -215. The original selection, price and result remain in the record."
     }
   ]
 }

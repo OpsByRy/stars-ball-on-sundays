@@ -8873,6 +8873,15 @@
       "count": 0,
       "researchCount": 8742,
       "updatedAt": "2026-12-09T02:52:40.732Z"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-08",
+      "version": "88a296b5ac2ae700",
+      "path": "daily/2026-12-08/88a296b5ac2ae700.json",
+      "count": 0,
+      "researchCount": 8742,
+      "updatedAt": "2026-12-09T03:12:41.463Z"
     }
   ],
   "schemaVersion": "public-1"

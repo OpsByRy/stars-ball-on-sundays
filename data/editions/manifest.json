@@ -8828,6 +8828,15 @@
       "count": 0,
       "researchCount": 8742,
       "updatedAt": "2026-12-09T01:32:48.786Z"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-08",
+      "version": "3f511f185389e856",
+      "path": "daily/2026-12-08/3f511f185389e856.json",
+      "count": 0,
+      "researchCount": 8742,
+      "updatedAt": "2026-12-09T01:56:52.935Z"
     }
   ],
   "schemaVersion": "public-1"

@@ -160,6 +160,54 @@
       "recordedAt": "2026-12-08T21:11:57.820598+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Jaylen Wells. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-10",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-10\\\",\\\"nba:0022601216\\\",\\\"nba:1631217\\\",\\\"PTS\\\",\\\">=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601217\\\",\\\"nba:1641710\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "a3396e3202fb4617",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Moussa Diabaté. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-10",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-10\\\",\\\"nba:0022601216\\\",\\\"nba:1631217\\\",\\\"PTS\\\",\\\">=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601218\\\",\\\"nba:1630169\\\",\\\"AST\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "a3396e3202fb4617",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Moussa Diabaté. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-10",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-10\\\",\\\"nba:0022601223\\\",\\\"nba:1629001\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601225\\\",\\\"nba:1629631\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601227\\\",\\\"nba:1642845\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "a3396e3202fb4617",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+395) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-10",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-10\\\",\\\"nba:0022601217\\\",\\\"nba:1641710\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601218\\\",\\\"nba:1629614\\\",\\\"AST\\\",\\\">=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601225\\\",\\\"nba:1629631\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "a3396e3202fb4617",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+377) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-10",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-10\\\",\\\"nba:0022601218\\\",\\\"nba:1629614\\\",\\\"AST\\\",\\\">=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601223\\\",\\\"nba:203110\\\",\\\"AST\\\",\\\"<=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601227\\\",\\\"nba:1642845\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "a3396e3202fb4617",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+368) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-10",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-10\\\",\\\"nba:0022601217\\\",\\\"nba:1626181\\\",\\\"PTS\\\",\\\">=\\\",15,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601218\\\",\\\"nba:1630174\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601221\\\",\\\"nba:1630193\\\",\\\"AST\\\",\\\">=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-10\\\",\\\"nba:0022601222\\\",\\\"nba:1628415\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "a3396e3202fb4617",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+393) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
     }
   ]
 }

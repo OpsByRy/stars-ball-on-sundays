@@ -5165,6 +5165,175 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -188 → -215. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601216\",\"nba:1631217\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Moussa Diabaté >= 7 PTS at -198 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601216\",\"nba:1631217\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601217\",\"nba:1630188\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jalen Smith >= 11 PTS at -186 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601217\",\"nba:1630188\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601220\",\"nba:1628378\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -317 → -355. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601223\",\"nba:1631124\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -275 → -301. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601223\",\"nba:1631124\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Julian Strawther >= 4 PTS at -360 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601223\",\"nba:1631124\",\"PTS\",\">=\",4,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601226\",\"nba:1642263\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Reed Sheppard >= 4 PTS at -450 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601226\",\"nba:1642263\",\"PTS\",\">=\",4,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601216\",\"nba:1628969\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Mikal Bridges >= 2 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601216\",\"nba:1628969\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601216\",\"nba:1641706\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Brandon Miller < 19.5 PTS at -123 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601216\",\"nba:1641706\",\"PTS\",\"<=\",19,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601218\",\"nba:1629027\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -167 → -179. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601218\",\"nba:1626162\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Kelly Oubre Jr. >= 10 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601218\",\"nba:1626162\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601220\",\"nba:1630558\",\"AST\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Davion Mitchell < 8.5 AST replaced the previously returned line of 9.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601219\",\"nba:1630180\",\"REB\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Saddiq Bey >= 3 REB moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601219\",\"nba:1630180\",\"REB\",\">=\",3,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601221\",\"nba:1643415\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -146 → -160. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601221\",\"nba:1630567\",\"AST\",\"<=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Scottie Barnes < 5.5 AST replaced the previously returned line of 6.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601228\",\"nba:202681\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -161 → -177. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "2e28f1db9a4bf752",
+      "recordedAt": "2026-12-10T22:53:58.189323+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601225\",\"nba:1630538\",\"3PM\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Bones Hyland >= 2 3PM moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601225\",\"nba:1630538\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

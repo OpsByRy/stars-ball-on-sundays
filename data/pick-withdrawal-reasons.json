@@ -5334,6 +5334,86 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Bones Hyland >= 2 3PM moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-10\",\"nba:0022601225\",\"nba:1630538\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "78cb070b74af0949",
+      "recordedAt": "2026-12-10T23:38:59.659462+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601218\",\"nba:1626162\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -250 → -260. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "78cb070b74af0949",
+      "recordedAt": "2026-12-10T23:38:59.659462+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601220\",\"nba:1630558\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -223 → -239. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "78cb070b74af0949",
+      "recordedAt": "2026-12-10T23:38:59.659462+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601223\",\"nba:1641764\",\"REB\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Brandin Podziemski < 4.5 REB replaced the previously returned line of 5.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "78cb070b74af0949",
+      "recordedAt": "2026-12-10T23:38:59.659462+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601218\",\"nba:1641731\",\"PTS\",\"<=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Bilal Coulibaly < 6.5 PTS replaced the previously returned line of 7.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "78cb070b74af0949",
+      "recordedAt": "2026-12-10T23:38:59.659462+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601221\",\"nba:1628398\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -137 → -167. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "78cb070b74af0949",
+      "recordedAt": "2026-12-10T23:38:59.659462+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601228\",\"nba:1642258\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Zaccharie Risacher < 7.5 PTS replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "78cb070b74af0949",
+      "recordedAt": "2026-12-10T23:38:59.659462+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601225\",\"nba:1630228\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Jonathan Kuminga < 15.5 PTS replaced the previously returned line of 16.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "78cb070b74af0949",
+      "recordedAt": "2026-12-10T23:38:59.659462+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601223\",\"nba:203932\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Aaron Gordon < 10.5 PTS replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

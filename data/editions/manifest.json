@@ -9084,6 +9084,15 @@
     {
       "channel": "daily",
       "date": "2026-12-10",
+      "version": "0001daaff8c95ee1",
+      "path": "daily/2026-12-10/0001daaff8c95ee1.json",
+      "count": 0,
+      "researchCount": 44385,
+      "updatedAt": "2026-12-11T04:21:59.323057+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-10",
       "version": "d15315b62fe53838",
       "path": "daily/2026-12-10/d15315b62fe53838.json",
       "count": 0,

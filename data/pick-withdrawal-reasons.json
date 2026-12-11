@@ -5455,6 +5455,26 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Tari Eason >= 6 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-10\",\"nba:0022601226\",\"nba:1631106\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "006e4e04a00a04dd",
+      "recordedAt": "2026-12-11T03:55:11.618377+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-10\",\"nba:0022601223\",\"nba:1629001\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed De'Anthony Melton Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "006e4e04a00a04dd",
+      "recordedAt": "2026-12-11T03:55:11.618377+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-10\",\"nba:0022601223\",\"nba:1629001\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed De'Anthony Melton Out. The original selection, price and result remain in the record."
     }
   ]
 }

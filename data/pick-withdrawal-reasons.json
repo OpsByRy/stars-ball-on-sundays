@@ -5414,6 +5414,47 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: Aaron Gordon < 10.5 PTS replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "1ea6eddc336ea611",
+      "recordedAt": "2026-12-11T02:17:06.050209+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601225\",\"nba:1630538\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -338 → -343. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "a4a4cf06792edd2a",
+      "recordedAt": "2026-12-11T02:17:06.050209+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601224\",\"nba:203994\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -192 → -245. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "a4a4cf06792edd2a",
+      "recordedAt": "2026-12-11T02:17:06.050209+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601223\",\"nba:201942\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "probability_below_floor",
+      "notice": "Withdrawn after review: the saved win estimate fell below the Bench minimum; the more cautious win estimate fell below our minimum. FanDuel saved price: -115 → -115. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "daily",
+      "sourceVersion": "a4a4cf06792edd2a",
+      "recordedAt": "2026-12-11T02:17:06.050209+00:00",
+      "key": "[\"2026-12-10\",\"nba:0022601226\",\"nba:1631106\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Tari Eason >= 6 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-10\",\"nba:0022601226\",\"nba:1631106\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

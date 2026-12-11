@@ -11,7 +11,8 @@ def validate_matchups(body):
     seen=set()
     for game in body['games']:
         fields={'date','nbaEventId','eventIds','awayTeam','homeTeam'};keys(game,fields,fields);day(game['date'])
-        if not re.fullmatch(r'002\d{7}',game['nbaEventId']):raise ValueError('Invalid NBA game identity')
+        # 002 regular season, 004 playoffs, 005 play-in, 006 NBA Cup final (not preseason 001 or All-Star 003).
+        if not re.fullmatch(r'00[2456]\d{7}',game['nbaEventId']):raise ValueError('Invalid NBA game identity')
         if not isinstance(game['eventIds'],list) or not game['eventIds'] or len(game['eventIds'])>30 or game['eventIds']!=sorted(set(game['eventIds'])):raise ValueError('Invalid game aliases')
         for event in game['eventIds']:
             text(event,150)

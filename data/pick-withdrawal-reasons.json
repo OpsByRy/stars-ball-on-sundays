@@ -5475,6 +5475,26 @@
       "key": "[\"2026-12-10\",\"nba:0022601223\",\"nba:1629001\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_out",
       "notice": "Withdrawn after the official availability review listed De'Anthony Melton Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "daily",
+      "sourceVersion": "2456359909e1fae8",
+      "recordedAt": "2026-12-11T22:42:56.361714+00:00",
+      "key": "[\"2026-12-11\",\"nba:0062600001\",\"nba:1628401\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -225 → -234. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "daily",
+      "sourceVersion": "2456359909e1fae8",
+      "recordedAt": "2026-12-11T22:42:56.361714+00:00",
+      "key": "[\"2026-12-11\",\"nba:0062600001\",\"nba:1630170\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Devin Vassell < 11.5 PTS replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

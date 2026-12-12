@@ -30784,6 +30784,14 @@
       "espnEventId": "401910097",
       "espnAthleteId": "4280151",
       "expectedTeam": "ATL"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600344",
+      "playerId": "nba:1629001",
+      "espnEventId": "401910093",
+      "espnAthleteId": "4066436",
+      "expectedTeam": "GSW"
     }
   ]
 }

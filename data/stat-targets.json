@@ -30768,6 +30768,22 @@
       "espnEventId": "401910094",
       "espnAthleteId": "4431772",
       "expectedTeam": "MIA"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600348",
+      "playerId": "nba:1629057",
+      "espnEventId": "401910097",
+      "espnAthleteId": "4066211",
+      "expectedTeam": "POR"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600348",
+      "playerId": "nba:1630557",
+      "espnEventId": "401910097",
+      "espnAthleteId": "4280151",
+      "expectedTeam": "ATL"
     }
   ]
 }

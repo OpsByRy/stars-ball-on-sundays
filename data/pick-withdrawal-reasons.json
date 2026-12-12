@@ -5495,6 +5495,26 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Devin Vassell < 11.5 PTS replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "daily",
+      "sourceVersion": "2ad4ebf5dc668174",
+      "recordedAt": "2026-12-12T00:22:29.018225+00:00",
+      "key": "[\"2026-12-11\",\"nba:0062600001\",\"nba:1630577\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -275 → -310. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "daily",
+      "sourceVersion": "2ad4ebf5dc668174",
+      "recordedAt": "2026-12-12T00:22:29.018225+00:00",
+      "key": "[\"2026-12-11\",\"nba:0062600001\",\"nba:202331\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Paul George < 17.5 PTS replaced the previously returned line of 18.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

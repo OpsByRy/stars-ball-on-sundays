@@ -30752,6 +30752,22 @@
       "espnEventId": "401910095",
       "espnAthleteId": "3136196",
       "expectedTeam": "MIN"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600344",
+      "playerId": "nba:1629646",
+      "espnEventId": "401910093",
+      "espnAthleteId": "4397886",
+      "expectedTeam": "GSW"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600345",
+      "playerId": "nba:1642066",
+      "espnEventId": "401910094",
+      "espnAthleteId": "4431772",
+      "expectedTeam": "MIA"
     }
   ]
 }

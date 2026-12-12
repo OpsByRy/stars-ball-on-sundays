@@ -5690,6 +5690,27 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Dyson Daniels >= 7 REB moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-12\",\"nba:0022600348\",\"nba:1630700\",\"REB\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "daily",
+      "sourceVersion": "810728582a1a594d",
+      "recordedAt": "2026-12-12T21:15:15.422655+00:00",
+      "key": "[\"2026-12-12\",\"nba:0022600342\",\"nba:203471\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Dennis Schroder > 2.5 AST at +109 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-12\",\"nba:0022600342\",\"nba:203471\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "daily",
+      "sourceVersion": "810728582a1a594d",
+      "recordedAt": "2026-12-12T21:15:15.422655+00:00",
+      "key": "[\"2026-12-12\",\"nba:0022600347\",\"nba:1642846\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -163 → -188. The original selection, price and result remain in the record."
     }
   ]
 }

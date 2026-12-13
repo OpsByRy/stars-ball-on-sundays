@@ -30792,6 +30792,22 @@
       "espnEventId": "401910093",
       "espnAthleteId": "4066436",
       "expectedTeam": "GSW"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600343",
+      "playerId": "nba:1629645",
+      "espnEventId": "401910092",
+      "espnAthleteId": "4397140",
+      "expectedTeam": "ORL"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600344",
+      "playerId": "nba:1643509",
+      "espnEventId": "401910093",
+      "espnAthleteId": "5041951",
+      "expectedTeam": "CLE"
     }
   ]
 }

@@ -30808,6 +30808,22 @@
       "espnEventId": "401910093",
       "espnAthleteId": "5041951",
       "expectedTeam": "CLE"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600347",
+      "playerId": "nba:1629637",
+      "espnEventId": "401910096",
+      "espnAthleteId": "4397077",
+      "expectedTeam": "UTA"
+    },
+    {
+      "date": "2026-12-12",
+      "eventId": "nba:0022600347",
+      "playerId": "nba:1641729",
+      "espnEventId": "401910096",
+      "espnAthleteId": "5105839",
+      "expectedTeam": "UTA"
     }
   ]
 }

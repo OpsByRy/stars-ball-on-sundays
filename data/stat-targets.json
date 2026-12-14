@@ -31872,6 +31872,118 @@
       "espnEventId": "401910114",
       "espnAthleteId": "4395628",
       "expectedTeam": "NOP"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600355",
+      "playerId": "nba:1642419",
+      "espnEventId": "401910104",
+      "espnAthleteId": "4431893",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600355",
+      "playerId": "nba:1643512",
+      "espnEventId": "401910104",
+      "espnAthleteId": "5149115",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600355",
+      "playerId": "nba:1642867",
+      "espnEventId": "401910104",
+      "espnAthleteId": "5093267",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600355",
+      "playerId": "nba:1642347",
+      "espnEventId": "401910104",
+      "espnAthleteId": "4432241",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600356",
+      "playerId": "nba:1641730",
+      "espnEventId": "401910105",
+      "espnAthleteId": "4712896",
+      "expectedTeam": "BKN"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600356",
+      "playerId": "nba:1642856",
+      "espnEventId": "401910105",
+      "espnAthleteId": "5175643",
+      "expectedTeam": "BKN"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600358",
+      "playerId": "nba:1630573",
+      "espnEventId": "401910107",
+      "espnAthleteId": "4065804",
+      "expectedTeam": "BOS"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600358",
+      "playerId": "nba:1631248",
+      "espnEventId": "401910107",
+      "espnAthleteId": "4593841",
+      "expectedTeam": "BOS"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600359",
+      "playerId": "nba:1627741",
+      "espnEventId": "401910108",
+      "espnAthleteId": "2990984",
+      "expectedTeam": "CHI"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600359",
+      "playerId": "nba:1630200",
+      "espnEventId": "401910108",
+      "espnAthleteId": "4395626",
+      "expectedTeam": "CHI"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600359",
+      "playerId": "nba:203952",
+      "espnEventId": "401910108",
+      "espnAthleteId": "3059319",
+      "expectedTeam": "MIA"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600360",
+      "playerId": "nba:1643417",
+      "espnEventId": "401910109",
+      "espnAthleteId": "5164559",
+      "expectedTeam": "MIL"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600360",
+      "playerId": "nba:1631172",
+      "espnEventId": "401910109",
+      "espnAthleteId": "4997526",
+      "expectedTeam": "MIL"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600365",
+      "playerId": "nba:1629020",
+      "espnEventId": "401910114",
+      "espnAthleteId": "4278077",
+      "expectedTeam": "LAL"
     }
   ]
 }

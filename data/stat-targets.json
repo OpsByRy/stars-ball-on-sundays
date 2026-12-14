@@ -31984,6 +31984,86 @@
       "espnEventId": "401910114",
       "espnAthleteId": "4278077",
       "expectedTeam": "LAL"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600356",
+      "playerId": "nba:1642449",
+      "espnEventId": "401910105",
+      "espnAthleteId": "4397882",
+      "expectedTeam": "DET"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600359",
+      "playerId": "nba:1629651",
+      "espnEventId": "401910108",
+      "espnAthleteId": "4278067",
+      "expectedTeam": "CHI"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600359",
+      "playerId": "nba:1630172",
+      "espnEventId": "401910108",
+      "espnAthleteId": "4431687",
+      "expectedTeam": "CHI"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600359",
+      "playerId": "nba:1643553",
+      "espnEventId": "401910108",
+      "espnAthleteId": "5107157",
+      "expectedTeam": "MIA"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600361",
+      "playerId": "nba:1629001",
+      "espnEventId": "401910110",
+      "espnAthleteId": "4066436",
+      "expectedTeam": "GSW"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600362",
+      "playerId": "nba:1629013",
+      "espnEventId": "401910111",
+      "espnAthleteId": "3914044",
+      "expectedTeam": "NYK"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600364",
+      "playerId": "nba:1641729",
+      "espnEventId": "401910113",
+      "espnAthleteId": "5105839",
+      "expectedTeam": "UTA"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600364",
+      "playerId": "nba:1630538",
+      "espnEventId": "401910113",
+      "espnAthleteId": "4592492",
+      "expectedTeam": "MIN"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600365",
+      "playerId": "nba:1630180",
+      "espnEventId": "401910114",
+      "espnAthleteId": "4397136",
+      "expectedTeam": "NOP"
+    },
+    {
+      "date": "2026-12-14",
+      "eventId": "nba:0022600365",
+      "playerId": "nba:1642852",
+      "espnEventId": "401910114",
+      "espnAthleteId": "4869780",
+      "expectedTeam": "NOP"
     }
   ]
 }

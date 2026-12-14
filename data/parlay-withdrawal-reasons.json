@@ -264,6 +264,14 @@
       "recordedAt": "2026-12-14T20:40:27.353033+00:00",
       "reasonCode": "validation_requirements_not_met",
       "notice": "Withdrawn after review: a teammate availability change requires a new role review. Affected players: Jaden McDaniels. The original result remains tracked."
+    },
+    {
+      "date": "2026-12-14",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-14\\\",\\\"nba:0022600355\\\",\\\"nba:1629632\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-14\\\",\\\"nba:0022600356\\\",\\\"nba:1642450\\\",\\\"AST\\\",\\\"<=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-14\\\",\\\"nba:0022600359\\\",\\\"nba:1630188\\\",\\\"PTS\\\",\\\">=\\\",10,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-14\\\",\\\"nba:0022600365\\\",\\\"nba:1630559\\\",\\\"AST\\\",\\\"<=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "906158e990c4d203",
+      "recordedAt": "2026-12-14T23:11:59.321158+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+398) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
     }
   ]
 }

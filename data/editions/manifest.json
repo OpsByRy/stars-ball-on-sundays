@@ -9521,6 +9521,15 @@
       "count": 0,
       "researchCount": 15287,
       "updatedAt": "2026-12-14T15:52:32.473434+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-14",
+      "version": "a554dc0b52e66e08",
+      "path": "daily/2026-12-14/a554dc0b52e66e08.json",
+      "count": 0,
+      "researchCount": 15287,
+      "updatedAt": "2026-12-14T18:10:56.498004+00:00"
     }
   ],
   "schemaVersion": "public-1"

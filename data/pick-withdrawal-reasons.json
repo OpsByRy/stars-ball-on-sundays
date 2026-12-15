@@ -6604,6 +6604,68 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Jeremiah Fears >= 4 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-14\",\"nba:0022600365\",\"nba:1642847\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "5646827ff1bc40e5",
+      "recordedAt": "2026-12-15T00:07:52.858045+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600359\",\"nba:1628389\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -233 → -267. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "5646827ff1bc40e5",
+      "recordedAt": "2026-12-15T00:07:52.858045+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600360\",\"nba:1629023\",\"AST\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "moved_to_bench",
+      "notice": "Moved to Bench research after review: another eligible Lob was selected for this team and game. DraftKings saved price: +101 → +101. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "f1785c65ebb53b8b",
+      "recordedAt": "2026-12-15T00:07:52.858045+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600359\",\"nba:1629651\",\"REB\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. FanDuel saved price: -142 → -156. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "f1785c65ebb53b8b",
+      "recordedAt": "2026-12-15T00:07:52.858045+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600360\",\"nba:1628997\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -141 → -151. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "f1785c65ebb53b8b",
+      "recordedAt": "2026-12-15T00:07:52.858045+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600362\",\"nba:1626157\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Karl-Anthony Towns >= 3 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-14\",\"nba:0022600362\",\"nba:1626157\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "f1785c65ebb53b8b",
+      "recordedAt": "2026-12-15T00:07:52.858045+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600362\",\"nba:1628404\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Josh Hart < 9.5 PTS at -120 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-14\",\"nba:0022600362\",\"nba:1628404\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

@@ -6698,6 +6698,38 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Derik Queen >= 7 PTS at -330 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-14\",\"nba:0022600365\",\"nba:1642852\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "295820e9b0201ae0",
+      "recordedAt": "2026-12-15T17:10:10.042977+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600366\",\"nba:201935\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because James Harden >= 5 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-15\",\"nba:0022600366\",\"nba:201935\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "295820e9b0201ae0",
+      "recordedAt": "2026-12-15T17:10:10.042977+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1642270\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Donovan Clingan < 12.5 PTS replaced the previously returned line of 13.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "295820e9b0201ae0",
+      "recordedAt": "2026-12-15T17:10:10.042977+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:203999\",\"PTS\",\"<=\",24,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nikola Jokic < 25.5 PTS at -122 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-15\",\"nba:0022600367\",\"nba:203999\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

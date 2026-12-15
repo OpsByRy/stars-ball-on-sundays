@@ -9728,6 +9728,24 @@
       "count": 0,
       "researchCount": 40362,
       "updatedAt": "2026-12-15T01:56:58.632237+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-12",
+      "version": "babb5a490887004d",
+      "path": "daily/2026-12-12/babb5a490887004d.json",
+      "count": 0,
+      "researchCount": 29625,
+      "updatedAt": "2026-12-15T14:04:57.166Z"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-14",
+      "version": "afa31a42be052bb4",
+      "path": "daily/2026-12-14/afa31a42be052bb4.json",
+      "count": 0,
+      "researchCount": 40362,
+      "updatedAt": "2026-12-15T14:04:57.166Z"
     }
   ],
   "schemaVersion": "public-1"

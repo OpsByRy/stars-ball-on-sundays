@@ -9710,6 +9710,15 @@
       "count": 0,
       "researchCount": 40362,
       "updatedAt": "2026-12-15T01:36:46.392262+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-14",
+      "version": "0a4e9a6ecbf5230b",
+      "path": "daily/2026-12-14/0a4e9a6ecbf5230b.json",
+      "count": 0,
+      "researchCount": 40362,
+      "updatedAt": "2026-12-15T01:52:15.577564+00:00"
     }
   ],
   "schemaVersion": "public-1"

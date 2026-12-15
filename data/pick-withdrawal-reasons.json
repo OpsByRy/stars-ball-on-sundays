@@ -6666,6 +6666,38 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Josh Hart < 9.5 PTS at -120 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-14\",\"nba:0022600362\",\"nba:1628404\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "ffc751f62cff58df",
+      "recordedAt": "2026-12-15T00:40:54.548326+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600360\",\"nba:1630230\",\"REB\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Naji Marshall < 2.5 REB replaced the previously returned line of 3.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "ffc751f62cff58df",
+      "recordedAt": "2026-12-15T00:40:54.548326+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600360\",\"nba:1630583\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Santi Aldama < 10.5 PTS at -118 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-14\",\"nba:0022600360\",\"nba:1630583\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "daily",
+      "sourceVersion": "ffc751f62cff58df",
+      "recordedAt": "2026-12-15T00:40:54.548326+00:00",
+      "key": "[\"2026-12-14\",\"nba:0022600365\",\"nba:1642852\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Derik Queen >= 7 PTS at -330 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-14\",\"nba:0022600365\",\"nba:1642852\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

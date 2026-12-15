@@ -6730,6 +6730,57 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Nikola Jokic < 25.5 PTS at -122 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-15\",\"nba:0022600367\",\"nba:203999\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "139db4e7aa241351",
+      "recordedAt": "2026-12-15T20:08:08.489352+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600366\",\"nba:201935\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -323 → -369. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "139db4e7aa241351",
+      "recordedAt": "2026-12-15T20:08:08.489352+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600366\",\"nba:1643509\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -360 → -378. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "139db4e7aa241351",
+      "recordedAt": "2026-12-15T20:08:08.489352+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1631124\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Julian Strawther >= 6 PTS at -263 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1631124\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "139db4e7aa241351",
+      "recordedAt": "2026-12-15T20:08:08.489352+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600366\",\"nba:1631212\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -156 → -186. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "139db4e7aa241351",
+      "recordedAt": "2026-12-15T20:08:08.489352+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:201942\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: DeMar DeRozan < 9.5 PTS replaced the previously returned line of 10.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

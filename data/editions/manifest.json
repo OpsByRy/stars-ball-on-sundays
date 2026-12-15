@@ -9719,6 +9719,15 @@
       "count": 0,
       "researchCount": 40362,
       "updatedAt": "2026-12-15T01:52:15.577564+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-14",
+      "version": "791673aa2cb1865f",
+      "path": "daily/2026-12-14/791673aa2cb1865f.json",
+      "count": 0,
+      "researchCount": 40362,
+      "updatedAt": "2026-12-15T01:56:58.632237+00:00"
     }
   ],
   "schemaVersion": "public-1"

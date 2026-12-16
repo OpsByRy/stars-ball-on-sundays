@@ -33648,6 +33648,14 @@
       "espnEventId": "401910128",
       "espnAthleteId": "4997526",
       "expectedTeam": "MIL"
+    },
+    {
+      "date": "2026-12-16",
+      "eventId": "nba:0022600380",
+      "playerId": "nba:1626168",
+      "espnEventId": "401910129",
+      "espnAthleteId": "3136196",
+      "expectedTeam": "MIN"
     }
   ]
 }

@@ -2792,6 +2792,13 @@
       "path": "2026-12-16/c282e511eb18d8a1.json",
       "updatedAt": "2026-12-16T23:13:14.493377+00:00",
       "count": 6
+    },
+    {
+      "date": "2026-12-16",
+      "version": "070445b3bc55b147",
+      "path": "2026-12-16/070445b3bc55b147.json",
+      "updatedAt": "2026-12-16T23:53:31.438194+00:00",
+      "count": 5
     }
   ],
   "schemaVersion": "public-plus-money-manifest-1"

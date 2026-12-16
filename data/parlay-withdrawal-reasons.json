@@ -368,6 +368,14 @@
       "recordedAt": "2026-12-16T23:13:14.493377+00:00",
       "reasonCode": "estimated_price_below_minimum",
       "notice": "Withdrawn after saved leg prices moved: the estimated combined price fell below our −110 minimum. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-16",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-16\\\",\\\"nba:0022600377\\\",\\\"nba:1628404\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600378\\\",\\\"nba:1642349\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "070445b3bc55b147",
+      "recordedAt": "2026-12-16T23:53:31.438194+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Ajay Mitchell. The original picks and result remain tracked."
     }
   ]
 }

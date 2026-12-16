@@ -7383,6 +7383,98 @@
       "recordKind": "bench",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600373\",\"nba:1642843\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -324 → -336. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600378\",\"nba:1627936\",\"REB\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Alex Caruso < 3.5 REB replaced the previously returned line of 4.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600377\",\"nba:1629013\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Landry Shamet >= 7 PTS at -400 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-16\",\"nba:0022600377\",\"nba:1629013\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600377\",\"nba:1630180\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -273 → -361. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600375\",\"nba:203994\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600375\",\"nba:1642846\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600373\",\"nba:1641730\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Noah Clowney >= 7 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-16\",\"nba:0022600373\",\"nba:1641730\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600373\",\"nba:1629655\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Daniel Gafford < 12.5 PTS replaced the previously returned line of 13.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "956054181ad5a0db",
+      "recordedAt": "2026-12-16T22:33:45.231535+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600378\",\"nba:1627734\",\"AST\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -138 → -160. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -336,6 +336,22 @@
       "recordedAt": "2026-12-16T20:45:33.662257+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Neemias Queta. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-16",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-16\\\",\\\"nba:0022600368\\\",\\\"nba:1642273\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600377\\\",\\\"nba:1628404\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e4a615f2f81adfb1",
+      "recordedAt": "2026-12-16T22:47:42.519850+00:00",
+      "reasonCode": "estimated_price_below_minimum",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price fell below our −110 minimum. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-16",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-16\\\",\\\"nba:0022600369\\\",\\\"nba:203471\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600371\\\",\\\"nba:1629614\\\",\\\"PTS\\\",\\\"<=\\\",13,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600380\\\",\\\"nba:1630183\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e4a615f2f81adfb1",
+      "recordedAt": "2026-12-16T22:47:42.519850+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Andrew Nembhard. The original picks and result remain tracked."
     }
   ]
 }

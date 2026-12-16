@@ -6895,6 +6895,36 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Devin Vassell < 13.5 PTS at -128 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-15\",\"nba:0022600366\",\"nba:1630170\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "c77f6c180cc0c70d",
+      "recordedAt": "2026-12-16T03:05:38.949582+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1631321\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Sidy Cissoko < 1.5 AST replaced the previously returned line of 2.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "c77f6c180cc0c70d",
+      "recordedAt": "2026-12-16T03:05:38.949582+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1642270\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Donovan Clingan < 0.5 3PM replaced the previously returned line of 1.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "c77f6c180cc0c70d",
+      "recordedAt": "2026-12-16T03:05:38.949582+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1642270\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Donovan Clingan < 12.5 PTS replaced the previously returned line of 13.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

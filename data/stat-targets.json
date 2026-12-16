@@ -32320,6 +32320,22 @@
       "espnEventId": "401910115",
       "espnAthleteId": "5061568",
       "expectedTeam": "SAS"
+    },
+    {
+      "date": "2026-12-15",
+      "eventId": "nba:0022600367",
+      "playerId": "nba:1629057",
+      "espnEventId": "401910116",
+      "espnAthleteId": "4066211",
+      "expectedTeam": "POR"
+    },
+    {
+      "date": "2026-12-15",
+      "eventId": "nba:0022600367",
+      "playerId": "nba:1642350",
+      "espnEventId": "401910116",
+      "espnAthleteId": "4698719",
+      "expectedTeam": "DEN"
     }
   ]
 }

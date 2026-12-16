@@ -280,6 +280,38 @@
       "recordedAt": "2026-12-14T23:46:31.900367+00:00",
       "reasonCode": "estimated_price_outside_section",
       "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+379) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-16",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-16\\\",\\\"nba:0022600374\\\",\\\"nba:1629628\\\",\\\"PTS\\\",\\\">=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600380\\\",\\\"nba:1630183\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "41aed9cdb5f66b21",
+      "recordedAt": "2026-12-16T17:11:13.705341+00:00",
+      "reasonCode": "estimated_price_below_minimum",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price fell below our −110 minimum. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-16",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-16\\\",\\\"nba:0022600372\\\",\\\"nba:1628378\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600378\\\",\\\"nba:1628983\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "41aed9cdb5f66b21",
+      "recordedAt": "2026-12-16T17:11:13.705341+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Shai Gilgeous-Alexander. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-16",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-16\\\",\\\"nba:0022600370\\\",\\\"nba:1628381\\\",\\\"AST\\\",\\\"<=\\\",1,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600374\\\",\\\"nba:1629628\\\",\\\"PTS\\\",\\\">=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "41aed9cdb5f66b21",
+      "recordedAt": "2026-12-16T17:11:13.705341+00:00",
+      "reasonCode": "estimated_price_below_minimum",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price fell below our −110 minimum. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-16",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-16\\\",\\\"nba:0022600374\\\",\\\"nba:1630193\\\",\\\"AST\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600376\\\",\\\"nba:202691\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600378\\\",\\\"nba:1628983\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-16\\\",\\\"nba:0022600380\\\",\\\"nba:1630228\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "41aed9cdb5f66b21",
+      "recordedAt": "2026-12-16T17:11:13.705341+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Shai Gilgeous-Alexander. The original picks and result remain tracked."
     }
   ]
 }

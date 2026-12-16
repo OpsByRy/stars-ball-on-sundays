@@ -6853,6 +6853,48 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: Scoot Henderson < 15.5 PTS replaced the previously returned line of 16.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "67b75ed46c8a2255",
+      "recordedAt": "2026-12-16T00:08:32.045520+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1631128\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -325 → -363. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "67b75ed46c8a2255",
+      "recordedAt": "2026-12-16T00:08:32.045520+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1631124\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Julian Strawther >= 7 PTS at -188 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-15\",\"nba:0022600367\",\"nba:1631124\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "67b75ed46c8a2255",
+      "recordedAt": "2026-12-16T00:08:32.045520+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600366\",\"nba:1642264\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -186 → -216. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "daily",
+      "sourceVersion": "67b75ed46c8a2255",
+      "recordedAt": "2026-12-16T00:08:32.045520+00:00",
+      "key": "[\"2026-12-15\",\"nba:0022600366\",\"nba:1630170\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Devin Vassell < 13.5 PTS at -128 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-15\",\"nba:0022600366\",\"nba:1630170\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

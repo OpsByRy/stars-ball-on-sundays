@@ -34072,6 +34072,14 @@
       "espnEventId": "401910132",
       "espnAthleteId": "4280151",
       "expectedTeam": "ATL"
+    },
+    {
+      "date": "2026-12-17",
+      "eventId": "nba:0022600382",
+      "playerId": "nba:1631108",
+      "espnEventId": "401910131",
+      "espnAthleteId": "4432582",
+      "expectedTeam": "DAL"
     }
   ]
 }

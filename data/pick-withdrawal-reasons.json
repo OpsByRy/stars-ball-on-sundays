@@ -7947,6 +7947,26 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Ousmane Dieng < 8.5 PTS at -111 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-16\",\"nba:0022600379\",\"nba:1631172\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "db3242fc37c703f3",
+      "recordedAt": "2026-12-17T01:41:25.008470+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600380\",\"nba:1630559\",\"AST\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Austin Reaves < 4.5 AST replaced the previously returned line of 5.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "daily",
+      "sourceVersion": "db3242fc37c703f3",
+      "recordedAt": "2026-12-17T01:41:25.008470+00:00",
+      "key": "[\"2026-12-16\",\"nba:0022600380\",\"nba:1629680\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -188 → -265. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -33720,6 +33720,22 @@
       "espnEventId": "401910123",
       "espnAthleteId": "4432241",
       "expectedTeam": "TOR"
+    },
+    {
+      "date": "2026-12-16",
+      "eventId": "nba:0022600380",
+      "playerId": "nba:1629656",
+      "espnEventId": "401910129",
+      "espnAthleteId": "4397014",
+      "expectedTeam": "LAL"
+    },
+    {
+      "date": "2026-12-16",
+      "eventId": "nba:0022600380",
+      "playerId": "nba:1630533",
+      "espnEventId": "401910129",
+      "espnAthleteId": "4433137",
+      "expectedTeam": "LAL"
     }
   ]
 }

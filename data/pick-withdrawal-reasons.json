@@ -8019,6 +8019,69 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Tyrese Maxey < 23.5 PTS at -127 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-17\",\"nba:0022600382\",\"nba:1630178\",\"PTS\",\"<=\",23,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "daily",
+      "sourceVersion": "fafeaab39434a191",
+      "recordedAt": "2026-12-17T20:08:18.807709+00:00",
+      "key": "[\"2026-12-17\",\"nba:0022600382\",\"nba:2544\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -370 → -442. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "daily",
+      "sourceVersion": "fafeaab39434a191",
+      "recordedAt": "2026-12-17T20:08:18.807709+00:00",
+      "key": "[\"2026-12-17\",\"nba:0022600383\",\"nba:203999\",\"REB\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Nikola Jokic < 11.5 REB replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "daily",
+      "sourceVersion": "fafeaab39434a191",
+      "recordedAt": "2026-12-17T20:08:18.807709+00:00",
+      "key": "[\"2026-12-17\",\"nba:0022600382\",\"nba:1630178\",\"PTS\",\"<=\",23,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Tyrese Maxey < 22.5 PTS at +100 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-17\",\"nba:0022600382\",\"nba:1630178\",\"PTS\",\"<=\",22,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "daily",
+      "sourceVersion": "fafeaab39434a191",
+      "recordedAt": "2026-12-17T20:08:18.807709+00:00",
+      "key": "[\"2026-12-17\",\"nba:0022600382\",\"nba:1630230\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Naji Marshall < 12.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-17\",\"nba:0022600382\",\"nba:1630230\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "daily",
+      "sourceVersion": "fafeaab39434a191",
+      "recordedAt": "2026-12-17T20:08:18.807709+00:00",
+      "key": "[\"2026-12-17\",\"nba:0022600381\",\"nba:1626162\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Kelly Oubre Jr. >= 10 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-17\",\"nba:0022600381\",\"nba:1626162\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "daily",
+      "sourceVersion": "fafeaab39434a191",
+      "recordedAt": "2026-12-17T20:08:18.807709+00:00",
+      "key": "[\"2026-12-17\",\"nba:0022600383\",\"nba:203999\",\"AST\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Nikola Jokic < 8.5 AST replaced the previously returned line of 9.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

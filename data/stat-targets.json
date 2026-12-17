@@ -34048,6 +34048,30 @@
       "espnEventId": "401910131",
       "espnAthleteId": "4593125",
       "expectedTeam": "DAL"
+    },
+    {
+      "date": "2026-12-17",
+      "eventId": "nba:0022600381",
+      "playerId": "nba:204456",
+      "espnEventId": "401910130",
+      "espnAthleteId": "2530530",
+      "expectedTeam": "IND"
+    },
+    {
+      "date": "2026-12-17",
+      "eventId": "nba:0022600383",
+      "playerId": "nba:1643544",
+      "espnEventId": "401910132",
+      "espnAthleteId": "5106262",
+      "expectedTeam": "ATL"
+    },
+    {
+      "date": "2026-12-17",
+      "eventId": "nba:0022600383",
+      "playerId": "nba:1630557",
+      "espnEventId": "401910132",
+      "espnAthleteId": "4280151",
+      "expectedTeam": "ATL"
     }
   ]
 }

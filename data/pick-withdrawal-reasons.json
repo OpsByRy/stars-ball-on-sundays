@@ -8777,6 +8777,16 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -194 → -202. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "c6910ceee07a7531",
+      "recordedAt": "2026-12-18T22:56:19.819853+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-18\",\"nba:0022600386\",\"nba:1629013\",\"REB\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Landry Shamet Out. The original selection, price and result remain in the record."
     }
   ]
 }

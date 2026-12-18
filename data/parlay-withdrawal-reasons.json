@@ -392,6 +392,14 @@
       "recordedAt": "2026-12-17T22:39:18.620413+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Andrew Nembhard. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-18",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-18\\\",\\\"nba:0022600385\\\",\\\"nba:1630558\\\",\\\"AST\\\",\\\">=\\\",8,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600388\\\",\\\"nba:1630591\\\",\\\"PTS\\\",\\\"<=\\\",14,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600391\\\",\\\"nba:1627832\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600393\\\",\\\"nba:1630183\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "9670466082c625f3",
+      "recordedAt": "2026-12-18T17:12:12.684644+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+396) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
     }
   ]
 }

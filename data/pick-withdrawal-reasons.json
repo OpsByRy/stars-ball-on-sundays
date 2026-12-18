@@ -8335,6 +8335,27 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Cameron Johnson < 12.5 PTS replaced the previously returned line of 13.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "daily",
+      "sourceVersion": "76a1d8f132cc615e",
+      "recordedAt": "2026-12-18T01:08:15.419122+00:00",
+      "key": "[\"2026-12-17\",\"nba:0022600383\",\"nba:1630557\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "daily",
+      "sourceVersion": "6ab8241418ac7d03",
+      "recordedAt": "2026-12-18T01:08:15.419122+00:00",
+      "key": "[\"2026-12-17\",\"nba:0022600383\",\"nba:201942\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected DeMar DeRozan < 11.5 PTS at -120 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-17\",\"nba:0022600383\",\"nba:201942\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

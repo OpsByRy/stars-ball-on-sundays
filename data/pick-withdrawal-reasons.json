@@ -8378,6 +8378,16 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because LaMelo Ball < 22.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-18\",\"nba:0022600393\",\"nba:1630163\",\"PTS\",\"<=\",22,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "7fc5471b54885fbe",
+      "recordedAt": "2026-12-18T18:11:05.442993+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-18\",\"nba:0022600385\",\"nba:1630558\",\"AST\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_doubtful",
+      "notice": "Withdrawn after the official availability review listed Davion Mitchell Doubtful. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -432,6 +432,22 @@
       "recordedAt": "2026-12-18T23:08:26.394966+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Neemias Queta. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-18",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-18\\\",\\\"nba:0022600388\\\",\\\"nba:1629048\\\",\\\"PTS\\\",\\\"<=\\\",9,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600391\\\",\\\"nba:1627832\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600393\\\",\\\"nba:203497\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600395\\\",\\\"nba:1630581\\\",\\\"AST\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "abc0e94f57c4b883",
+      "recordedAt": "2026-12-18T23:39:41.105064+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Goga Bitadze. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-18",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-18\\\",\\\"nba:0022600388\\\",\\\"nba:1629048\\\",\\\"PTS\\\",\\\"<=\\\",9,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600393\\\",\\\"nba:1630183\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "abc0e94f57c4b883",
+      "recordedAt": "2026-12-18T23:39:41.105064+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Goga Bitadze. The original picks and result remain tracked."
     }
   ]
 }

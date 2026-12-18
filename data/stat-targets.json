@@ -35408,6 +35408,30 @@
       "espnEventId": "401910137",
       "espnAthleteId": "4277956",
       "expectedTeam": "BKN"
+    },
+    {
+      "date": "2026-12-18",
+      "eventId": "nba:0022600386",
+      "playerId": "nba:1642860",
+      "espnEventId": "401910135",
+      "espnAthleteId": "5144126",
+      "expectedTeam": "WAS"
+    },
+    {
+      "date": "2026-12-18",
+      "eventId": "nba:0022600390",
+      "playerId": "nba:1642954",
+      "espnEventId": "401910139",
+      "espnAthleteId": "4897262",
+      "expectedTeam": "GSW"
+    },
+    {
+      "date": "2026-12-18",
+      "eventId": "nba:0022600390",
+      "playerId": "nba:1630314",
+      "espnEventId": "401910139",
+      "espnAthleteId": "4397040",
+      "expectedTeam": "GSW"
     }
   ]
 }

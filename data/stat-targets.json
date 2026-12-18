@@ -35400,6 +35400,14 @@
       "espnEventId": "401910142",
       "espnAthleteId": "3136196",
       "expectedTeam": "MIN"
+    },
+    {
+      "date": "2026-12-18",
+      "eventId": "nba:0022600388",
+      "playerId": "nba:1629673",
+      "espnEventId": "401910137",
+      "espnAthleteId": "4277956",
+      "expectedTeam": "BKN"
     }
   ]
 }

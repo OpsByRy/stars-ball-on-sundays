@@ -408,6 +408,30 @@
       "recordedAt": "2026-12-18T22:36:47.591187+00:00",
       "reasonCode": "estimated_price_below_minimum",
       "notice": "Withdrawn after saved leg prices moved: the estimated combined price fell below our −110 minimum. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-18",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-18\\\",\\\"nba:0022600384\\\",\\\"nba:1628392\\\",\\\"REB\\\",\\\">=\\\",9,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600386\\\",\\\"nba:1629013\\\",\\\"REB\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "066d347e0a4fc675",
+      "recordedAt": "2026-12-18T23:08:26.394966+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Landry Shamet. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-18",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-18\\\",\\\"nba:0022600384\\\",\\\"nba:1628392\\\",\\\"REB\\\",\\\">=\\\",9,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600387\\\",\\\"nba:1629674\\\",\\\"PTS\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "066d347e0a4fc675",
+      "recordedAt": "2026-12-18T23:08:26.394966+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Neemias Queta. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-18",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-18\\\",\\\"nba:0022600387\\\",\\\"nba:1629674\\\",\\\"PTS\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-18\\\",\\\"nba:0022600388\\\",\\\"nba:1641710\\\",\\\"PTS\\\",\\\"<=\\\",15,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "066d347e0a4fc675",
+      "recordedAt": "2026-12-18T23:08:26.394966+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Neemias Queta. The original picks and result remain tracked."
     }
   ]
 }

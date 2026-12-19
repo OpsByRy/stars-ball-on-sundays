@@ -9407,6 +9407,17 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Quentin Grimes < 17.5 PTS at -114 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629656\",\"PTS\",\"<=\",17,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "9f83c9043bc87c2a",
+      "recordedAt": "2026-12-19T22:36:10.284947+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Collin Sexton < 14.5 PTS at -125 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

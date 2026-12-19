@@ -9199,6 +9199,131 @@
       "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630188\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_doubtful",
       "notice": "Withdrawn after the official availability review listed Jalen Smith Doubtful. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600396\",\"nba:1629684\",\"REB\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Grant Williams < 3.5 REB replaced the previously returned line of 4.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630200\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Tre Jones >= 7 PTS at -500 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630200\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1629651\",\"REB\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nic Claxton < 7.5 REB at -138 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1629651\",\"REB\",\"<=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629029\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Luka Doncic Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1630559\",\"AST\",\"<=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Austin Reaves < 5.5 AST replaced the previously returned line of 6.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600396\",\"nba:1629675\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -182 → -215. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600397\",\"nba:1629645\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -158 → -174. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1642843\",\"AST\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630581\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Josh Giddey < 13.5 PTS at -136 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630581\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1628997\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:203999\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nikola Jokic < 25.5 PTS at -110 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:203999\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "1123621084872155",
+      "recordedAt": "2026-12-19T20:08:36.034744+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:201942\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected DeMar DeRozan < 10.5 PTS at -112 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:201942\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

@@ -35840,6 +35840,14 @@
       "espnEventId": "401910148",
       "espnAthleteId": "4066457",
       "expectedTeam": "LAL"
+    },
+    {
+      "date": "2026-12-19",
+      "eventId": "nba:0022600396",
+      "playerId": "nba:1641706",
+      "espnEventId": "401910145",
+      "espnAthleteId": "4433287",
+      "expectedTeam": "CHA"
     }
   ]
 }

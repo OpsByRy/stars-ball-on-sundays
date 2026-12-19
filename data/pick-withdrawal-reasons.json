@@ -9364,6 +9364,49 @@
       "recordKind": "bench",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "f2e8bb047901850b",
+      "recordedAt": "2026-12-19T22:08:23.724737+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1629651\",\"REB\",\"<=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nic Claxton < 6.5 REB at +114 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1629651\",\"REB\",\"<=\",6,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "f2e8bb047901850b",
+      "recordedAt": "2026-12-19T22:08:23.724737+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1631222\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Jake LaRavia < 0.5 3PM replaced the previously returned line of 1.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "f2e8bb047901850b",
+      "recordedAt": "2026-12-19T22:08:23.724737+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Collin Sexton < 13.5 PTS at -101 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "f2e8bb047901850b",
+      "recordedAt": "2026-12-19T22:08:23.724737+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629656\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Quentin Grimes < 17.5 PTS at -114 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629656\",\"PTS\",\"<=\",17,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

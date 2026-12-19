@@ -35872,6 +35872,14 @@
       "espnEventId": "401910148",
       "espnAthleteId": "4433137",
       "expectedTeam": "LAL"
+    },
+    {
+      "date": "2026-12-19",
+      "eventId": "nba:0022600399",
+      "playerId": "nba:1629680",
+      "espnEventId": "401910148",
+      "espnAthleteId": "3907498",
+      "expectedTeam": "LAL"
     }
   ]
 }

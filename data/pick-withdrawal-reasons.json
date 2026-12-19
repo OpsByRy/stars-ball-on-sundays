@@ -8997,6 +8997,157 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -174 → -220. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "66bcbb28dff7f5f2",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600387\",\"nba:1628401\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -262 → -367. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "66bcbb28dff7f5f2",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600387\",\"nba:1628369\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -352 → -425. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "66bcbb28dff7f5f2",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600387\",\"nba:1628991\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "66bcbb28dff7f5f2",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600387\",\"nba:1641718\",\"PTS\",\">=\",16,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "66bcbb28dff7f5f2",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600389\",\"nba:201935\",\"PTS\",\">=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -310 → -320. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "66bcbb28dff7f5f2",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600388\",\"nba:1630530\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -310 → -330. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "66bcbb28dff7f5f2",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600388\",\"nba:1629673\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jordan Poole < 10.5 PTS at -119 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-18\",\"nba:0022600388\",\"nba:1629673\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "00a1ff00c2ff71ef",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600387\",\"nba:1628401\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -161 → -167. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "00a1ff00c2ff71ef",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600387\",\"nba:1630573\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -137 → -160. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "00a1ff00c2ff71ef",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600389\",\"nba:1641709\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Ausar Thompson < 11.5 PTS replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "00a1ff00c2ff71ef",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600395\",\"nba:1641824\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -113 → -156. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "00a1ff00c2ff71ef",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600395\",\"nba:1641705\",\"REB\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. FanDuel saved price: -142 → -150. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "00a1ff00c2ff71ef",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600392\",\"nba:1628415\",\"PTS\",\">=\",20,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "00a1ff00c2ff71ef",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600391\",\"nba:203935\",\"PTS\",\"<=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Marcus Smart < 5.5 PTS replaced the previously returned line of 6.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "daily",
+      "sourceVersion": "00a1ff00c2ff71ef",
+      "recordedAt": "2026-12-19T00:11:18.092975+00:00",
+      "key": "[\"2026-12-18\",\"nba:0022600391\",\"nba:1642285\",\"AST\",\"<=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -146 → -148. The original selection, price and result remain in the record."
     }
   ]
 }

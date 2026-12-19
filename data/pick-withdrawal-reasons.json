@@ -9324,6 +9324,46 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected DeMar DeRozan < 10.5 PTS at -112 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:201942\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "2575b1489624320a",
+      "recordedAt": "2026-12-19T20:33:18.632719+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630200\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "2575b1489624320a",
+      "recordedAt": "2026-12-19T20:33:18.632719+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630200\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "2575b1489624320a",
+      "recordedAt": "2026-12-19T20:33:18.632719+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630581\",\"AST\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "2575b1489624320a",
+      "recordedAt": "2026-12-19T20:33:18.632719+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630581\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations. The original selection, price and result remain in the record."
     }
   ]
 }

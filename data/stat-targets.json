@@ -35848,6 +35848,30 @@
       "espnEventId": "401910145",
       "espnAthleteId": "4433287",
       "expectedTeam": "CHA"
+    },
+    {
+      "date": "2026-12-19",
+      "eventId": "nba:0022600399",
+      "playerId": "nba:1629656",
+      "espnEventId": "401910148",
+      "espnAthleteId": "4397014",
+      "expectedTeam": "LAL"
+    },
+    {
+      "date": "2026-12-19",
+      "eventId": "nba:0022600399",
+      "playerId": "nba:1629012",
+      "espnEventId": "401910148",
+      "espnAthleteId": "4277811",
+      "expectedTeam": "LAL"
+    },
+    {
+      "date": "2026-12-19",
+      "eventId": "nba:0022600399",
+      "playerId": "nba:1630533",
+      "espnEventId": "401910148",
+      "espnAthleteId": "4433137",
+      "expectedTeam": "LAL"
     }
   ]
 }

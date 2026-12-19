@@ -9418,6 +9418,38 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Collin Sexton < 14.5 PTS at -125 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "bb725fe2fc7da201",
+      "recordedAt": "2026-12-19T23:06:49.596679+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Collin Sexton < 13.5 PTS at -108 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "e6fadbff2f1d4e24",
+      "recordedAt": "2026-12-19T23:06:49.596679+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600397\",\"nba:1630591\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jalen Suggs < 15.5 PTS at -113 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600397\",\"nba:1630591\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "e6fadbff2f1d4e24",
+      "recordedAt": "2026-12-19T23:06:49.596679+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:201942\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: DeMar DeRozan < 9.5 PTS replaced the previously returned line of 10.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -9189,6 +9189,16 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Jalen Suggs < 16.5 PTS at -122 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-19\",\"nba:0022600397\",\"nba:1630591\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "ce5f08dc3a5aba67",
+      "recordedAt": "2026-12-19T19:10:54.721728+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1630188\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_doubtful",
+      "notice": "Withdrawn after the official availability review listed Jalen Smith Doubtful. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -9450,6 +9450,37 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: DeMar DeRozan < 9.5 PTS replaced the previously returned line of 10.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "504eab1a3cc6f8be",
+      "recordedAt": "2026-12-20T00:05:18.575230+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Collin Sexton < 1.5 3PM at +128 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "9a46d398aa915907",
+      "recordedAt": "2026-12-20T00:05:18.575230+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1641824\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -164 → -166. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "9a46d398aa915907",
+      "recordedAt": "2026-12-20T00:05:18.575230+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600398\",\"nba:1641824\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -140 → -196. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -9481,6 +9481,49 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -140 → -196. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "319f229d37dc7deb",
+      "recordedAt": "2026-12-20T01:06:38.023117+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Collin Sexton < 14.5 PTS at -115 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629012\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "319f229d37dc7deb",
+      "recordedAt": "2026-12-20T01:06:38.023117+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629656\",\"PTS\",\"<=\",17,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Quentin Grimes < 16.5 PTS at -104 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629656\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "4bbb6fa0ccb8e3ef",
+      "recordedAt": "2026-12-20T01:06:38.023117+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1629661\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Cameron Johnson > 2.5 AST replaced the previously returned line of 1.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "daily",
+      "sourceVersion": "4bbb6fa0ccb8e3ef",
+      "recordedAt": "2026-12-20T01:06:38.023117+00:00",
+      "key": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1630533\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Ziaire Williams < 10.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1630533\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

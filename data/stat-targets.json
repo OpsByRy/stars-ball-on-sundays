@@ -36840,6 +36840,30 @@
       "espnEventId": "401910157",
       "espnAthleteId": "5082206",
       "expectedTeam": "MIL"
+    },
+    {
+      "date": "2026-12-20",
+      "eventId": "nba:0022600404",
+      "playerId": "nba:1642875",
+      "espnEventId": "401910153",
+      "espnAthleteId": "4898371",
+      "expectedTeam": "SAC"
+    },
+    {
+      "date": "2026-12-20",
+      "eventId": "nba:0022600408",
+      "playerId": "nba:1631172",
+      "espnEventId": "401910157",
+      "espnAthleteId": "4997526",
+      "expectedTeam": "MIL"
+    },
+    {
+      "date": "2026-12-20",
+      "eventId": "nba:0022600408",
+      "playerId": "nba:1629001",
+      "espnEventId": "401910157",
+      "espnAthleteId": "4066436",
+      "expectedTeam": "GSW"
     }
   ]
 }

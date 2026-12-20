@@ -36896,6 +36896,14 @@
       "espnEventId": "401910150",
       "espnAthleteId": "4684272",
       "expectedTeam": "TOR"
+    },
+    {
+      "date": "2026-12-20",
+      "eventId": "nba:0022600401",
+      "playerId": "nba:1642419",
+      "espnEventId": "401910150",
+      "espnAthleteId": "4431893",
+      "expectedTeam": "TOR"
     }
   ]
 }

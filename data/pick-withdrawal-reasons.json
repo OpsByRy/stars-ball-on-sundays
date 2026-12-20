@@ -9524,6 +9524,58 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Ziaire Williams < 10.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-19\",\"nba:0022600399\",\"nba:1630533\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "daily",
+      "sourceVersion": "5359d91423302c3f",
+      "recordedAt": "2026-12-20T17:11:42.039043+00:00",
+      "key": "[\"2026-12-20\",\"nba:0022600404\",\"nba:1641796\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -370 → -390. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "daily",
+      "sourceVersion": "5359d91423302c3f",
+      "recordedAt": "2026-12-20T17:11:42.039043+00:00",
+      "key": "[\"2026-12-20\",\"nba:0022600401\",\"nba:1642263\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -200 → -201. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "daily",
+      "sourceVersion": "5359d91423302c3f",
+      "recordedAt": "2026-12-20T17:11:42.039043+00:00",
+      "key": "[\"2026-12-20\",\"nba:0022600406\",\"nba:1641705\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -186 → -188. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "daily",
+      "sourceVersion": "5359d91423302c3f",
+      "recordedAt": "2026-12-20T17:11:42.039043+00:00",
+      "key": "[\"2026-12-20\",\"nba:0022600407\",\"nba:1630198\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Isaiah Joe >= 10 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-20\",\"nba:0022600407\",\"nba:1630198\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "daily",
+      "sourceVersion": "5359d91423302c3f",
+      "recordedAt": "2026-12-20T17:11:42.039043+00:00",
+      "key": "[\"2026-12-20\",\"nba:0022600407\",\"nba:1630198\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Isaiah Joe >= 2 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-20\",\"nba:0022600407\",\"nba:1630198\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

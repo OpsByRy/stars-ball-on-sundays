@@ -464,6 +464,22 @@
       "recordedAt": "2026-12-19T22:08:23.724737+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Scoot Henderson. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-20",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-20\\\",\\\"nba:0022600403\\\",\\\"nba:1629004\\\",\\\"PTS\\\",\\\">=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-20\\\",\\\"nba:0022600406\\\",\\\"nba:1642844\\\",\\\"AST\\\",\\\"<=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-20\\\",\\\"nba:0022600407\\\",\\\"nba:1630202\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "9996f5c6c1c28e9a",
+      "recordedAt": "2026-12-20T17:11:42.039043+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+390) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-20",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-20\\\",\\\"nba:0022600400\\\",\\\"nba:1641730\\\",\\\"PTS\\\",\\\">=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-20\\\",\\\"nba:0022600406\\\",\\\"nba:1642847\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "9996f5c6c1c28e9a",
+      "recordedAt": "2026-12-20T17:11:42.039043+00:00",
+      "reasonCode": "estimated_price_below_minimum",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price fell below our −110 minimum. The original picks and result remain tracked."
     }
   ]
 }

@@ -10970,6 +10970,15 @@
       "count": 0,
       "researchCount": 30863,
       "updatedAt": "2026-12-20T20:21:28.106180+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-20",
+      "version": "886ac95a78ec8159",
+      "path": "daily/2026-12-20/886ac95a78ec8159.json",
+      "count": 0,
+      "researchCount": 30863,
+      "updatedAt": "2026-12-20T20:51:20.511741+00:00"
     }
   ],
   "schemaVersion": "public-1"

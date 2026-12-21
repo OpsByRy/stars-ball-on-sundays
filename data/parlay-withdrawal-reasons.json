@@ -536,6 +536,14 @@
       "recordedAt": "2026-12-21T22:23:16.832191+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Andrew Nembhard. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-21",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-21\\\",\\\"nba:0022600413\\\",\\\"nba:1630703\\\",\\\"PTS\\\",\\\">=\\\",10,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-21\\\",\\\"nba:0022600416\\\",\\\"nba:1631200\\\",\\\"REB\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "00222c4370c710be",
+      "recordedAt": "2026-12-21T23:41:05.168862+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Kris Murray. The original picks and result remain tracked."
     }
   ]
 }

@@ -9956,6 +9956,26 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: Pascal Siakam < 21.5 PTS replaced the previously returned line of 22.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "ff025158fcc71360",
+      "recordedAt": "2026-12-21T18:26:07.744152+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-21\",\"nba:0022600413\",\"nba:1630530\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Trey Murphy III Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "ff025158fcc71360",
+      "recordedAt": "2026-12-21T18:26:07.744152+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-12-21\",\"nba:0022600417\",\"nba:1641705\",\"PTS\",\">=\",30,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Victor Wembanyama Out. The original selection, price and result remain in the record."
     }
   ]
 }

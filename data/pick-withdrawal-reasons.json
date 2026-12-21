@@ -9874,6 +9874,16 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Andrew Nembhard < 12.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-20\",\"nba:0022600409\",\"nba:1629614\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "daily",
+      "sourceVersion": "97f9b888982be883",
+      "recordedAt": "2026-12-21T00:11:50.419059+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-20\",\"nba:0022600408\",\"nba:1629639\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Tyler Herro Out. The original selection, price and result remain in the record."
     }
   ]
 }

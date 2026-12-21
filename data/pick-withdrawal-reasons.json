@@ -9884,6 +9884,78 @@
       "key": "[\"2026-12-20\",\"nba:0022600408\",\"nba:1629639\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_out",
       "notice": "Withdrawn after the official availability review listed Tyler Herro Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "bf3b3d7567538f9e",
+      "recordedAt": "2026-12-21T17:10:35.759287+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600411\",\"nba:1630596\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -319 → -326. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "bf3b3d7567538f9e",
+      "recordedAt": "2026-12-21T17:10:35.759287+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600415\",\"nba:1628970\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "bf3b3d7567538f9e",
+      "recordedAt": "2026-12-21T17:10:35.759287+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600410\",\"nba:1630178\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Tyrese Maxey < 26.5 PTS at -132 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-21\",\"nba:0022600410\",\"nba:1630178\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "bf3b3d7567538f9e",
+      "recordedAt": "2026-12-21T17:10:35.759287+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600413\",\"nba:203944\",\"AST\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -145 → -161. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "bf3b3d7567538f9e",
+      "recordedAt": "2026-12-21T17:10:35.759287+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600414\",\"nba:1630581\",\"AST\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -212 → -247. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "bf3b3d7567538f9e",
+      "recordedAt": "2026-12-21T17:10:35.759287+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600414\",\"nba:203507\",\"PTS\",\"<=\",29,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Giannis Antetokounmpo < 28.5 PTS at -112 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-21\",\"nba:0022600414\",\"nba:203507\",\"PTS\",\"<=\",28,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "bf3b3d7567538f9e",
+      "recordedAt": "2026-12-21T17:10:35.759287+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600418\",\"nba:1627783\",\"PTS\",\"<=\",22,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Pascal Siakam < 21.5 PTS replaced the previously returned line of 22.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -10576,6 +10576,66 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Matas Buzelis >= 11 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-21\",\"nba:0022600414\",\"nba:1641824\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "31211889e16b5955",
+      "recordedAt": "2026-12-22T02:07:10.194639+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600418\",\"nba:1629029\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -310 → -344. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "31211889e16b5955",
+      "recordedAt": "2026-12-22T02:07:10.194639+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600418\",\"nba:1629614\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Andrew Nembhard < 13.5 PTS replaced the previously returned line of 14.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "31211889e16b5955",
+      "recordedAt": "2026-12-22T02:07:10.194639+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600418\",\"nba:1630174\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -250 → -260. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "310bbde62f8743b0",
+      "recordedAt": "2026-12-22T02:07:10.194639+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600418\",\"nba:1630572\",\"PTS\",\"<=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Sandro Mamukelashvili < 6.5 PTS replaced the previously returned line of 7.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "310bbde62f8743b0",
+      "recordedAt": "2026-12-22T02:07:10.194639+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600418\",\"nba:1629012\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Collin Sexton < 8.5 PTS replaced the previously returned line of 9.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "310bbde62f8743b0",
+      "recordedAt": "2026-12-22T02:07:10.194639+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600419\",\"nba:203999\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -158 → -160. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -10690,6 +10690,36 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Santi Aldama < 11.5 PTS at -125 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-22\",\"nba:0022600422\",\"nba:1630583\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "7a67f7648317a9a4",
+      "recordedAt": "2026-12-22T20:09:23.247440+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1642419\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum; the saved price moved outside our allowed range (−500 or better). FanDuel saved price: -500 → -560. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "7a67f7648317a9a4",
+      "recordedAt": "2026-12-22T20:09:23.247440+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600421\",\"nba:1628989\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "moved_to_bench",
+      "notice": "Moved to Bench research after review: the saved win estimate fell below the main-board minimum. FanDuel saved price: +102 → -104. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "7a67f7648317a9a4",
+      "recordedAt": "2026-12-22T20:09:23.247440+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600422\",\"nba:1630583\",\"REB\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Santi Aldama < 4.5 REB replaced the previously returned line of 5.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

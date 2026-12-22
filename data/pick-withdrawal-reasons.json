@@ -10762,6 +10762,69 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -196 → -205. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "2d8f9a1f1b834016",
+      "recordedAt": "2026-12-22T23:07:40.015146+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1642347\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -220 → -233. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "2d8f9a1f1b834016",
+      "recordedAt": "2026-12-22T23:07:40.015146+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1642419\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -245 → -300. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "2d8f9a1f1b834016",
+      "recordedAt": "2026-12-22T23:07:40.015146+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1642419\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -147 → -174. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "2d8f9a1f1b834016",
+      "recordedAt": "2026-12-22T23:07:40.015146+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1642867\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Collin Murray-Boyles < 14.5 PTS at -121 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1642867\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "2d8f9a1f1b834016",
+      "recordedAt": "2026-12-22T23:07:40.015146+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1630193\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Immanuel Quickley < 19.5 PTS at -113 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1630193\",\"PTS\",\"<=\",19,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "2d8f9a1f1b834016",
+      "recordedAt": "2026-12-22T23:07:40.015146+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1629628\",\"PTS\",\"<=\",22,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because RJ Barrett < 23.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1629628\",\"PTS\",\"<=\",23,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

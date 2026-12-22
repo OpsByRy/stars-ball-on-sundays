@@ -38392,6 +38392,14 @@
       "espnEventId": "401910171",
       "espnAthleteId": "5211175",
       "expectedTeam": "DAL"
+    },
+    {
+      "date": "2026-12-22",
+      "eventId": "nba:0022600421",
+      "playerId": "nba:1642363",
+      "espnEventId": "401910170",
+      "espnAthleteId": "4702384",
+      "expectedTeam": "OKC"
     }
   ]
 }

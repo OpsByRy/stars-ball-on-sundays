@@ -10545,6 +10545,37 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Cameron Johnson < 11.5 PTS replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "5d46ee4bd4d665ef",
+      "recordedAt": "2026-12-22T00:09:54.041713+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600416\",\"nba:1641744\",\"REB\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Zach Edey < 6.5 REB replaced the previously returned line of 8.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "6871b07ecbd89a18",
+      "recordedAt": "2026-12-22T00:09:54.041713+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600413\",\"nba:1642270\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -194 → -205. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "daily",
+      "sourceVersion": "6871b07ecbd89a18",
+      "recordedAt": "2026-12-22T00:09:54.041713+00:00",
+      "key": "[\"2026-12-21\",\"nba:0022600414\",\"nba:1641824\",\"PTS\",\">=\",15,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Matas Buzelis >= 11 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-21\",\"nba:0022600414\",\"nba:1641824\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

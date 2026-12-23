@@ -10957,6 +10957,88 @@
       "recordKind": "bench",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "230a3863b81233ac",
+      "recordedAt": "2026-12-23T17:13:04.126601+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600425\",\"nba:1629027\",\"AST\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -307 → -324. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "230a3863b81233ac",
+      "recordedAt": "2026-12-23T17:13:04.126601+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600423\",\"nba:1630557\",\"REB\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. DraftKings saved price: -180 → -186. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "230a3863b81233ac",
+      "recordedAt": "2026-12-23T17:13:04.126601+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600426\",\"nba:1628369\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -303 → -422. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "230a3863b81233ac",
+      "recordedAt": "2026-12-23T17:13:04.126601+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600426\",\"nba:1630202\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -342 → -489. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "230a3863b81233ac",
+      "recordedAt": "2026-12-23T17:13:04.126601+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600426\",\"nba:1631248\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -313 → -323. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "230a3863b81233ac",
+      "recordedAt": "2026-12-23T17:13:04.126601+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600435\",\"nba:201942\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected DeMar DeRozan >= 5 PTS at -265 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-23\",\"nba:0022600435\",\"nba:201942\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "230a3863b81233ac",
+      "recordedAt": "2026-12-23T17:13:04.126601+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600424\",\"nba:1630591\",\"PTS\",\"<=\",17,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jalen Suggs < 18.5 PTS at -130 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-23\",\"nba:0022600424\",\"nba:1630591\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "230a3863b81233ac",
+      "recordedAt": "2026-12-23T17:13:04.126601+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600425\",\"nba:1643407\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -179 → -182. The original selection, price and result remain in the record."
     }
   ]
 }

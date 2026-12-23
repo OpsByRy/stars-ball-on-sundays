@@ -10825,6 +10825,68 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because RJ Barrett < 23.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-22\",\"nba:0022600420\",\"nba:1629628\",\"PTS\",\"<=\",23,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "0845f40877048c2f",
+      "recordedAt": "2026-12-23T00:08:00.684687+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600421\",\"nba:1628983\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "0845f40877048c2f",
+      "recordedAt": "2026-12-23T00:08:00.684687+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600422\",\"nba:1628997\",\"REB\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Caleb Martin < 3.5 REB replaced the previously returned line of 4.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "0845f40877048c2f",
+      "recordedAt": "2026-12-23T00:08:00.684687+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600422\",\"nba:1630314\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Brandon Williams < 3.5 AST at -146 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-22\",\"nba:0022600422\",\"nba:1630314\",\"AST\",\"<=\",3,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "44163d6ddc8924e9",
+      "recordedAt": "2026-12-23T00:08:00.684687+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600421\",\"nba:1630194\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Paul Reed < 1.5 AST replaced the previously returned line of 2.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "44163d6ddc8924e9",
+      "recordedAt": "2026-12-23T00:08:00.684687+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600421\",\"nba:1630194\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Paul Reed < 8.5 PTS replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "daily",
+      "sourceVersion": "44163d6ddc8924e9",
+      "recordedAt": "2026-12-23T00:08:00.684687+00:00",
+      "key": "[\"2026-12-22\",\"nba:0022600422\",\"nba:1630314\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Brandon Williams < 13.5 PTS at -114 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-22\",\"nba:0022600422\",\"nba:1630314\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

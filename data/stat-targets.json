@@ -39920,6 +39920,22 @@
       "espnEventId": "401910184",
       "espnAthleteId": "2991139",
       "expectedTeam": "DEN"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600425",
+      "playerId": "nba:1643509",
+      "espnEventId": "401910174",
+      "espnAthleteId": "5041951",
+      "expectedTeam": "CLE"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600434",
+      "playerId": "nba:1642345",
+      "espnEventId": "401910183",
+      "espnAthleteId": "4601023",
+      "expectedTeam": "PHX"
     }
   ]
 }

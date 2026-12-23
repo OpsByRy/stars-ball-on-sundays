@@ -39936,6 +39936,78 @@
       "espnEventId": "401910183",
       "espnAthleteId": "4601023",
       "expectedTeam": "PHX"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600430",
+      "playerId": "nba:1631230",
+      "espnEventId": "401910179",
+      "espnAthleteId": "4870562",
+      "expectedTeam": "PHI"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600430",
+      "playerId": "nba:1642263",
+      "espnEventId": "401910179",
+      "espnAthleteId": "4711272",
+      "expectedTeam": "HOU"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600431",
+      "playerId": "nba:203924",
+      "espnEventId": "401910180",
+      "espnAthleteId": "2991070",
+      "expectedTeam": "MEM"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600432",
+      "playerId": "nba:1630538",
+      "espnEventId": "401910181",
+      "espnAthleteId": "4592492",
+      "expectedTeam": "MIN"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600432",
+      "playerId": "nba:1626168",
+      "espnEventId": "401910181",
+      "espnAthleteId": "3136196",
+      "expectedTeam": "MIN"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600433",
+      "playerId": "nba:1642272",
+      "espnEventId": "401910182",
+      "espnAthleteId": "4683778",
+      "expectedTeam": "OKC"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600434",
+      "playerId": "nba:1626162",
+      "espnEventId": "401910183",
+      "espnAthleteId": "3133603",
+      "expectedTeam": "IND"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600434",
+      "playerId": "nba:1630167",
+      "espnEventId": "401910183",
+      "espnAthleteId": "4278355",
+      "expectedTeam": "IND"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600436",
+      "playerId": "nba:1630583",
+      "espnEventId": "401910185",
+      "espnAthleteId": "4593125",
+      "expectedTeam": "DAL"
     }
   ]
 }

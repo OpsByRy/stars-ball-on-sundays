@@ -568,6 +568,22 @@
       "recordedAt": "2026-12-23T20:53:07.809197+00:00",
       "reasonCode": "estimated_price_below_minimum",
       "notice": "Withdrawn after saved leg prices moved: the estimated combined price fell below our −110 minimum. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-23",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-23\\\",\\\"nba:0022600428\\\",\\\"nba:1630558\\\",\\\"AST\\\",\\\">=\\\",8,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-23\\\",\\\"nba:0022600429\\\",\\\"nba:1629004\\\",\\\"PTS\\\",\\\">=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-23\\\",\\\"nba:0022600432\\\",\\\"nba:1628398\\\",\\\"AST\\\",\\\"<=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-23\\\",\\\"nba:0022600433\\\",\\\"nba:1628983\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "f3269f5c39e5f553",
+      "recordedAt": "2026-12-23T22:43:45.719593+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Shai Gilgeous-Alexander, Kyle Kuzma. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-23",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-23\\\",\\\"nba:0022600431\\\",\\\"nba:1642285\\\",\\\"AST\\\",\\\">=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-23\\\",\\\"nba:0022600432\\\",\\\"nba:1628398\\\",\\\"AST\\\",\\\"<=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "f3269f5c39e5f553",
+      "recordedAt": "2026-12-23T22:43:45.719593+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Kyle Kuzma. The original picks and result remain tracked."
     }
   ]
 }

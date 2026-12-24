@@ -40064,6 +40064,14 @@
       "espnEventId": "401910179",
       "espnAthleteId": "2990992",
       "expectedTeam": "HOU"
+    },
+    {
+      "date": "2026-12-23",
+      "eventId": "nba:0022600434",
+      "playerId": "nba:204456",
+      "espnEventId": "401910183",
+      "espnAthleteId": "2530530",
+      "expectedTeam": "IND"
     }
   ]
 }

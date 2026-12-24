@@ -600,6 +600,22 @@
       "recordedAt": "2026-12-23T23:10:49.113372+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Tyrese Maxey. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-23",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-23\\\",\\\"nba:0022600436\\\",\\\"nba:1627734\\\",\\\"AST\\\",\\\"<=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-23\\\",\\\"nba:0022600437\\\",\\\"nba:1641764\\\",\\\"PTS\\\",\\\">=\\\",10,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "4f6675bc8dbed2aa",
+      "recordedAt": "2026-12-24T02:39:55.570898+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Brandin Podziemski. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-23",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-23\\\",\\\"nba:0022600435\\\",\\\"nba:1627750\\\",\\\"AST\\\",\\\"<=\\\",6,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-23\\\",\\\"nba:0022600437\\\",\\\"nba:1641764\\\",\\\"PTS\\\",\\\">=\\\",10,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "4f6675bc8dbed2aa",
+      "recordedAt": "2026-12-24T02:39:55.570898+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Brandin Podziemski. The original picks and result remain tracked."
     }
   ]
 }

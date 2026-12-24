@@ -12117,6 +12117,16 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Brandin Podziemski >= 10 PTS at -500 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-23\",\"nba:0022600437\",\"nba:1641764\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-23",
+      "channel": "daily",
+      "sourceVersion": "a03d39334842c0e4",
+      "recordedAt": "2026-12-24T02:39:55.570898+00:00",
+      "key": "[\"2026-12-23\",\"nba:0022600437\",\"nba:1641764\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the saved price moved outside our allowed range (−500 or better). FanDuel saved price: -500 → -520. The original selection, price and result remain in the record."
     }
   ]
 }

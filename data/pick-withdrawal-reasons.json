@@ -12127,6 +12127,68 @@
       "recordKind": "pick",
       "reasonCode": "price_outside_policy",
       "notice": "Withdrawn after review: the saved price moved outside our allowed range (−500 or better). FanDuel saved price: -500 → -520. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "cf8a4d883229bb8f",
+      "recordedAt": "2026-12-25T16:20:06.450073+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600010\",\"nba:1628973\",\"REB\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Jalen Brunson < 2.5 REB replaced the previously returned line of 3.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "cf8a4d883229bb8f",
+      "recordedAt": "2026-12-25T16:20:06.450073+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600010\",\"nba:1628969\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Mikal Bridges >= 11 PTS at -225 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-25\",\"nba:0022600010\",\"nba:1628969\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "cf8a4d883229bb8f",
+      "recordedAt": "2026-12-25T16:20:06.450073+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1627936\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "cf8a4d883229bb8f",
+      "recordedAt": "2026-12-25T16:20:06.450073+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600010\",\"nba:1630170\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Devin Vassell >= 2 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-25\",\"nba:0022600010\",\"nba:1630170\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "cf8a4d883229bb8f",
+      "recordedAt": "2026-12-25T16:20:06.450073+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600012\",\"nba:1629656\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -168 → -183. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "cf8a4d883229bb8f",
+      "recordedAt": "2026-12-25T16:20:06.450073+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600014\",\"nba:1627750\",\"AST\",\"<=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Jamal Murray < 6.5 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record."
     }
   ]
 }

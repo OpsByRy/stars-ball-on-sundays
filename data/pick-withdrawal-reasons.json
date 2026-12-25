@@ -12271,6 +12271,46 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -186 → -191. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "c2b0b410c7a25403",
+      "recordedAt": "2026-12-25T20:29:38.308246+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1630183\",\"PTS\",\"<=\",19,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "9c2d08b9d4c0a002",
+      "recordedAt": "2026-12-25T20:29:38.308246+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1626168\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "9c2d08b9d4c0a002",
+      "recordedAt": "2026-12-25T20:29:38.308246+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1630163\",\"PTS\",\"<=\",22,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "9c2d08b9d4c0a002",
+      "recordedAt": "2026-12-25T20:29:38.308246+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1630245\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
     }
   ]
 }

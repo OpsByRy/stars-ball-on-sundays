@@ -12189,6 +12189,27 @@
       "recordKind": "bench",
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Jamal Murray < 6.5 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "039cfdcca085b819",
+      "recordedAt": "2026-12-25T17:09:10.405656+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600011\",\"nba:1628369\",\"3PM\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -178 → -184. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "039cfdcca085b819",
+      "recordedAt": "2026-12-25T17:09:10.405656+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1628983\",\"PTS\",\"<=\",32,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Shai Gilgeous-Alexander < 31.5 PTS at -114 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1628983\",\"PTS\",\"<=\",31,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

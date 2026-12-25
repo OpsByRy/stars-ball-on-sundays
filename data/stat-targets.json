@@ -40640,6 +40640,30 @@
       "espnEventId": "401909101",
       "espnAthleteId": "3936299",
       "expectedTeam": "DEN"
+    },
+    {
+      "date": "2026-12-25",
+      "eventId": "nba:0022600012",
+      "playerId": "nba:1631230",
+      "espnEventId": "401909099",
+      "espnAthleteId": "4870562",
+      "expectedTeam": "PHI"
+    },
+    {
+      "date": "2026-12-25",
+      "eventId": "nba:0022600012",
+      "playerId": "nba:203484",
+      "espnEventId": "401909099",
+      "espnAthleteId": "2581018",
+      "expectedTeam": "PHI"
+    },
+    {
+      "date": "2026-12-25",
+      "eventId": "nba:0022600014",
+      "playerId": "nba:1631124",
+      "espnEventId": "401909101",
+      "espnAthleteId": "4432181",
+      "expectedTeam": "DEN"
     }
   ]
 }

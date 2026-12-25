@@ -12210,6 +12210,26 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Shai Gilgeous-Alexander < 31.5 PTS at -114 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1628983\",\"PTS\",\"<=\",31,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "f6f8b3f15b1fbab4",
+      "recordedAt": "2026-12-25T18:47:15.934953+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1627936\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "f6f8b3f15b1fbab4",
+      "recordedAt": "2026-12-25T18:47:15.934953+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600014\",\"nba:1641764\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -299 → -304. The original selection, price and result remain in the record."
     }
   ]
 }

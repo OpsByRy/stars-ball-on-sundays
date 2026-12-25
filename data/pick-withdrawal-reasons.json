@@ -12230,6 +12230,47 @@
       "recordKind": "pick",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -299 → -304. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "f6c76c82448e735a",
+      "recordedAt": "2026-12-25T20:06:06.879479+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600012\",\"nba:1629656\",\"AST\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Quentin Grimes < 3.5 AST replaced the previously returned line of 4.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "f6c76c82448e735a",
+      "recordedAt": "2026-12-25T20:06:06.879479+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600014\",\"nba:1627750\",\"AST\",\"<=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "moved_to_bench",
+      "notice": "Moved to Bench research after review: the saved win estimate fell below the main-board minimum. FanDuel saved price: +100 → -108. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "8c0b68d5855862f8",
+      "recordedAt": "2026-12-25T20:06:06.879479+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1630183\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Jaden McDaniels < 19.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-25\",\"nba:0022600013\",\"nba:1630183\",\"PTS\",\"<=\",19,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "8c0b68d5855862f8",
+      "recordedAt": "2026-12-25T20:06:06.879479+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600014\",\"nba:1630611\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -186 → -191. The original selection, price and result remain in the record."
     }
   ]
 }

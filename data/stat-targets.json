@@ -40664,6 +40664,14 @@
       "espnEventId": "401909101",
       "espnAthleteId": "4432181",
       "expectedTeam": "DEN"
+    },
+    {
+      "date": "2026-12-25",
+      "eventId": "nba:0022600013",
+      "playerId": "nba:1641740",
+      "espnEventId": "401909100",
+      "espnAthleteId": "4432247",
+      "expectedTeam": "MIN"
     }
   ]
 }

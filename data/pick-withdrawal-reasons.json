@@ -12457,6 +12457,26 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Brandin Podziemski >= 14 PTS at -200 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-25\",\"nba:0022600014\",\"nba:1641764\",\"PTS\",\">=\",14,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "c2dad84f616023fc",
+      "recordedAt": "2026-12-26T02:47:11.897867+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600014\",\"nba:1629661\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Cameron Johnson < 1.5 3PM replaced the previously returned line of 2.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "c2dad84f616023fc",
+      "recordedAt": "2026-12-26T02:47:11.897867+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600014\",\"nba:203999\",\"REB\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Nikola Jokic < 10.5 REB replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -12659,6 +12659,36 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -153 → -158. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "9e91969bb4104314",
+      "recordedAt": "2026-12-26T23:42:20.378599+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600442\",\"nba:1642347\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Jamal Shead < 8.5 PTS replaced the previously returned line of 9.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "9e91969bb4104314",
+      "recordedAt": "2026-12-26T23:42:20.378599+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1641709\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "probability_below_floor",
+      "notice": "Withdrawn after review: the saved win estimate fell below the Bench minimum; the more cautious win estimate fell below our minimum. FanDuel saved price: -130 → -130. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "9e91969bb4104314",
+      "recordedAt": "2026-12-26T23:42:20.378599+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600445\",\"nba:1642285\",\"PTS\",\">=\",15,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -163 → -164. The original selection, price and result remain in the record."
     }
   ]
 }

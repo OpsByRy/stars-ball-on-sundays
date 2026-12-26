@@ -41472,6 +41472,22 @@
       "espnEventId": "401910189",
       "espnAthleteId": "2530530",
       "expectedTeam": "IND"
+    },
+    {
+      "date": "2026-12-26",
+      "eventId": "nba:0022600444",
+      "playerId": "nba:1631108",
+      "espnEventId": "401910193",
+      "espnAthleteId": "4432582",
+      "expectedTeam": "DAL"
+    },
+    {
+      "date": "2026-12-26",
+      "eventId": "nba:0022600444",
+      "playerId": "nba:1630230",
+      "espnEventId": "401910193",
+      "espnAthleteId": "4278594",
+      "expectedTeam": "DAL"
     }
   ]
 }

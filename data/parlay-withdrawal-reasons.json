@@ -616,6 +616,22 @@
       "recordedAt": "2026-12-24T02:39:55.570898+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Brandin Podziemski. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-26",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-26\\\",\\\"nba:0022600441\\\",\\\"nba:1630224\\\",\\\"AST\\\",\\\"<=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-26\\\",\\\"nba:0022600442\\\",\\\"nba:1641710\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e9469ec036c790b6",
+      "recordedAt": "2026-12-26T18:59:15.118172+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Jalen Green. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-26",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-26\\\",\\\"nba:0022600440\\\",\\\"nba:1629614\\\",\\\"PTS\\\",\\\"<=\\\",14,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-26\\\",\\\"nba:0022600441\\\",\\\"nba:1630224\\\",\\\"AST\\\",\\\"<=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-26\\\",\\\"nba:0022600443\\\",\\\"nba:1630198\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e9469ec036c790b6",
+      "recordedAt": "2026-12-26T18:59:15.118172+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Jalen Green. The original picks and result remain tracked."
     }
   ]
 }

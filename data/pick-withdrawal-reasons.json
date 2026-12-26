@@ -12446,6 +12446,17 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -189 → -203. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-25",
+      "channel": "daily",
+      "sourceVersion": "11069fcc7d391f5e",
+      "recordedAt": "2026-12-26T00:18:09.652339+00:00",
+      "key": "[\"2026-12-25\",\"nba:0022600014\",\"nba:1641764\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Brandin Podziemski >= 14 PTS at -200 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-25\",\"nba:0022600014\",\"nba:1641764\",\"PTS\",\">=\",14,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

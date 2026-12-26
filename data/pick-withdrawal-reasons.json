@@ -12598,6 +12598,47 @@
       "recordKind": "bench",
       "reasonCode": "stressed_value_below_minimum",
       "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. FanDuel saved price: -146 → -152. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "294895356b0b0e99",
+      "recordedAt": "2026-12-26T20:13:15.279834+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600441\",\"nba:1642856\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -330 → -340. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "294895356b0b0e99",
+      "recordedAt": "2026-12-26T20:13:15.279834+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600445\",\"nba:1642285\",\"AST\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the saved price moved outside our allowed range (−500 or better). DraftKings saved price: -482 → -520. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "37a4bdbae65014f4",
+      "recordedAt": "2026-12-26T20:13:15.279834+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1630581\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Josh Giddey < 10.5 PTS replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "37a4bdbae65014f4",
+      "recordedAt": "2026-12-26T20:13:15.279834+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1630200\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Tre Jones >= 8 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1630200\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

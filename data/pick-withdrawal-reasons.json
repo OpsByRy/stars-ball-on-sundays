@@ -12477,6 +12477,36 @@
       "recordKind": "pick",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Nikola Jokic < 10.5 REB replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "9823ca28656ef32f",
+      "recordedAt": "2026-12-26T17:06:10.925586+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600438\",\"nba:1630703\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum; the saved price moved outside our allowed range (−500 or better). DraftKings saved price: -435 → -528. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "9823ca28656ef32f",
+      "recordedAt": "2026-12-26T17:06:10.925586+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1641824\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Matas Buzelis < 14.5 PTS replaced the previously returned line of 15.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "9823ca28656ef32f",
+      "recordedAt": "2026-12-26T17:06:10.925586+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1629651\",\"REB\",\"<=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. FanDuel saved price: -130 → -154. The original selection, price and result remain in the record."
     }
   ]
 }

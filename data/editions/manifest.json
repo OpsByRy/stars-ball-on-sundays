@@ -12032,6 +12032,24 @@
       "count": 0,
       "researchCount": 11711,
       "updatedAt": "2026-12-26T15:38:13.857397+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-26",
+      "version": "5f0f96f6a581a238",
+      "path": "daily/2026-12-26/5f0f96f6a581a238.json",
+      "count": 0,
+      "researchCount": 18894,
+      "updatedAt": "2026-12-26T17:03:31.698630+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-26",
+      "version": "9823ca28656ef32f",
+      "path": "daily/2026-12-26/9823ca28656ef32f.json",
+      "count": 0,
+      "researchCount": 18894,
+      "updatedAt": "2026-12-26T17:06:10.925586+00:00"
     }
   ],
   "schemaVersion": "public-1"

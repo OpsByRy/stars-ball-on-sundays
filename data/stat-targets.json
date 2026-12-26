@@ -41464,6 +41464,14 @@
       "espnEventId": "401910192",
       "espnAthleteId": "5095151",
       "expectedTeam": "CHI"
+    },
+    {
+      "date": "2026-12-26",
+      "eventId": "nba:0022600440",
+      "playerId": "nba:204456",
+      "espnEventId": "401910189",
+      "espnAthleteId": "2530530",
+      "expectedTeam": "IND"
     }
   ]
 }

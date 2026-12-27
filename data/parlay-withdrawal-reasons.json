@@ -648,6 +648,46 @@
       "recordedAt": "2026-12-27T17:11:23.857193+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Dylan Harper. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600448\\\",\\\"nba:1629675\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600455\\\",\\\"nba:203497\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e9e2b1b2ea34d51f",
+      "recordedAt": "2026-12-27T19:40:58.951975+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Naz Reid. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600450\\\",\\\"nba:1630217\\\",\\\"REB\\\",\\\"<=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600453\\\",\\\"nba:1630700\\\",\\\"REB\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e9e2b1b2ea34d51f",
+      "recordedAt": "2026-12-27T19:40:58.951975+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Dyson Daniels. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600454\\\",\\\"nba:203999\\\",\\\"REB\\\",\\\"<=\\\",11,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600455\\\",\\\"nba:203497\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600457\\\",\\\"nba:1629656\\\",\\\"PTS\\\",\\\"<=\\\",18,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e9e2b1b2ea34d51f",
+      "recordedAt": "2026-12-27T19:40:58.951975+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Quentin Grimes. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600450\\\",\\\"nba:1630217\\\",\\\"REB\\\",\\\"<=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600454\\\",\\\"nba:1629614\\\",\\\"PTS\\\",\\\"<=\\\",13,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600457\\\",\\\"nba:1629656\\\",\\\"PTS\\\",\\\"<=\\\",18,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e9e2b1b2ea34d51f",
+      "recordedAt": "2026-12-27T19:40:58.951975+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Quentin Grimes. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600448\\\",\\\"nba:1629675\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600449\\\",\\\"nba:1630549\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600453\\\",\\\"nba:1630700\\\",\\\"REB\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600454\\\",\\\"nba:1631128\\\",\\\"PTS\\\",\\\"<=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "e9e2b1b2ea34d51f",
+      "recordedAt": "2026-12-27T19:40:58.951975+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Naz Reid, Dyson Daniels. The original picks and result remain tracked."
     }
   ]
 }

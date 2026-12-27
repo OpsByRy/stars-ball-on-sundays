@@ -12700,6 +12700,88 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Tre Jones >= 7 PTS at -360 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1630200\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "a9e922ef1503adcb",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "key": "[\"2026-12-27\",\"nba:0022600447\",\"nba:201935\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -272 → -282. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "a9e922ef1503adcb",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "key": "[\"2026-12-27\",\"nba:0022600453\",\"nba:1642844\",\"PTS\",\"<=\",24,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Dylan Harper < 23.5 PTS replaced the previously returned line of 24.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "a9e922ef1503adcb",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "key": "[\"2026-12-27\",\"nba:0022600454\",\"nba:203999\",\"REB\",\"<=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nikola Jokic < 11.5 REB at -131 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-27\",\"nba:0022600454\",\"nba:203999\",\"REB\",\"<=\",11,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "a9e922ef1503adcb",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "key": "[\"2026-12-27\",\"nba:0022600455\",\"nba:1641764\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -299 → -311. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "a9e922ef1503adcb",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "key": "[\"2026-12-27\",\"nba:0022600453\",\"nba:1629638\",\"PTS\",\"<=\",21,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nickeil Alexander-Walker < 22.5 PTS at -124 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-27\",\"nba:0022600453\",\"nba:1629638\",\"PTS\",\"<=\",22,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "a9e922ef1503adcb",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "key": "[\"2026-12-27\",\"nba:0022600452\",\"nba:1641709\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Ausar Thompson < 11.5 PTS replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "a9e922ef1503adcb",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "key": "[\"2026-12-27\",\"nba:0022600454\",\"nba:1630174\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -174 → -180. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "a9e922ef1503adcb",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "key": "[\"2026-12-27\",\"nba:0022600455\",\"nba:1630245\",\"PTS\",\"<=\",19,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Ayo Dosunmu < 18.5 PTS replaced the previously returned line of 19.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -640,6 +640,14 @@
       "recordedAt": "2026-12-26T20:13:15.279834+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Cam Spencer. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600448\\\",\\\"nba:1630558\\\",\\\"AST\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600450\\\",\\\"nba:1628976\\\",\\\"PTS\\\",\\\"<=\\\",13,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600453\\\",\\\"nba:1642844\\\",\\\"PTS\\\",\\\"<=\\\",24,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "0fe56d118f5fbaab",
+      "recordedAt": "2026-12-27T17:11:23.857193+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Dylan Harper. The original picks and result remain tracked."
     }
   ]
 }

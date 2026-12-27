@@ -12782,6 +12782,16 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Ayo Dosunmu < 18.5 PTS replaced the previously returned line of 19.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "192a7ec579908255",
+      "recordedAt": "2026-12-27T18:11:11.452827+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-27\",\"nba:0022600448\",\"nba:1629675\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Naz Reid Out. The original selection, price and result remain in the record."
     }
   ]
 }

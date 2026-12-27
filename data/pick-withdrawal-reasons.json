@@ -12689,6 +12689,17 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -163 → -164. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "daily",
+      "sourceVersion": "c08d4778095a0e94",
+      "recordedAt": "2026-12-27T00:08:12.756353+00:00",
+      "key": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1630200\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Tre Jones >= 7 PTS at -360 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-26\",\"nba:0022600443\",\"nba:1630200\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

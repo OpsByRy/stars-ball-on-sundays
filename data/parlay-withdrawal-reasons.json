@@ -704,6 +704,38 @@
       "recordedAt": "2026-12-27T20:09:14.785167+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Brice Sensabaugh. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600448\\\",\\\"nba:1630558\\\",\\\"AST\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600452\\\",\\\"nba:1641709\\\",\\\"AST\\\",\\\">=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600453\\\",\\\"nba:1630577\\\",\\\"PTS\\\",\\\"<=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "bd0205a087b0a22f",
+      "recordedAt": "2026-12-27T20:39:24.857217+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Ausar Thompson, Julian Champagnie. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600450\\\",\\\"nba:1630217\\\",\\\"REB\\\",\\\"<=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600454\\\",\\\"nba:1629614\\\",\\\"PTS\\\",\\\"<=\\\",13,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600457\\\",\\\"nba:1629656\\\",\\\"PTS\\\",\\\"<=\\\",18,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "bd0205a087b0a22f",
+      "recordedAt": "2026-12-27T20:39:24.857217+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Andrew Nembhard. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600450\\\",\\\"nba:1628976\\\",\\\"PTS\\\",\\\"<=\\\",13,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600453\\\",\\\"nba:1630577\\\",\\\"PTS\\\",\\\"<=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600454\\\",\\\"nba:203999\\\",\\\"REB\\\",\\\"<=\\\",11,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "bd0205a087b0a22f",
+      "recordedAt": "2026-12-27T20:39:24.857217+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Julian Champagnie. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-27",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-27\\\",\\\"nba:0022600448\\\",\\\"nba:1641706\\\",\\\"PTS\\\",\\\"<=\\\",24,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600449\\\",\\\"nba:1630549\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-27\\\",\\\"nba:0022600454\\\",\\\"nba:1629614\\\",\\\"PTS\\\",\\\"<=\\\",13,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "bd0205a087b0a22f",
+      "recordedAt": "2026-12-27T20:39:24.857217+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Andrew Nembhard, Brandon Miller. The original picks and result remain tracked."
     }
   ]
 }

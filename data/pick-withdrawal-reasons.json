@@ -13458,6 +13458,16 @@
       "recordKind": "bench",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-27",
+      "channel": "daily",
+      "sourceVersion": "ad1ab55db4933e81",
+      "recordedAt": "2026-12-27T21:11:31.113478+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-27\",\"nba:0022600456\",\"nba:2544\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed LeBron James Out. The original selection, price and result remain in the record."
     }
   ]
 }

@@ -13675,6 +13675,59 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -164 → -188. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "e764fccbe43a1703",
+      "recordedAt": "2026-12-28T20:32:05.010205+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600459\",\"nba:1631248\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Baylor Scheierman >= 4 PTS at -380 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-28\",\"nba:0022600459\",\"nba:1631248\",\"PTS\",\">=\",4,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "e764fccbe43a1703",
+      "recordedAt": "2026-12-28T20:32:05.010205+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600459\",\"nba:1629011\",\"PTS\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -340 → -350. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "e764fccbe43a1703",
+      "recordedAt": "2026-12-28T20:32:05.010205+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600459\",\"nba:1630241\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "probability_below_floor",
+      "notice": "Withdrawn after review: the saved win estimate fell below the Bench minimum; the more cautious win estimate fell below our minimum. FanDuel saved price: -132 → -130. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "e764fccbe43a1703",
+      "recordedAt": "2026-12-28T20:32:05.010205+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600461\",\"nba:1629661\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Cameron Johnson < 12.5 PTS at -115 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-28\",\"nba:0022600461\",\"nba:1629661\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "e764fccbe43a1703",
+      "recordedAt": "2026-12-28T20:32:05.010205+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600461\",\"nba:203999\",\"PTS\",\"<=\",24,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Nikola Jokic < 26.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-28\",\"nba:0022600461\",\"nba:203999\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

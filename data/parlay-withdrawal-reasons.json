@@ -752,6 +752,14 @@
       "recordedAt": "2026-12-28T20:08:20.364199+00:00",
       "reasonCode": "estimated_price_outside_section",
       "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+388) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-28",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-28\\\",\\\"nba:0022600459\\\",\\\"nba:1628401\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-28\\\",\\\"nba:0022600461\\\",\\\"nba:203497\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "2744897ebb625d59",
+      "recordedAt": "2026-12-28T20:32:05.010205+00:00",
+      "reasonCode": "validation_requirements_not_met",
+      "notice": "Withdrawn after review: a teammate availability change requires a new role review. Affected players: Rudy Gobert. The original result remains tracked."
     }
   ]
 }

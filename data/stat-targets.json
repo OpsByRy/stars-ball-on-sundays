@@ -43152,6 +43152,14 @@
       "espnEventId": "401910210",
       "espnAthleteId": "3136196",
       "expectedTeam": "MIN"
+    },
+    {
+      "date": "2026-12-28",
+      "eventId": "nba:0022600461",
+      "playerId": "nba:1642912",
+      "espnEventId": "401910210",
+      "espnAthleteId": "5061585",
+      "expectedTeam": "MIN"
     }
   ]
 }

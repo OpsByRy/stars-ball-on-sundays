@@ -13603,6 +13603,28 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Julian Strawther < 11.5 PTS replaced the previously returned line of 12.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "957b3728f7ff12e0",
+      "recordedAt": "2026-12-28T17:09:49.078567+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600459\",\"nba:202331\",\"PTS\",\"<=\",19,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Paul George < 18.5 PTS at -110 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-28\",\"nba:0022600459\",\"nba:202331\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "957b3728f7ff12e0",
+      "recordedAt": "2026-12-28T17:09:49.078567+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600461\",\"nba:203999\",\"PTS\",\"<=\",24,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Nikola Jokic < 25.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-28\",\"nba:0022600461\",\"nba:203999\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

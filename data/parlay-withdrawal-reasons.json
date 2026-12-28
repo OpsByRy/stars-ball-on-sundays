@@ -736,6 +736,22 @@
       "recordedAt": "2026-12-27T20:39:24.857217+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Andrew Nembhard, Brandon Miller. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-28",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-28\\\",\\\"nba:0022600458\\\",\\\"nba:1629627\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-28\\\",\\\"nba:0022600461\\\",\\\"nba:203999\\\",\\\"REB\\\",\\\"<=\\\",10,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "5570aeeff668325e",
+      "recordedAt": "2026-12-28T20:08:20.364199+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Zion Williamson. The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-28",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-28\\\",\\\"nba:0022600458\\\",\\\"nba:1629628\\\",\\\"PTS\\\",\\\"<=\\\",22,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-28\\\",\\\"nba:0022600459\\\",\\\"nba:1628401\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-28\\\",\\\"nba:0022600461\\\",\\\"nba:203999\\\",\\\"REB\\\",\\\"<=\\\",10,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "5570aeeff668325e",
+      "recordedAt": "2026-12-28T20:08:20.364199+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+388) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
     }
   ]
 }

@@ -13625,6 +13625,56 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Nikola Jokic < 25.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-28\",\"nba:0022600461\",\"nba:203999\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "d0a0a0d32e35a683",
+      "recordedAt": "2026-12-28T20:08:20.364199+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600458\",\"nba:1629627\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum; the saved price moved outside our allowed range (−500 or better). FanDuel saved price: -400 → -520. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "d0a0a0d32e35a683",
+      "recordedAt": "2026-12-28T20:08:20.364199+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600459\",\"nba:1631248\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -317 → -398. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "d0a0a0d32e35a683",
+      "recordedAt": "2026-12-28T20:08:20.364199+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600461\",\"nba:203999\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Nikola Jokic < 24.5 PTS replaced the previously returned line of 25.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "d0a0a0d32e35a683",
+      "recordedAt": "2026-12-28T20:08:20.364199+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600458\",\"nba:1642266\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -142 → -178. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "d0a0a0d32e35a683",
+      "recordedAt": "2026-12-28T20:08:20.364199+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600459\",\"nba:1630241\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -164 → -188. The original selection, price and result remain in the record."
     }
   ]
 }

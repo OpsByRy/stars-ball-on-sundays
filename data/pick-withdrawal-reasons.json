@@ -14239,6 +14239,99 @@
       "recordKind": "bench",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations; this market is research only until its model passes forward testing. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600463\",\"nba:1630591\",\"REB\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. FanDuel saved price: -245 → -290. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600466\",\"nba:1642844\",\"REB\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Dylan Harper < 4.5 REB replaced the previously returned line of 5.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600466\",\"nba:202699\",\"REB\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. DraftKings saved price: -249 → -320. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600468\",\"nba:1641739\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -340 → -370. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600469\",\"nba:1630178\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "moved_to_bench",
+      "notice": "Moved to Bench research after review: the saved win estimate fell below the main-board minimum. FanDuel saved price: +102 → -106. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600462\",\"nba:1630700\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Dyson Daniels < 10.5 PTS at -108 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-29\",\"nba:0022600462\",\"nba:1630700\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600462\",\"nba:1629638\",\"PTS\",\"<=\",22,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nickeil Alexander-Walker < 21.5 PTS at -115 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-29\",\"nba:0022600462\",\"nba:1629638\",\"PTS\",\"<=\",21,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600466\",\"nba:202699\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -199 → -219. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "77338b34f14c624c",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600469\",\"nba:1630178\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Tyrese Maxey < 28.5 PTS at -121 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-29\",\"nba:0022600469\",\"nba:1630178\",\"PTS\",\"<=\",28,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

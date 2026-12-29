@@ -768,6 +768,22 @@
       "recordedAt": "2026-12-29T20:07:32.957768+00:00",
       "reasonCode": "estimated_price_outside_section",
       "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+368) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-29",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-29\\\",\\\"nba:0022600463\\\",\\\"nba:1641706\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-29\\\",\\\"nba:0022600468\\\",\\\"nba:1641739\\\",\\\"PTS\\\",\\\">=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-29\\\",\\\"nba:0022600470\\\",\\\"nba:1631117\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "dab4be662c363819",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+373) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-29",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-29\\\",\\\"nba:0022600464\\\",\\\"nba:1629614\\\",\\\"PTS\\\",\\\"<=\\\",13,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-29\\\",\\\"nba:0022600468\\\",\\\"nba:1630549\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-29\\\",\\\"nba:0022600470\\\",\\\"nba:1631117\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "dab4be662c363819",
+      "recordedAt": "2026-12-29T22:39:02.964810+00:00",
+      "reasonCode": "estimated_price_outside_section",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+386) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
     }
   ]
 }

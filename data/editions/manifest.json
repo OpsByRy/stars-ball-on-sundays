@@ -12608,6 +12608,24 @@
       "count": 0,
       "researchCount": 29252,
       "updatedAt": "2026-12-29T20:41:02.681733+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-29",
+      "version": "fa32f24cb459faab",
+      "path": "daily/2026-12-29/fa32f24cb459faab.json",
+      "count": 0,
+      "researchCount": 33964,
+      "updatedAt": "2026-12-29T22:34:18.814849+00:00"
+    },
+    {
+      "channel": "daily",
+      "date": "2026-12-29",
+      "version": "77338b34f14c624c",
+      "path": "daily/2026-12-29/77338b34f14c624c.json",
+      "count": 0,
+      "researchCount": 33964,
+      "updatedAt": "2026-12-29T22:39:02.964810+00:00"
     }
   ],
   "schemaVersion": "public-1"

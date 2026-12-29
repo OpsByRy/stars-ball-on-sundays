@@ -44104,6 +44104,14 @@
       "espnEventId": "401910218",
       "espnAthleteId": "3137259",
       "expectedTeam": "SAC"
+    },
+    {
+      "date": "2026-12-29",
+      "eventId": "nba:0022600469",
+      "playerId": "nba:1629731",
+      "espnEventId": "401910218",
+      "espnAthleteId": "3912848",
+      "expectedTeam": "PHI"
     }
   ]
 }

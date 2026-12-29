@@ -44112,6 +44112,22 @@
       "espnEventId": "401910218",
       "espnAthleteId": "3912848",
       "expectedTeam": "PHI"
+    },
+    {
+      "date": "2026-12-29",
+      "eventId": "nba:0022600464",
+      "playerId": "nba:204456",
+      "espnEventId": "401910213",
+      "espnAthleteId": "2530530",
+      "expectedTeam": "IND"
+    },
+    {
+      "date": "2026-12-29",
+      "eventId": "nba:0022600465",
+      "playerId": "nba:203952",
+      "espnEventId": "401910214",
+      "espnAthleteId": "3059319",
+      "expectedTeam": "MIA"
     }
   ]
 }

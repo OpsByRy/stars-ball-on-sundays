@@ -14125,6 +14125,120 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Jared McCain > 2.5 AST replaced the previously returned line of 1.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600463\",\"nba:202696\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nikola Vucevic < 9.5 PTS at -128 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-29\",\"nba:0022600463\",\"nba:202696\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600463\",\"nba:1630591\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -173 → -182. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600467\",\"nba:1627936\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Alex Caruso >= 6 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-29\",\"nba:0022600467\",\"nba:1627936\",\"PTS\",\">=\",6,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600467\",\"nba:1631172\",\"PTS\",\"<=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600467\",\"nba:1631260\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600467\",\"nba:1642276\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600466\",\"nba:1630577\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Julian Champagnie < 10.5 PTS at +100 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-29\",\"nba:0022600466\",\"nba:1630577\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600469\",\"nba:1627759\",\"AST\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600469\",\"nba:1627759\",\"PTS\",\"<=\",21,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600469\",\"nba:1630178\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Tyrese Maxey < 26.5 PTS at -120 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-29\",\"nba:0022600469\",\"nba:1630178\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "266fc150598c6b8d",
+      "recordedAt": "2026-12-29T20:37:22.545009+00:00",
+      "key": "[\"2026-12-29\",\"nba:0022600469\",\"nba:1627759\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations; this market is research only until its model passes forward testing. The original selection, price and result remain in the record."
     }
   ]
 }

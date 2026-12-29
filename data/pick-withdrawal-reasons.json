@@ -13870,6 +13870,36 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Christian Braun < 10.5 PTS replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "471960d5e2cbf84c",
+      "recordedAt": "2026-12-29T02:35:17.553018+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600461\",\"nba:203497\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "471960d5e2cbf84c",
+      "recordedAt": "2026-12-29T02:35:17.553018+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600461\",\"nba:1630183\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-28",
+      "channel": "daily",
+      "sourceVersion": "471960d5e2cbf84c",
+      "recordedAt": "2026-12-29T02:35:17.553018+00:00",
+      "key": "[\"2026-12-28\",\"nba:0022600461\",\"nba:203497\",\"PTS\",\">=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
     }
   ]
 }

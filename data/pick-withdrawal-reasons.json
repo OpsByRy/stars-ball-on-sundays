@@ -14928,6 +14928,71 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Reed Sheppard < 3.5 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-30\",\"nba:0022600476\",\"nba:1642263\",\"AST\",\"<=\",3,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "b2fcbbea9b988735",
+      "recordedAt": "2026-12-30T23:06:33.611697+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642347\",\"AST\",\"<=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jamal Shead < 8.5 AST at -123 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642347\",\"AST\",\"<=\",8,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "b2fcbbea9b988735",
+      "recordedAt": "2026-12-30T23:06:33.611697+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642259\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: Alex Sarr < 13.5 PTS replaced the previously returned line of 14.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "b2fcbbea9b988735",
+      "recordedAt": "2026-12-30T23:06:33.611697+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600475\",\"nba:1629013\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Landry Shamet >= 7 PTS at -245 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600475\",\"nba:1629013\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "b2fcbbea9b988735",
+      "recordedAt": "2026-12-30T23:06:33.611697+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642347\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Jamal Shead < 9.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642347\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "b2fcbbea9b988735",
+      "recordedAt": "2026-12-30T23:06:33.611697+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1629628\",\"PTS\",\"<=\",23,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because RJ Barrett < 24.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1629628\",\"PTS\",\"<=\",24,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "b2fcbbea9b988735",
+      "recordedAt": "2026-12-30T23:06:33.611697+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600476\",\"nba:1631095\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jabari Smith Jr. < 16.5 PTS at -127 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600476\",\"nba:1631095\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

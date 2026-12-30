@@ -14536,6 +14536,133 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Tyrese Maxey < 26.5 PTS at -122 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1630178\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600471\",\"nba:1642852\",\"REB\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. DraftKings saved price: -190 → -267. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1641731\",\"PTS\",\"<=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Bilal Coulibaly < 8.5 PTS at -118 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1641731\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1641731\",\"REB\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Bilal Coulibaly < 4.5 REB at -149 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1641731\",\"REB\",\"<=\",4,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1629027\",\"AST\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -265 → -372. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600473\",\"nba:1630581\",\"REB\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. DraftKings saved price: -184 → -188. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600475\",\"nba:1641729\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Brice Sensabaugh > 7.5 PTS at -114 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600475\",\"nba:1641729\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642259\",\"PTS\",\"<=\",13,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Alex Sarr < 14.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642259\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1629027\",\"PTS\",\"<=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Trae Young < 19.5 PTS at -114 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1629027\",\"PTS\",\"<=\",19,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1642845\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -204 → -247. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1630178\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Tyrese Maxey < 27.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1630178\",\"PTS\",\"<=\",27,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:203954\",\"PTS\",\"<=\",21,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Joel Embiid Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "c7a67be288ec460a",
+      "recordedAt": "2026-12-30T20:09:31.000748+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1642845\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected VJ Edgecombe < 15.5 PTS at -132 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1642845\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

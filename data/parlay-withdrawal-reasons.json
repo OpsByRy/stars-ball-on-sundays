@@ -784,6 +784,14 @@
       "recordedAt": "2026-12-29T22:39:02.964810+00:00",
       "reasonCode": "estimated_price_outside_section",
       "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+386) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2026-12-30",
+      "key": "[\"cross_game_reference\",[\"[\\\"2026-12-30\\\",\\\"nba:0022600472\\\",\\\"nba:1642259\\\",\\\"PTS\\\",\\\"<=\\\",14,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-30\\\",\\\"nba:0022600473\\\",\\\"nba:1630581\\\",\\\"AST\\\",\\\">=\\\",7,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2026-12-30\\\",\\\"nba:0022600474\\\",\\\"nba:1630178\\\",\\\"PTS\\\",\\\"<=\\\",27,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "5094f6a18b1b0c9e",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Tyrese Maxey. The original picks and result remain tracked."
     }
   ]
 }

@@ -14663,6 +14663,96 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected VJ Edgecombe < 15.5 PTS at -132 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1642845\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1630178\",\"PTS\",\"<=\",27,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Tyrese Maxey < 26.5 PTS replaced the previously returned line of 27.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600471\",\"nba:1642852\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600471\",\"nba:1630224\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600471\",\"nba:1642847\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600471\",\"nba:1642847\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600471\",\"nba:1629008\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: availability support was not verified; a stable role was not verified; the current forecast lacked usable observations; this market is research only until its model passes forward testing. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1630178\",\"AST\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1630178\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "f2a091651523d42c",
+      "recordedAt": "2026-12-30T20:36:18.730211+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1642845\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved FanDuel refresh: VJ Edgecombe < 16.5 PTS replaced the previously returned line of 15.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

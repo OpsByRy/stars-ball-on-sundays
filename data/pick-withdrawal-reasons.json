@@ -14475,6 +14475,16 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -147 → -185. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-29",
+      "channel": "daily",
+      "sourceVersion": "6d835d78ba15f430",
+      "recordedAt": "2026-12-30T02:56:31.624209+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-29\",\"nba:0022600470\",\"nba:1631106\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Tari Eason Out. The original selection, price and result remain in the record."
     }
   ]
 }

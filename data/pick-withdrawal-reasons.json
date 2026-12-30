@@ -14753,6 +14753,26 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved FanDuel refresh: VJ Edgecombe < 16.5 PTS replaced the previously returned line of 15.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "77e7c9a663fec826",
+      "recordedAt": "2026-12-30T21:26:13.000975+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-30\",\"nba:0022600476\",\"nba:201142\",\"REB\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Kevin Durant Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "77e7c9a663fec826",
+      "recordedAt": "2026-12-30T21:26:13.000975+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-12-30\",\"nba:0022600476\",\"nba:201142\",\"AST\",\"<=\",4,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Kevin Durant Out. The original selection, price and result remain in the record."
     }
   ]
 }

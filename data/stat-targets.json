@@ -44888,6 +44888,14 @@
       "espnEventId": "401910220",
       "espnAthleteId": "4576086",
       "expectedTeam": "NOP"
+    },
+    {
+      "date": "2026-12-30",
+      "eventId": "nba:0022600473",
+      "playerId": "nba:1627741",
+      "espnEventId": "401910222",
+      "espnAthleteId": "2990984",
+      "expectedTeam": "CHI"
     }
   ]
 }

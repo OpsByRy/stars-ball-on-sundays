@@ -14993,6 +14993,89 @@
       "reasonCode": "selection_replaced",
       "notice": "Replaced after the refreshed comparison selected Jabari Smith Jr. < 16.5 PTS at -127 instead. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2026-12-30\",\"nba:0022600476\",\"nba:1631095\",\"PTS\",\"<=\",16,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "a9666fb7890c6a2a",
+      "recordedAt": "2026-12-30T23:40:09.894154+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600471\",\"nba:1628989\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "a9666fb7890c6a2a",
+      "recordedAt": "2026-12-30T23:40:09.894154+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642347\",\"AST\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jamal Shead < 9.5 AST at -138 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642347\",\"AST\",\"<=\",9,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "a9666fb7890c6a2a",
+      "recordedAt": "2026-12-30T23:40:09.894154+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642347\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jamal Shead < 10.5 PTS at -105 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642347\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "a9666fb7890c6a2a",
+      "recordedAt": "2026-12-30T23:40:09.894154+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600473\",\"nba:1630581\",\"REB\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. DraftKings saved price: -186 → -187. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "a9666fb7890c6a2a",
+      "recordedAt": "2026-12-30T23:40:09.894154+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600474\",\"nba:1631221\",\"PTS\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -330 → -340. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "a9666fb7890c6a2a",
+      "recordedAt": "2026-12-30T23:40:09.894154+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1642266\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Ja'Kobe Walter < 1.5 AST replaced the previously returned line of 2.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "a9666fb7890c6a2a",
+      "recordedAt": "2026-12-30T23:40:09.894154+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600472\",\"nba:1641731\",\"REB\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Bilal Coulibaly < 3.5 REB moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-30",
+      "channel": "daily",
+      "sourceVersion": "a9666fb7890c6a2a",
+      "recordedAt": "2026-12-30T23:40:09.894154+00:00",
+      "key": "[\"2026-12-30\",\"nba:0022600476\",\"nba:1642263\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Reed Sheppard < 12.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-30\",\"nba:0022600476\",\"nba:1642263\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

@@ -45848,6 +45848,22 @@
       "espnEventId": "401910231",
       "espnAthleteId": "4431679",
       "expectedTeam": "SAC"
+    },
+    {
+      "date": "2026-12-31",
+      "eventId": "nba:0022600483",
+      "playerId": "nba:201599",
+      "espnEventId": "401910232",
+      "espnAthleteId": "3442",
+      "expectedTeam": "NOP"
+    },
+    {
+      "date": "2026-12-31",
+      "eventId": "nba:0022600483",
+      "playerId": "nba:1642852",
+      "espnEventId": "401910232",
+      "espnAthleteId": "4869780",
+      "expectedTeam": "NOP"
     }
   ]
 }

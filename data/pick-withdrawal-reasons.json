@@ -15158,6 +15158,91 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -193 → -196. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "a347aae502e862ef",
+      "recordedAt": "2026-12-31T19:07:47.497097+00:00",
+      "key": "[\"2026-12-31\",\"nba:0022600480\",\"nba:1627783\",\"REB\",\"<=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Pascal Siakam < 4.5 REB replaced the previously returned line of 5.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "a347aae502e862ef",
+      "recordedAt": "2026-12-31T19:07:47.497097+00:00",
+      "key": "[\"2026-12-31\",\"nba:0022600480\",\"nba:1629614\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -343 → -392. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "a347aae502e862ef",
+      "recordedAt": "2026-12-31T19:07:47.497097+00:00",
+      "key": "[\"2026-12-31\",\"nba:0022600481\",\"nba:203999\",\"PTS\",\"<=\",25,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Nikola Jokic < 26.5 PTS at -104 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-31\",\"nba:0022600481\",\"nba:203999\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "fe83a72e30ab7ce8",
+      "recordedAt": "2026-12-31T19:07:47.497097+00:00",
+      "key": "[\"2026-12-31\",\"nba:0022600478\",\"nba:1630700\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Dyson Daniels < 12.5 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-31\",\"nba:0022600478\",\"nba:1630700\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "fe83a72e30ab7ce8",
+      "recordedAt": "2026-12-31T19:07:47.497097+00:00",
+      "key": "[\"2026-12-31\",\"nba:0022600480\",\"nba:1630167\",\"PTS\",\">=\",10,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Obi Toppin >= 8 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-31\",\"nba:0022600480\",\"nba:1630167\",\"PTS\",\">=\",8,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "fe83a72e30ab7ce8",
+      "recordedAt": "2026-12-31T19:07:47.497097+00:00",
+      "key": "[\"2026-12-31\",\"nba:0022600483\",\"nba:1629656\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Quentin Grimes >= 2 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-31\",\"nba:0022600483\",\"nba:1629656\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "fe83a72e30ab7ce8",
+      "recordedAt": "2026-12-31T19:07:47.497097+00:00",
+      "key": "[\"2026-12-31\",\"nba:0022600484\",\"nba:203507\",\"PTS\",\"<=\",26,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Giannis Antetokounmpo < 25.5 PTS replaced the previously returned line of 26.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "fe83a72e30ab7ce8",
+      "recordedAt": "2026-12-31T19:07:47.497097+00:00",
+      "key": "[\"2026-12-31\",\"nba:0022600484\",\"nba:1642272\",\"PTS\",\">=\",18,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Jared McCain >= 15 PTS moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2026-12-31\",\"nba:0022600484\",\"nba:1642272\",\"PTS\",\">=\",15,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

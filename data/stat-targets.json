@@ -45840,6 +45840,14 @@
       "espnEventId": "401910226",
       "espnAthleteId": "3064560",
       "expectedTeam": "SAS"
+    },
+    {
+      "date": "2026-12-31",
+      "eventId": "nba:0022600482",
+      "playerId": "nba:1630173",
+      "espnEventId": "401910231",
+      "espnAthleteId": "4431679",
+      "expectedTeam": "SAC"
     }
   ]
 }

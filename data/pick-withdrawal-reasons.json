@@ -15274,6 +15274,16 @@
       "key": "[\"2026-12-31\",\"nba:0022600483\",\"nba:1631117\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
       "reasonCode": "availability_out",
       "notice": "Withdrawn after the official availability review listed Walker Kessler Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "c14dd65e13b2e6ee",
+      "recordedAt": "2027-01-01T01:26:15.171705+00:00",
+      "recordKind": "pick",
+      "key": "[\"2026-12-31\",\"nba:0022600485\",\"nba:1627749\",\"3PM\",\"<=\",1,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Dejounte Murray Out. The original selection, price and result remain in the record."
     }
   ]
 }

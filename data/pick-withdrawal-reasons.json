@@ -15264,6 +15264,16 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Nikola Jokic < 8.5 AST replaced the previously returned line of 9.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2026-12-31",
+      "channel": "daily",
+      "sourceVersion": "9579182b97c15a5e",
+      "recordedAt": "2027-01-01T00:26:10.108371+00:00",
+      "recordKind": "bench",
+      "key": "[\"2026-12-31\",\"nba:0022600483\",\"nba:1631117\",\"AST\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Walker Kessler Out. The original selection, price and result remain in the record."
     }
   ]
 }

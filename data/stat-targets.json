@@ -46464,6 +46464,14 @@
       "espnEventId": "401910239",
       "espnAthleteId": "4896372",
       "expectedTeam": "DAL"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600490",
+      "playerId": "nba:203935",
+      "espnEventId": "401910239",
+      "espnAthleteId": "2990992",
+      "expectedTeam": "HOU"
     }
   ]
 }

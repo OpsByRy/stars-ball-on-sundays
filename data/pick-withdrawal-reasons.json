@@ -15570,6 +15570,37 @@
       "recordKind": "bench",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "ffca550fedeac8de",
+      "recordedAt": "2027-01-01T21:09:35.582068+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600490\",\"nba:1631108\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Max Christie < 10.5 PTS at -102 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2027-01-01\",\"nba:0022600490\",\"nba:1631108\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "ffca550fedeac8de",
+      "recordedAt": "2027-01-01T21:09:35.582068+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600486\",\"nba:1641705\",\"PTS\",\">=\",28,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "ffca550fedeac8de",
+      "recordedAt": "2027-01-01T21:09:35.582068+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600487\",\"nba:1630198\",\"3PM\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Isaiah Joe < 2.5 3PM replaced the previously returned line of 3.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
     }
   ]
 }

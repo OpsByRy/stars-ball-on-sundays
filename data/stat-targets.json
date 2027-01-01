@@ -46472,6 +46472,62 @@
       "espnEventId": "401910239",
       "espnAthleteId": "2990992",
       "expectedTeam": "HOU"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600488",
+      "playerId": "nba:1642419",
+      "espnEventId": "401910237",
+      "espnAthleteId": "4431893",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600488",
+      "playerId": "nba:1643512",
+      "espnEventId": "401910237",
+      "espnAthleteId": "5149115",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600488",
+      "playerId": "nba:1642347",
+      "espnEventId": "401910237",
+      "espnAthleteId": "4432241",
+      "expectedTeam": "TOR"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600489",
+      "playerId": "nba:1643417",
+      "espnEventId": "401910238",
+      "espnAthleteId": "5164559",
+      "expectedTeam": "MIL"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600489",
+      "playerId": "nba:1631172",
+      "espnEventId": "401910238",
+      "espnAthleteId": "4997526",
+      "expectedTeam": "MIL"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600489",
+      "playerId": "nba:1642857",
+      "espnEventId": "401910238",
+      "espnAthleteId": "5214640",
+      "expectedTeam": "MIL"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600491",
+      "playerId": "nba:1642864",
+      "espnEventId": "401910240",
+      "espnAthleteId": "5175647",
+      "expectedTeam": "BOS"
     }
   ]
 }

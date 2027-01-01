@@ -848,6 +848,14 @@
       "recordedAt": "2027-01-01T17:09:49.872415+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Santi Aldama. The original picks and result remain tracked."
+    },
+    {
+      "date": "2027-01-01",
+      "key": "[\"cross_game_reference\",[\"[\\\"2027-01-01\\\",\\\"nba:0022600487\\\",\\\"nba:1630591\\\",\\\"AST\\\",\\\">=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-01\\\",\\\"nba:0022600489\\\",\\\"nba:2544\\\",\\\"PTS\\\",\\\">=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "da85b6f1f726c4da",
+      "recordedAt": "2027-01-01T23:39:40.592438+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for LeBron James. The original picks and result remain tracked."
     }
   ]
 }

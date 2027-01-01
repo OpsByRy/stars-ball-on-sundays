@@ -15662,6 +15662,78 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -164 → -172. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "6eebdb1ffe43e72b",
+      "recordedAt": "2027-01-01T23:39:40.592438+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600489\",\"nba:2544\",\"PTS\",\">=\",12,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -418 → -443. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "6eebdb1ffe43e72b",
+      "recordedAt": "2027-01-01T23:39:40.592438+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600490\",\"nba:1630583\",\"PTS\",\"<=\",15,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Santi Aldama < 14.5 PTS at -111 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2027-01-01\",\"nba:0022600490\",\"nba:1630583\",\"PTS\",\"<=\",14,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "2a9a79e843fd7c89",
+      "recordedAt": "2027-01-01T23:39:40.592438+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600487\",\"nba:1641709\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Ausar Thompson < 10.5 PTS replaced the previously returned line of 11.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "2a9a79e843fd7c89",
+      "recordedAt": "2027-01-01T23:39:40.592438+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600489\",\"nba:1629639\",\"PTS\",\"<=\",20,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Tyler Herro < 21.5 PTS at -122 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2027-01-01\",\"nba:0022600489\",\"nba:1629639\",\"PTS\",\"<=\",21,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "2a9a79e843fd7c89",
+      "recordedAt": "2027-01-01T23:39:40.592438+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600490\",\"nba:1642263\",\"AST\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -140 → -147. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "2a9a79e843fd7c89",
+      "recordedAt": "2027-01-01T23:39:40.592438+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600490\",\"nba:1642263\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -162 → -183. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "2a9a79e843fd7c89",
+      "recordedAt": "2027-01-01T23:39:40.592438+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600491\",\"nba:1641775\",\"PTS\",\">=\",5,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
     }
   ]
 }

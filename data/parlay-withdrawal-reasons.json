@@ -816,6 +816,38 @@
       "recordedAt": "2026-12-30T23:40:09.894154+00:00",
       "reasonCode": "estimated_price_outside_section",
       "notice": "Withdrawn after saved leg prices moved: the estimated combined price (+380) is now outside the Longshots range (+400 or longer). The original picks and result remain tracked."
+    },
+    {
+      "date": "2027-01-01",
+      "key": "[\"cross_game_reference\",[\"[\\\"2027-01-01\\\",\\\"nba:0022600487\\\",\\\"nba:1641710\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-01\\\",\\\"nba:0022600490\\\",\\\"nba:1642258\\\",\\\"REB\\\",\\\"<=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "b166f49bafe4dc99",
+      "recordedAt": "2027-01-01T17:09:49.872415+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Zaccharie Risacher. The original picks and result remain tracked."
+    },
+    {
+      "date": "2027-01-01",
+      "key": "[\"cross_game_reference\",[\"[\\\"2027-01-01\\\",\\\"nba:0022600487\\\",\\\"nba:1630591\\\",\\\"REB\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-01\\\",\\\"nba:0022600490\\\",\\\"nba:1630583\\\",\\\"PTS\\\",\\\"<=\\\",15,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-01\\\",\\\"nba:0022600491\\\",\\\"nba:202331\\\",\\\"AST\\\",\\\"<=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "b166f49bafe4dc99",
+      "recordedAt": "2027-01-01T17:09:49.872415+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Santi Aldama. The original picks and result remain tracked."
+    },
+    {
+      "date": "2027-01-01",
+      "key": "[\"cross_game_reference\",[\"[\\\"2027-01-01\\\",\\\"nba:0022600489\\\",\\\"nba:2544\\\",\\\"PTS\\\",\\\">=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-01\\\",\\\"nba:0022600490\\\",\\\"nba:1642258\\\",\\\"REB\\\",\\\"<=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "b166f49bafe4dc99",
+      "recordedAt": "2027-01-01T17:09:49.872415+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Zaccharie Risacher. The original picks and result remain tracked."
+    },
+    {
+      "date": "2027-01-01",
+      "key": "[\"cross_game_reference\",[\"[\\\"2027-01-01\\\",\\\"nba:0022600487\\\",\\\"nba:1630198\\\",\\\"AST\\\",\\\">=\\\",3,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-01\\\",\\\"nba:0022600490\\\",\\\"nba:1630583\\\",\\\"PTS\\\",\\\"<=\\\",15,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-01\\\",\\\"nba:0022600491\\\",\\\"nba:1630202\\\",\\\"AST\\\",\\\"<=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "b166f49bafe4dc99",
+      "recordedAt": "2027-01-01T17:09:49.872415+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Santi Aldama. The original picks and result remain tracked."
     }
   ]
 }

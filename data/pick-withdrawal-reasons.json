@@ -15346,6 +15346,26 @@
       "recordKind": "bench",
       "reasonCode": "line_changed",
       "notice": "Line changed in the saved DraftKings refresh: Payton Pritchard < 2.5 3PM replaced the previously returned line of 3.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "b5327c998346e910",
+      "recordedAt": "2027-01-01T17:25:57.688214+00:00",
+      "recordKind": "pick",
+      "key": "[\"2027-01-01\",\"nba:0022600486\",\"nba:1642264\",\"AST\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Stephon Castle Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "b5327c998346e910",
+      "recordedAt": "2027-01-01T17:25:57.688214+00:00",
+      "recordKind": "bench",
+      "key": "[\"2027-01-01\",\"nba:0022600486\",\"nba:1642264\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Stephon Castle Out. The original selection, price and result remain in the record."
     }
   ]
 }

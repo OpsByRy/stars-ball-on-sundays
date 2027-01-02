@@ -46528,6 +46528,22 @@
       "espnEventId": "401910240",
       "espnAthleteId": "5175647",
       "expectedTeam": "BOS"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600489",
+      "playerId": "nba:1631230",
+      "espnEventId": "401910238",
+      "espnAthleteId": "4870562",
+      "expectedTeam": "PHI"
+    },
+    {
+      "date": "2027-01-01",
+      "eventId": "nba:0022600489",
+      "playerId": "nba:1629731",
+      "espnEventId": "401910238",
+      "espnAthleteId": "3912848",
+      "expectedTeam": "PHI"
     }
   ]
 }

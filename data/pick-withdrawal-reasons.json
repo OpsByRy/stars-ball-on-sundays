@@ -15734,6 +15734,38 @@
       "recordKind": "bench",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "b2488d5f5a4da9f9",
+      "recordedAt": "2027-01-02T00:08:46.822648+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600487\",\"nba:1641710\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Anthony Black >= 3 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2027-01-01\",\"nba:0022600487\",\"nba:1641710\",\"AST\",\">=\",3,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "b2488d5f5a4da9f9",
+      "recordedAt": "2027-01-02T00:08:46.822648+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600488\",\"nba:1642347\",\"PTS\",\"<=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Jamal Shead < 9.5 PTS at -132 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2027-01-01\",\"nba:0022600488\",\"nba:1642347\",\"PTS\",\"<=\",9,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "b2488d5f5a4da9f9",
+      "recordedAt": "2027-01-02T00:08:46.822648+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600489\",\"nba:2544\",\"PTS\",\">=\",15,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -184 → -205. The original selection, price and result remain in the record."
     }
   ]
 }

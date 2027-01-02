@@ -15766,6 +15766,16 @@
       "recordKind": "bench",
       "reasonCode": "modeled_value_below_minimum",
       "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -184 → -205. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-01",
+      "channel": "daily",
+      "sourceVersion": "e87c76bd63674f03",
+      "recordedAt": "2027-01-02T00:36:46.432660+00:00",
+      "key": "[\"2027-01-01\",\"nba:0022600491\",\"nba:1641718\",\"AST\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "source_review_failed",
+      "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
     }
   ]
 }

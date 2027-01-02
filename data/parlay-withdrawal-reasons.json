@@ -856,6 +856,22 @@
       "recordedAt": "2027-01-01T23:39:40.592438+00:00",
       "reasonCode": "leg_no_longer_selected",
       "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for LeBron James. The original picks and result remain tracked."
+    },
+    {
+      "date": "2027-01-02",
+      "key": "[\"cross_game_reference\",[\"[\\\"2027-01-02\\\",\\\"nba:0022600492\\\",\\\"nba:1629675\\\",\\\"AST\\\",\\\">=\\\",2,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-02\\\",\\\"nba:0022600494\\\",\\\"nba:1626162\\\",\\\"AST\\\",\\\"<=\\\",1,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "110c9a673f6efcf6",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "reasonCode": "estimated_price_below_minimum",
+      "notice": "Withdrawn after saved leg prices moved: the estimated combined price fell below our −110 minimum. The original picks and result remain tracked."
+    },
+    {
+      "date": "2027-01-02",
+      "key": "[\"cross_game_reference\",[\"[\\\"2027-01-02\\\",\\\"nba:0022600492\\\",\\\"nba:203471\\\",\\\"AST\\\",\\\"<=\\\",5,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-02\\\",\\\"nba:0022600494\\\",\\\"nba:1629614\\\",\\\"PTS\\\",\\\"<=\\\",12,\\\"full_game\\\",\\\"sportsbook\\\",null]\",\"[\\\"2027-01-02\\\",\\\"nba:0022600495\\\",\\\"nba:1642847\\\",\\\"AST\\\",\\\">=\\\",4,\\\"full_game\\\",\\\"sportsbook\\\",null]\"]]",
+      "sourceVersion": "110c9a673f6efcf6",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "reasonCode": "leg_no_longer_selected",
+      "notice": "Withdrawn because the refreshed Daily Board no longer selected the original line for Jeremiah Fears. The original picks and result remain tracked."
     }
   ]
 }

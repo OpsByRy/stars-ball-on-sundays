@@ -15776,6 +15776,119 @@
       "recordKind": "pick",
       "reasonCode": "source_review_failed",
       "notice": "Withdrawn after the refreshed forecast held this line: a stable role was not verified; a teammate's absence may change this player's role, and the current model does not support that adjustment. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "key": "[\"2027-01-02\",\"nba:0022600492\",\"nba:1629684\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. DraftKings saved price: -306 → -355. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "key": "[\"2027-01-02\",\"nba:0022600494\",\"nba:1626162\",\"3PM\",\">=\",1,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "price_outside_policy",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum; the saved price moved outside our allowed range (−500 or better). FanDuel saved price: -500 → -520. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "key": "[\"2027-01-02\",\"nba:0022600495\",\"nba:1642847\",\"AST\",\">=\",4,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "modeled_value_below_minimum",
+      "notice": "Withdrawn after review: the estimated value at the saved sportsbook price fell below our minimum; the value under our more cautious estimate fell below our minimum. FanDuel saved price: -192 → -235. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "recordKind": "pick",
+      "key": "[\"2027-01-02\",\"nba:0022600496\",\"nba:1630557\",\"REB\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Corey Kispert Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "key": "[\"2027-01-02\",\"nba:0022600496\",\"nba:1630700\",\"REB\",\">=\",8,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "pick",
+      "reasonCode": "stressed_value_below_minimum",
+      "notice": "Withdrawn after review: the value under our more cautious estimate fell below our minimum. DraftKings saved price: -170 → -182. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "key": "[\"2027-01-02\",\"nba:0022600496\",\"nba:1630700\",\"PTS\",\"<=\",11,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "selection_replaced",
+      "notice": "Replaced after the refreshed comparison selected Dyson Daniels < 10.5 PTS at +102 instead. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2027-01-02\",\"nba:0022600496\",\"nba:1630700\",\"PTS\",\"<=\",10,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "recordKind": "bench",
+      "key": "[\"2027-01-02\",\"nba:0022600496\",\"nba:1630557\",\"3PM\",\"<=\",2,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Corey Kispert Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "recordKind": "bench",
+      "key": "[\"2027-01-02\",\"nba:0022600496\",\"nba:1630557\",\"PTS\",\"<=\",12,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Corey Kispert Out. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "key": "[\"2027-01-02\",\"nba:0022600498\",\"nba:1641718\",\"AST\",\">=\",7,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Keyonte George >= 6 AST moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2027-01-02\",\"nba:0022600498\",\"nba:1641718\",\"AST\",\">=\",6,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "key": "[\"2027-01-02\",\"nba:0022600500\",\"nba:1642346\",\"PTS\",\"<=\",6,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "line_changed",
+      "notice": "Line changed in the saved DraftKings refresh: Ryan Dunn < 5.5 PTS replaced the previously returned line of 6.5. The refresh omitted the original selection; this does not establish that the original contract was unavailable. The original selection, price and result remain in the record."
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "c44ccaead798ead0",
+      "recordedAt": "2027-01-02T17:08:27.733804+00:00",
+      "key": "[\"2027-01-02\",\"nba:0022600501\",\"nba:1641739\",\"3PM\",\">=\",3,\"full_game\",\"sportsbook\",null]",
+      "recordKind": "bench",
+      "reasonCode": "promoted_from_bench",
+      "notice": "Removed from Bench because Toumani Camara >= 2 3PM moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
+      "replacementKey": "[\"2027-01-02\",\"nba:0022600501\",\"nba:1641739\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]"
     }
   ]
 }

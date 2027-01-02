@@ -15889,6 +15889,16 @@
       "reasonCode": "promoted_from_bench",
       "notice": "Removed from Bench because Toumani Camara >= 2 3PM moved onto the Daily Board. Bench remains research only. The original selection, price and result remain in the record.",
       "replacementKey": "[\"2027-01-02\",\"nba:0022600501\",\"nba:1641739\",\"3PM\",\">=\",2,\"full_game\",\"sportsbook\",null]"
+    },
+    {
+      "date": "2027-01-02",
+      "channel": "daily",
+      "sourceVersion": "898cbc0191c4a85b",
+      "recordedAt": "2027-01-02T17:41:32.613541+00:00",
+      "recordKind": "bench",
+      "key": "[\"2027-01-02\",\"nba:0022600492\",\"nba:1641854\",\"PTS\",\"<=\",3,\"full_game\",\"sportsbook\",null]",
+      "reasonCode": "availability_out",
+      "notice": "Withdrawn after the official availability review listed Craig Porter Jr. Out. The original selection, price and result remain in the record."
     }
   ]
 }
